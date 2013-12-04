@@ -2,7 +2,7 @@
 There are four basic steps - outlined below - that anyone can follow; Issue, Branch, Code, Pull Request. This document assumes you know how to check the code out of GitHub and get it running in a development environment. TODO: Developers instructions.
 
 ## Issue
-All contributions should have an issue associated with them in the OpenWayback issue tracker on GitHub. If there is no issue for the bug/feature you wish to address, please raise one. If you wish to contribute in general, rather than in dealing with a specific issue you can ask on the [OpenWayback developers mailing list](https://groups.google.com/forum/#!forum/openwayback-dev) what issues would be best suited for you.
+All contributions should have an issue associated with them in the [OpenWayback issue tracker](https://github.com/iipc/openwayback/issues) on GitHub. If there is no issue for the bug/feature you wish to address, please raise one. If you wish to contribute in general, rather than in dealing with a specific issue you can ask on the [OpenWayback developers mailing list](https://groups.google.com/forum/#!forum/openwayback-dev) what issues would be best suited for you.
 
 If you wish to work on an issue which may heavily impact the codebase you would be well advised to discuss the matter on the [mailing list](https://groups.google.com/forum/#!forum/openwayback-dev) before hand. 
 
