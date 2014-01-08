@@ -4,3 +4,4 @@ Welcome to the OpenWayback wiki!
 * [[Development Roadmap]]
 * [[How to contribute]]
 * [[Build management]]
+* [[WARC Test Corpus Proposal]]
