@@ -6,8 +6,8 @@ It is not intended to be a full Java API test suite - that's what unit tests are
 
 ### Test areas
 
-* Can load ARC/WARC/ARC.GZ/WARC.GZ created by H1, H3, wget 1.14 etc.
-* Can cope with deduplicated WARCs, of various (both?) kinds.
+* Can load ARC/WARC/ARC.GZ/WARC.GZ created by H1, H3, wget 1.14  (c.f. that issue), warcprox, LAP, etc.
+* Can cope with deduplicated WARCs, of various (both?) kinds (I think it's URL-sensitive or URL-agnostic with or without headers in the de-dup record, so four combinations).
 * API tests:
     * XMLQuery API
     * CDX-server API
