@@ -1,16 +1,13 @@
+
+
+---
 ### 2 months ago
 
-#### * 2.0.0.BETA.1 Release (0/5)
-**Labels:** _[documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation), [bug](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=bug), [enhancement](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=enhancement)_
+#### * 2.0.0.BETA.1 Release (4/5)
 
 **open**
 
-* [Add Members to IIPC Teams](https://github.com/iipc/openwayback/issues/79)
 * [Decide on Outline of Documentation](https://github.com/iipc/openwayback/issues/78)
-* [PsypherPunk](https://github.com/PsypherPunk) -- [All Issues Moved from Spreadsheet into GitHub Tracker](https://github.com/iipc/openwayback/issues/18)
-* [Avoid dependency on heritrix-commons SNAPSHOT release](https://github.com/iipc/openwayback/issues/11)
-* [anjackson](https://github.com/anjackson) -- [Clean up dependencies, enable CI and proper releases.](https://github.com/iipc/openwayback/issues/10)
-
 ---
 ### a month ago
 
@@ -23,40 +20,42 @@
 * [Manual Testing](https://github.com/iipc/openwayback/issues/80)
 * [Strip out IA defaults and branding](https://github.com/iipc/openwayback/issues/45)
 * [Document canonicalisation rules](https://github.com/iipc/openwayback/issues/40)
-
 ---
 ### In 3 months
 
-#### * 2.0.0.BETA.3 Release (0/7)
+#### * 2.0.0.BETA.3 Release (0/8)
 **Labels:** _[documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation), [enhancement](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=enhancement)_
 
 **open**
 
 * [Documentation on ZipNum format?](https://github.com/iipc/openwayback/issues/77)
 * [Add development documentation](https://github.com/iipc/openwayback/issues/75)
+* [Annotation of archived pages](https://github.com/iipc/openwayback/issues/72)
 * [Document URL-encoding Rules](https://github.com/iipc/openwayback/issues/58)
 * [Support other protocols, e.g. ftp resources or folders.](https://github.com/iipc/openwayback/issues/57)
 * [Bitarchive ResourceStore](https://github.com/iipc/openwayback/issues/53)
 * [Session management, user-session data like entry point](https://github.com/iipc/openwayback/issues/36)
 * [Session management, i.e. target time persistance](https://github.com/iipc/openwayback/issues/35)
-
 ---
 ### In 4 months
 
-#### * 2.0.0 Release (0/0)
+#### * 2.0.0 Release (0/1)
 
+**open**
+
+* [Move unit tests over from heritrix3 to commons-web](https://github.com/iipc/openwayback/issues/84)
 ---
 ### No due date
 
 #### * No milestone (0/30)
-**Labels:** _[documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation), [enhancement](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=enhancement)_
+**Labels:** _[enhancement](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=enhancement), [documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation)_
 
 **open**
 
+* [Implement the IIPC HWG's Proposal for Standardizing the Recording of Arbitrary Duplicates in WARC Files](https://github.com/iipc/openwayback/issues/83)
 * [New repo for sample Wayback overlay.](https://github.com/iipc/openwayback/issues/76)
 * [Update user installation/other documentation](https://github.com/iipc/openwayback/issues/74)
-* [Support other compression methods to facilitate seeking](https://github.com/iipc/openwayback/issues/73)
-* [Annotation of archived pages](https://github.com/iipc/openwayback/issues/72)
+* [Support Other Compression Methods](https://github.com/iipc/openwayback/issues/73)
 * [Access-time actions, e.g. migration/conversion/etc.](https://github.com/iipc/openwayback/issues/71)
 * [More modular codebase](https://github.com/iipc/openwayback/issues/70)
 * [Real-time stats on url(s), mid-crawl stats.](https://github.com/iipc/openwayback/issues/69)
@@ -73,7 +72,6 @@
 * [Better timeline](https://github.com/iipc/openwayback/issues/56)
 * [JavaScript injection or re-writes, inc. facebook/twitter/youtube?](https://github.com/iipc/openwayback/issues/55)
 * [Port in optional JWAT ResourceStore](https://github.com/iipc/openwayback/issues/54)
-* [Stable releases with UI/API regression testing thing.](https://github.com/iipc/openwayback/issues/52)
 * [No hard-coded, sprinkled, 1996!](https://github.com/iipc/openwayback/issues/51)
 * [Smarter Exclusions (url+timerange, others)](https://github.com/iipc/openwayback/issues/50)
 * [jQuery getting stomped on](https://github.com/iipc/openwayback/issues/48)
@@ -83,3 +81,4 @@
 * [Live Archiving Proxy integration](https://github.com/iipc/openwayback/issues/43)
 * [Support ARC/WARC/.GZ type detection and loading](https://github.com/iipc/openwayback/issues/42)
 * [Dynamic JSP inserts](https://github.com/iipc/openwayback/issues/41)
+* [Dynamic canonicalisation rules (based on host)](https://github.com/iipc/openwayback/issues/39)
