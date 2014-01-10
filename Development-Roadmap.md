@@ -1,6 +1,3 @@
-
-
----
 ### 2 months ago
 
 #### * 2.0.0.BETA.1 Release (4/5)
@@ -8,7 +5,8 @@
 **open**
 
 * [Decide on Outline of Documentation](https://github.com/iipc/openwayback/issues/78)
----
+
+<hr>
 ### a month ago
 
 #### * 2.0.0.BETA.2 Release (1/5)
@@ -20,7 +18,8 @@
 * [Manual Testing](https://github.com/iipc/openwayback/issues/80)
 * [Strip out IA defaults and branding](https://github.com/iipc/openwayback/issues/45)
 * [Document canonicalisation rules](https://github.com/iipc/openwayback/issues/40)
----
+
+<hr>
 ### In 3 months
 
 #### * 2.0.0.BETA.3 Release (0/8)
@@ -36,7 +35,8 @@
 * [Bitarchive ResourceStore](https://github.com/iipc/openwayback/issues/53)
 * [Session management, user-session data like entry point](https://github.com/iipc/openwayback/issues/36)
 * [Session management, i.e. target time persistance](https://github.com/iipc/openwayback/issues/35)
----
+
+<hr>
 ### In 4 months
 
 #### * 2.0.0 Release (0/1)
@@ -44,7 +44,8 @@
 **open**
 
 * [Move unit tests over from heritrix3 to commons-web](https://github.com/iipc/openwayback/issues/84)
----
+
+<hr>
 ### No due date
 
 #### * No milestone (0/30)
