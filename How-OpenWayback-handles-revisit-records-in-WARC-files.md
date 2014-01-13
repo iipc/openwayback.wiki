@@ -44,7 +44,7 @@ It is the IIPC's position that this should be treated as if it were part of the 
 
 ### OpenWayback's handling of Identical Payload Digest records
 
-When OpenWayback encounters a revisit record using this profile it will first check to see if it conforms to the IIPC HWG's recommendation and contains the **WARC-Refers-To-Target-URI** and **WARC-Refers-To-Date**
+When OpenWayback encounters a revisit record using this profile it will, in addition to the usual WARC sanity checks, see if it conforms to the IIPC HWG's recommendation and contains the **WARC-Refers-To-Target-URI** and **WARC-Refers-To-Date**
 
 If both are present, it will consult the resource index using the values provided. The **WARC-Payload-Digest** of the revisit and target record is compared. Assuming they match the document body of the target will then be used, otherwise an error is reported. If the revisit record contains a response header it is used. Otherwise OpenWayback will report that no response header is available. The response header of the original record is not a suitable substitute.
 
