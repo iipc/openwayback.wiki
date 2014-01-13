@@ -42,7 +42,7 @@ Ultimately, the [IIPC's Harvesting Working Group published the following recomme
 It is the IIPC's position that this should be treated as if it were part of the official specification and it may be included in the next revision of the WARC specification.
 
 
-OpenWayback's handling of Identical Payload Digest records
+### OpenWayback's handling of Identical Payload Digest records
 
 When OpenWayback encounters a revisit record using this profile it will first check to see if it conforms to the IIPC HWG's recommendation and contains the **WARC-Refers-To-Target-URI** and **WARC-Refers-To-Date**
 
