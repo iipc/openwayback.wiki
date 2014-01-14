@@ -1,3 +1,5 @@
+**NOTE: THIS PAGE IS CURRENTLY PRESCRIPTIVE, OPENWAYBACK HAS NOT YET IMPLEMENTED THIS IN FULL**
+
 The [ISO 28500 WARC File Format specification](http://bibnum.bnf.fr/warc/) specifies that a 'revist' record shall contain a 
 
 > WARC-Profile field which determines the interpretation of the record's fields and record block.
@@ -23,11 +25,9 @@ I.e. the WARC-Record-ID of the original.
 
 Unfortunately, this hasn't typically been done. In practice no one has an index of **WARC-Record-ID**s. Indexes are always of the *URL+Timestamp* variety.
 
-Consequently, some hacks developed. Notably using a **WARC-Refers-To-Date** to indicate the time of the original's capture. It was assumed that the URL of the original and the revisit would be the same.
+Consequently a lot of WARCs exist where there is no pointer at the original record. It can only be presumed that it has the same **WARC-Target-URI** as the revisit record and that **WARC-Payload-Digest** matches. 
 
-There were also suggestions of using fields to point directly at the *WARC filename+offset* of the original.
-
-Ultimately, the [IIPC's Harvesting Working Group published the following recommendation](https://docs.google.com/document/d/1QyQBA7Ykgxie75V8Jziz_O7hbhwf7PF6_u9O6w6zgp0):
+To resolve this the [IIPC's Harvesting Working Group published the following recommendation](https://docs.google.com/document/d/1QyQBA7Ykgxie75V8Jziz_O7hbhwf7PF6_u9O6w6zgp0):
 
 > For WARC ‘revisit’ records with WARC-Profile set to ‘identical-payload-digest’, the following fields should be viewed as strongly recommended:
 >
@@ -50,7 +50,7 @@ If both are present, it will consult the resource index using the values provide
 
 If the **WARC-Refers-To-Date** is present but not **WARC-Refers-To-Target-URI** OpenWayback will assume that the value of **WARC-Refers-To-Target-URI** is equal to the **WARC-Target-URI** of the revisit records and proceed as above. This feature can be disabled causing such records to be treated as invalid.
 
-By default any records omitting both the fields will be treated as erroneous. 
+If neither field is present, then OpenWayback will attempt to locate the original record using the **WARC-Target-URI** and **WARC-Payload-Digest** where the date of the record is prior to the revisit. 
 
 Advanced configuration may modify this behavior such as using a **WARC-Record-ID** index or to handle revisit records with *WARC filename+offset* included. That is however beyond the scope of this document.
   
