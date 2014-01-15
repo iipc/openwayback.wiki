@@ -2,7 +2,7 @@
 
 The idea is to have an automated test suite that helps us test OpenWayback, so that releases and refactoring can be carried out with more confidence.
 
-It is not intended to be a full Java API test suite - that's what unit tests are for! The aim to to support deployment and system-integration level testing.
+It is not intended to be a full Java API test suite - that's what unit tests are for! The aim to support deployment and system-integration level testing.
 
 ### Test areas
 
