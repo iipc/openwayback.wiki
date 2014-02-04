@@ -1,16 +1,18 @@
-### 2 months ago
+## Roadmap
+### 3 months ago
 
 #### * 2.0.0.BETA.1 Release (4/5)
+**Labels:** _[documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation)_
 
 **open**
 
 * [Decide on Outline of Documentation](https://github.com/iipc/openwayback/issues/78)
 
 <hr>
-### a month ago
+### 2 months ago
 
 #### * 2.0.0.BETA.2 Release (1/5)
-**Labels:** _[enhancement](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=enhancement), [documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation)_
+**Labels:** _[documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation), [enhancement](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=enhancement)_
 
 **open**
 
@@ -20,7 +22,7 @@
 * [Document canonicalisation rules](https://github.com/iipc/openwayback/issues/40)
 
 <hr>
-### In 3 months
+### In 2 months
 
 #### * 2.0.0.BETA.3 Release (0/8)
 **Labels:** _[documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation), [enhancement](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=enhancement)_
@@ -37,7 +39,7 @@
 * [Session management, i.e. target time persistance](https://github.com/iipc/openwayback/issues/35)
 
 <hr>
-### In 4 months
+### In 3 months
 
 #### * 2.0.0 Release (0/1)
 
@@ -53,6 +55,9 @@
 
 **open**
 
+* [Wayback AnchorDate/Window is too sticky](https://github.com/iipc/openwayback/issues/87)
+* [Wayback calculates current year at JVM startup. Should be recalculated for each request.](https://github.com/iipc/openwayback/issues/86)
+* [Better solution for frames](https://github.com/iipc/openwayback/issues/85)
 * [Implement the IIPC HWG's Proposal for Standardizing the Recording of Arbitrary Duplicates in WARC Files](https://github.com/iipc/openwayback/issues/83)
 * [New repo for sample Wayback overlay.](https://github.com/iipc/openwayback/issues/76)
 * [Update user installation/other documentation](https://github.com/iipc/openwayback/issues/74)
@@ -72,7 +77,6 @@
 * [Integration with external services, e.g. video server, inlinks.](https://github.com/iipc/openwayback/issues/59)
 * [Better timeline](https://github.com/iipc/openwayback/issues/56)
 * [JavaScript injection or re-writes, inc. facebook/twitter/youtube?](https://github.com/iipc/openwayback/issues/55)
-* [Port in optional JWAT ResourceStore](https://github.com/iipc/openwayback/issues/54)
 * [No hard-coded, sprinkled, 1996!](https://github.com/iipc/openwayback/issues/51)
 * [Smarter Exclusions (url+timerange, others)](https://github.com/iipc/openwayback/issues/50)
 * [jQuery getting stomped on](https://github.com/iipc/openwayback/issues/48)
@@ -81,5 +85,3 @@
 * [UI Customisation](https://github.com/iipc/openwayback/issues/44)
 * [Live Archiving Proxy integration](https://github.com/iipc/openwayback/issues/43)
 * [Support ARC/WARC/.GZ type detection and loading](https://github.com/iipc/openwayback/issues/42)
-* [Dynamic JSP inserts](https://github.com/iipc/openwayback/issues/41)
-* [Dynamic canonicalisation rules (based on host)](https://github.com/iipc/openwayback/issues/39)
