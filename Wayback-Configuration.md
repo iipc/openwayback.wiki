@@ -6,7 +6,7 @@ Here are a number of possible configurations.
 The following examples assume that there is an index of warcs ${wayback.basedir}/path-index.txt
 and several cdx files ${wayback.basedir}/cdx-index/index-1.cdx, ${wayback.basedir}/cdx-index/index-2.cdx, etc..
 
-CDX File Classic Config
+### CDX File Classic Config
 
 Here is an example of a "classic" config, compatible with older versions of wayback:
 
@@ -44,6 +44,7 @@ Here is an example of a "classic" config, compatible with older versions of wayb
     </property>
 ```
 
-New CDX-Server Supported Config
+### New CDX-Server Supported Config
 
-A new configuration, which also allows the CDX Server to be used, is one that uses the EmbeddedCDXServer bean.
+An alternative, newer configuration model is possible, based on the CDX Server. 
+See the [wayback-sample-overlay](https://github.com/ikreymer/openwayback/tree/master/wayback-sample-overlay) project for more details.
