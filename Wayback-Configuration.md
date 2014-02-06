@@ -2,11 +2,12 @@ Wayback is configured through a series of Spring config files, the main one bein
 
 The main parts of a configuration include, the wayback collection, the index (CDX, BDB) source and the archive (WARC, ARC) sources.
 
-Here are a number of possible configurations.
-The following examples assume that there is an index of warcs ${wayback.basedir}/path-index.txt
-and several cdx files ${wayback.basedir}/cdx-index/index-1.cdx, ${wayback.basedir}/cdx-index/index-2.cdx, etc..
+Wayback supports a classic somewhat backwards-compatible configuration similar to old versions, and a new CDX-Server based configuration.
 
 ### CDX File Classic Config
+
+The following example assumes that there is an index of warcs ${wayback.basedir}/path-index.txt
+and several cdx files ${wayback.basedir}/cdx-index/index-1.cdx, ${wayback.basedir}/cdx-index/index-2.cdx, etc..
 
 Here is an example of a "classic" config, compatible with older versions of wayback:
 
@@ -44,7 +45,7 @@ Here is an example of a "classic" config, compatible with older versions of wayb
     </property>
 ```
 
-### New CDX-Server Supported Config
+### New CDX-Server-Based Config
 
-An alternative, newer configuration model is possible, based on the CDX Server. 
-See the [wayback-sample-overlay](https://github.com/ikreymer/openwayback/tree/master/wayback-sample-overlay) project for more details.
+An alternative, newer configuration model is possible, based on using an embedded cdx server.
+See the **[wayback-sample-overlay](https://github.com/ikreymer/openwayback/tree/master/wayback-sample-overlay)** project for more details.
