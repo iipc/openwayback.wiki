@@ -2,7 +2,7 @@ Wayback is configured through a series of Spring config files, the main one bein
 
 The main parts of a configuration include, the wayback collection, the index (CDX, BDB) source and the archive (WARC, ARC) sources.
 
-Wayback supports a classic somewhat backwards-compatible configuration similar to old versions, and a new CDX-Server based configuration.
+Wayback supports a classic somewhat backwards-compatible configuration similar to old versions, and a new CDX-Server based configuration. Using the new CDX-Server based configuration will be more flexible.
 
 ### CDX File Classic Config
 
@@ -48,4 +48,7 @@ Here is an example of a "classic" config, compatible with older versions of wayb
 ### New CDX-Server-Based Config
 
 An alternative, newer configuration model is possible, based on using an embedded cdx server.
-See the **[wayback-sample-overlay](https://github.com/ikreymer/openwayback/tree/master/wayback-sample-overlay)** project for more details.
+
+Rather than modifying wayback.xml and other files in the the core wayback itself, it is recommended to start from a sample 'overlay' project which allows for overlaying changes on top of the standard deployment, without having to have a copy of the entire source.
+
+More details can be found in the **[wayback-sample-overlay](https://github.com/iipc/openwayback-sample-overlay)** which provides a starting point for the new cdx-server based configuration.
