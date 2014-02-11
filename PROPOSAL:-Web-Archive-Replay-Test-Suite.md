@@ -10,9 +10,9 @@ Test corpora and test suites are valuable things for web archives to invest in. 
 
 Test suites have the further advantage of being something that can be grown over time – i.e. they do not necesserily need massive up-front investment, but rather can be built over time, adding in new features and coverage as resources allow.
 
-## Benefits
+### Benefits
 * To provide consistency of testing and secure the Wayback release process.
-* IIPC/Open Wayback community does not need to invest significant amounts of time to test Wayback for each release.
+* IIPC/Open Wayback community would not need to invest significant amounts of time to test Wayback for each release.
 * Test suite can be built up over time – small initial investment which can be built on if successful.
 * As a test suite for the total system functionality, this test suite might outlive any specific replay implementation.
 
