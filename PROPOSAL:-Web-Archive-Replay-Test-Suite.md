@@ -36,9 +36,10 @@ As a quantitative measure of the benefits it is envisaged that this tool would s
         * TODO Add list of different WARC structures for doing this that are 'in the wild', not just the spec. ones.
     * Can cope with WARC records in various orders. Some recent tests by @machawk indicated that OpenWayback might only be happy if the response record comes before the request or the metadata.
     * Note that NZNL recent built a test case that included a faux viral payload, in order to test on-access virus checking. That could also be included here if that's of broader interest.
+    * Could also consider adding deliberately 'bad' WARCs that contain errors that a decent parser should NOT try to recover from (if there are any - Postel's Law usually wins here).
 * **Outputs**
     * CDX files
-    * API tests:
+    * API behaviours:
         * Proxy replay mode
         * Archival URL (re-write) replay mode resolution
         * DomainPrefix replay mode (TODO Does anyone use that?!)
