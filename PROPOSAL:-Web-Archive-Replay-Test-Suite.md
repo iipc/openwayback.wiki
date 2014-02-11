@@ -20,6 +20,7 @@ As a quantitative measure of the benefits it is envisaged that this tool would s
 
 ## Approach
 * Generate a fixed body of ARC and WARC files from example web resources.
+    * I've started collected some example content [here](https://github.com/ukwa/warc-test-corpus).
     * To enable very permissive licensing, e.g. CC0, this would mean creating a test site rather than crawling an existing site.
 * Collect metadata describing the expected behaviour.
     * Using the [HAR file format](http://www.softwareishard.com/blog/har-12-spec/) to store the expected output.
@@ -27,13 +28,14 @@ As a quantitative measure of the benefits it is envisaged that this tool would s
     * An example of firing up Wayback from Maven can be found [here](https://github.com/ukwa/warc-explorer/blob/master/warc-explorer-wayback/pom.xml#L26), and of firing up a server during Maven integration testing [here](https://github.com/ukwa/interject/blob/master/interject-servlet-filter/pom.xml#L22). These two could be combined to spin up a Maven instance and then run tests against it.
 
 ### Cases
-* Inputs
+* **Inputs**
     * Can load ARC/WARC/ARC.GZ/WARC.GZ created by H1, H3, wget 1.14  (c.f. that issue), warcprox, LAP, etc.
     * Can cope with deduplicated WARCs, of various kinds:
         * URL-sensitive or URL-agnostic with or without headers in the de-dup record, so four combinations.
         * Plus WARC-Refers-To: pointing for filename variations?
         * TODO Add list of different WARC structures for doing this that are 'in the wild', not just the spec. ones.
-* Outputs
+    * Note that NZNL recent built a test case that included a faix viral payload, in order to test on-access virus checking. That could also be included here if that's of broader interest.
+* **Outputs**
     * CDX files
     * API tests:
         * Proxy replay mode
@@ -54,3 +56,7 @@ Once the basic functionality has been covered, we might consider extending this 
     * The test web resources can each be designed to exercise particular web standard features, and marked up appropriately. While create the WARC and ARC files, we can also collect screenshots of the original resources being served using an automated browser. The expected output could be stored alongside the other test data, and we could try using image comparison techniques (either simple ones or [more sophisticated ones](http://www.scape-project.eu/leaflets/monitor-your-web-content-with-pagelyzer)) to spot significant regressions.
 * **Full Web Archive Lifecycle Integration Testing**
    * Move to spinning up hosted files with known properties, and actually run H3 (or other crawlers) on them first to make the (W)ARCs, and then push them through OpenWayback too.
+* **Obsolete/Difficult Features & Formats**
+   * We could deliberately collect a more diverse range of formats, covering older/obsolete/rare features or behaviour, e.g. the blink tag.
+   * We could use this to monitor how replay should change to cope with these cases.
+   * If extended to crawling, this could also cover difficult dependency extraction cases, for example.
