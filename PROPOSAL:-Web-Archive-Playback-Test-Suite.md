@@ -1,7 +1,7 @@
 ## Summary
 An automated test suite for code regression and integration testing, index generation and APIs in support of web archive replay functionality.
 
-## Outline
+## Introduction
 One of the critical parts of any production quality software is a strong regression testing suite. This allows automated testing to be used to ensure that the critical functionality of the system has not been compromised by any changes added to the software, and brings confidence to the release process. This is also one area where the current Wayback source code is recognised as lacking.
 
 Therefore, the idea is to create a software suite that contains example web resources, and use this to create WARC and ARC files with known properties. Whenever a developer suggests a change to OpenWayback, we can automatically fire up an instance of the Wayback machine pointing at the test data, and run a series of tests that probe whether the expected behaviour has been met. If any of the behaviour has been broken by the change, the changes to the code will be rejected (or, if this reflects new functionality, the test suite would be updated). Thus, by creating a corpus of web archiving test data and using it to create a service-level test suite for OpenWayback, we can proceed to develop the code with far more confidence that we will be able to get what they need from it.
