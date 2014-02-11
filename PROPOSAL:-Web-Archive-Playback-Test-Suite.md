@@ -1,43 +1,34 @@
-Proposal: 
+## Summary
 An automated test suite for code regression and integration testing, index generation and APIs in support of web archive replay functionality.
 
-Benefits:
-* To provide consistency of testing and secure the Wayback release process
-* IIPC/Open Wayback community does not need to invest significant amounts of time to test Wayback for each release
-* Test suite can be built up over time – small initial investment which can be built on if successful
-* As a test suite for the API functionality, this test suite could outlive the Wayback tool
-* Focus on the APIs rather than the Wayback UI more likely to result in effective real world testing
-* If successful this model could also be applied to Heritrix
-As a quantitative measure of the benefits it is envisaged that this tool would save each institution deploying Wayback in production at least one round of testing (deployment to the test environment) per Wayback release. Collectively for IIPC members, this would mean the cost of the project would be recouped in the first release of OpenWayback to production. (Assumes each Wayback testing cycle requires 4 mandays effort and 10 IIPC members release version 2.0.0 into production).
-
-Approach:
-* Generate Wayback indexes for a fixed body of ARC and WARC files from example web resources covering a wide range of formats and features.
-* Collect metadata describing the expected behaviour, up to and including screenshots of the original outputs from the API and the new outputs for comparison.
-The core test suite would focus on the Wayback APIs – so it would test that all end points behave as expected.
-
-
----
+## Outline
 One of the critical parts of any production quality software is a strong regression testing suite. This allows automated testing to be used to ensure that the critical functionality of the system has not been compromised by any changes added to the software, and brings confidence to the release process. This is also one area where the current Wayback source code is recognised as lacking.
 
-The idea is simple. We create an software suite that contains example web resources, and use this to create WARC and ARC files with known properties. For example, the web resources can each be designed to exercise a particular web format or feature, and marked up appropriately. While create the WARC and ARC files, we can also easily collect screenshots of the original resources being served using an automated browser. This suite of test data and metadata can then be exploited by OpenWayback.
-
-Whenever a developer suggests a change to OpenWayback, we can automatically fire up a Wayback machine pointing at the test data, and run a series of tests that probe whether the expected behaviour has been met. If any of the behaviour has been broken by the change, the changes to the code will be rejected. Thus, by creating a corpus of web archiving test data and using it to create a service-level test suite for OpenWayback, we can proceed to develop the code with far more confidence that the IIPC members will be able to get what they need from it.
-
-Similarly, the creation of the test-suite would also open the door to a similar level of regression testing for Heritrix3 in the future.
-
-Test corpora and test suites are a valuable thing for organisations like the IIPC to invest in. As well as bringing stability to current tools, they also provide a benchmark against with other tools can be judged and so, with luck, will outlive the tools they are built for. Also, as they are built around the functionality we wish the tools to perform, rather than around the tools themselves, creation of the tests does not require extremely deep knowledge of specific tools (e.g. Heritrix3, Wayback), and indeed this lack of familiarity may act as an advantage by helping to expose hidden assumptions.
-
-Test suites have the further advantage of being something that can be grown over time – i.e. they do not need massive up-front investment, but rather can be built over time, adding in new features and coverage as resources allow.  
----
-
-## Outline
-
-The idea is to have an automated test suite that helps us test OpenWayback, so that releases and refactoring can be carried out with more confidence.
+Therefore, the idea is to create a software suite that contains example web resources, and use this to create WARC and ARC files with known properties. Whenever a developer suggests a change to OpenWayback, we can automatically fire up an instance of the Wayback machine pointing at the test data, and run a series of tests that probe whether the expected behaviour has been met. If any of the behaviour has been broken by the change, the changes to the code will be rejected (or, if this reflects new functionality, the test suite would be updated). Thus, by creating a corpus of web archiving test data and using it to create a service-level test suite for OpenWayback, we can proceed to develop the code with far more confidence that we will be able to get what they need from it.
 
 It is not intended to be a full Java API test suite - that's what unit tests are for! The aim to support deployment and system-integration level testing.
 
-### Test areas
+Test corpora and test suites are a valuable thing for web archives to invest in. As well as bringing stability to current tools, they also provide a benchmark against with other tools can be judged and so, with luck, will outlive the tools they are built for. Also, as they are built around the functionality we wish the tools to perform, rather than around specific details of the tools themselves, creation of the tests does not require extremely deep knowledge of specific codebases (e.g. Heritrix3, Wayback), and this may help to expose any hidden assumptions.
 
+Test suites have the further advantage of being something that can be grown over time – i.e. they do not need massive up-front investment, but rather can be built over time, adding in new features and coverage as resources allow.
+
+## Benefits
+* To provide consistency of testing and secure the Wayback release process
+* IIPC/Open Wayback community does not need to invest significant amounts of time to test Wayback for each release
+* Test suite can be built up over time – small initial investment which can be built on if successful
+* As a test suite for the total system functionality, this test suite might outlive any specific playback implementation
+
+As a quantitative measure of the benefits it is envisaged that this tool would save each institution deploying Wayback in production at least one round of testing (deployment to the test environment) per Wayback release.
+
+## Approach
+* Generate a fixed body of ARC and WARC files from example web resources (to enable very permissive licensing, e.g. CC0, this would mean creating a test site rather than crawling an existing site).
+* Collect metadata describing the expected behaviour, using the [HAR file format](http://www.softwareishard.com/blog/har-12-spec/) to store the expected output.
+* Use a build management tool to automatically start up Wayback instances under various configurations, and for each one verify the API-levelbehaviour by comparing it against the expected behaviour described in the metadata.
+    * An example of firing up Wayback from Maven can be found [here](https://github.com/ukwa/warc-explorer/blob/master/warc-explorer-wayback/pom.xml#L26)
+    * An example of firing up a server during Maven integration testing can be found [here](https://github.com/ukwa/interject/blob/master/interject-servlet-filter/pom.xml#L22)
+    * These two could be combined to spin up a Maven instance and then run tests against it.
+
+### Test Cases
 * Can load ARC/WARC/ARC.GZ/WARC.GZ created by H1, H3, wget 1.14  (c.f. that issue), warcprox, LAP, etc.
 * Can cope with deduplicated WARCs, of various kinds:
     * URL-sensitive or URL-agnostic with or without headers in the de-dup record, so four combinations.
@@ -47,3 +38,9 @@ It is not intended to be a full Java API test suite - that's what unit tests are
     * XMLQuery API
     * CDX-server API
     * Memento API 
+
+## Ideas
+Once the basic functionality has been covered, we might consider extending this approach to cover other areas.
+
+* Web Page Playback Quality Control
+    * The test web resources can each be designed to exercise particular web standard features, and marked up appropriately. While create the WARC and ARC files, we can also collect screenshots of the original resources being served using an automated browser. The expected output could be stored alongside the other test data, and we could try using image comparison techniques (either simple ones or [more sophisticated ones](http://www.scape-project.eu/leaflets/monitor-your-web-content-with-pagelyzer)) to spot significant regressions.
