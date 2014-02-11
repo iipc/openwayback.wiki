@@ -60,3 +60,4 @@ Once the basic functionality has been covered, we might consider extending this 
    * We could deliberately collect a more diverse range of formats, covering older/obsolete/rare features or behaviour, e.g. the blink tag.
    * We could use this to monitor how replay should change to cope with these cases.
    * If extended to crawling, this could also cover difficult dependency extraction cases, for example.
+   * This is related to [the OPF format corpus](https://github.com/openplanets/format-corpus).
