@@ -45,7 +45,7 @@ As a quantitative measure of the benefits it is envisaged that this tool would s
         * DomainPrefix replay mode (TODO Does anyone use that?!)
         * XMLQuery API
         * CDX-server API
-        * Memento API 
+        * Memento API (perhaps integrating http://www.mementoweb.org/tools/validator/)
 
 i.e. for each combination of inputs, we would like to automatically verify each of the various outputs.
 
