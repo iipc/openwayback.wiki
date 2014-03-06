@@ -7,18 +7,7 @@
 All OpenWayback releases are hosted on [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.netpreserve.openwayback%22). You can find the latest binary release [here](http://search.maven.org/#browse%7C951206516), currently [openwayback-2.0.0.BETA.1](http://search.maven.org/remotecontent?filepath=org/netpreserve/openwayback/openwayback-dist/2.0.0.BETA.1/openwayback-dist-2.0.0.BETA.1-2.0.0.BETA.1.tar.gz)
 
 # Building From Source
-## Maven
-To build OpenWayback Machine from source, you'll need [Apache Maven 2](http://maven.apache.org/) or higher.
-
-# Installation
-To install OpenWayback Machine, you'll first need a running Apache Tomcat Installation. You will then need to build the web app file (.war)  and deploy it to Apache Tomcat.
-## Installing Tomcat
-Please refer to the README file included with your Tomcat distribution. 
-
-## Installing Wayback Machine
-You will need to build the web application for the Wayback Machine and then deploy it to Apache Tomcat.
-
-### Building Wayback Machine from Source
+Note! To build OpenWayback Machine from source, you'll need [Apache Maven 2](http://maven.apache.org/) or higher.
 This involves the following steps:
 
 1. Download the source code from the OpenWayback GitHub repository using git: 
@@ -29,6 +18,20 @@ This involves the following steps:
 3. Now build the distribution with Maven: `mvn clean package`
 
 Maven will build the web application, e.g. openwayback-2.0.0.BETA.2-SNAPSHOT.war. It will be located in the target directory.
+
+# Installation
+To install OpenWayback Machine, you'll first need a running Apache Tomcat Installation. You will then need to deploy the web app file (.war) to Tomcat. 
+Note! If you have downloaded the binary distribution, make sure to unpack the .tar.gz file containing the webapp (.war) file using `tar -xzvf <filename>.tar.gz`
+
+## Installing Tomcat
+Please refer to the README file included with your Tomcat distribution. 
+
+## Installing Wayback Machine
+Installation and configuration of this software involves the following steps:
+1. Placing .war file in the appropriate location.
+2. Waiting for Tomcat to unpack the .war file.
+3. Customizing base `wayback.xml` and possibly other XML configuration files.
+4. Restarting Tomcat.
 
 ### Deployment and Configuration
 Now deploy the war-file to your Tomcat server. TODO: describe deployment.
