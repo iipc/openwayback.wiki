@@ -14,5 +14,5 @@ If you want to keep in touch with what's going on, you should [join the OpenWayb
 * [[Technical overview]]
 * [[Notes on migrating from older version of Wayback to IIPC OpenWayback]]
 
-## Related Work
+## Testing
 * [[PROPOSAL: Web Archive Replay Test Suite]]
