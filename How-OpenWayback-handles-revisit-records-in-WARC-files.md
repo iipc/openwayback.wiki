@@ -10,7 +10,7 @@ It goes on to specify two profiles:
 
 This refers to cases where a document was deemed a duplicate or revisit based on secure hashing (e.g. SHA-1) of the document body.
 
-According to the WARC specification records using this profile shall includ a
+According to the WARC specification records using this profile shall include a
 
 > WARC-Payload-Digest field, with a value of the digest that was calculated on the payload
 
@@ -23,7 +23,7 @@ retrieved
 
 I.e. the WARC-Record-ID of the original. 
 
-Unfortunately, this hasn't typically been done. In practice no one has an index of **WARC-Record-ID**s. Indexes are always of the *URL+Timestamp* variety.
+Unfortunately, this hasn't typically been done. In practice no one has an index of **WARC-Record-IDs**. Indexes are always of the *URL+Timestamp* variety.
 
 Consequently a lot of WARCs exist where there is no pointer at the original record. It can only be presumed that it has the same **WARC-Target-URI** as the revisit record and that **WARC-Payload-Digest** matches. 
 
