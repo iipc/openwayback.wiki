@@ -17,7 +17,7 @@ This involves the following steps:
 
 3. Now build the distribution with Maven: `mvn clean package`
 
-Maven will build the web application, e.g. `openwayback-2.0.0.BETA.2-SNAPSHOT.war`. It will be located in the ? `target` directory.
+Maven will build the web application, e.g. `openwayback-2.0.0.BETA.2-SNAPSHOT.war`. It will be located in the  `wayback-webapp/target` directory.
 
 ## Installation
 To install OpenWayback Machine, you'll first need a running Apache Tomcat Installation. You will then need to deploy the web app file (.war) to Tomcat.
