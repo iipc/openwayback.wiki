@@ -94,7 +94,7 @@ Uncomment
 `invoke-rc.d tomcat6 restart`
 
 ### Building a path-index File
-The format of the path-index.txt is <NAME><TAB><PATH-OR-URL>. If there is x.arc.gz under /a, then path-index.txt will be as follows:
+The format of the path-index.txt is \<NAME\>\<TAB\>\<PATH-OR-URL\>. If there is x.arc.gz under /a, then path-index.txt will be as follows:
 
 x        /a/x.arc.gz
 
