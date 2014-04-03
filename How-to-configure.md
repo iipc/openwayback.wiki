@@ -96,11 +96,11 @@ Uncomment
 ### Building a path-index File
 The format of the path-index.txt is \<NAME\>\<TAB\>\<PATH-OR-URL\>. If there is x.arc.gz under /a, then path-index.txt will be as follows:
 
-x        /a/x.arc.gz
+x    /a/x.arc.gz
 
 Or
 
-x.arc.gz        /a/x.arc.gz
+x.arc.gz    /a/x.arc.gz
 
 The first field will be as it is in the CDX file (9th or 10th field).
 
