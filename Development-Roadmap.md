@@ -1,36 +1,14 @@
-## Roadmap
-### 3 months ago
+### No due date
 
-#### * 2.0.0.BETA.1 Release (4/5)
-**Labels:** _[documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation)_
-
-**open**
-
-* [Decide on Outline of Documentation](https://github.com/iipc/openwayback/issues/78)
-
-<hr>
-### 2 months ago
-
-#### * 2.0.0.BETA.2 Release (1/5)
+#### * 2.0.0.BETA.3 Release (0/10)
 **Labels:** _[documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation), [enhancement](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=enhancement)_
 
 **open**
 
-* ["State of the Art" Documentation](https://github.com/iipc/openwayback/issues/81)
-* [Manual Testing](https://github.com/iipc/openwayback/issues/80)
-* [Strip out IA defaults and branding](https://github.com/iipc/openwayback/issues/45)
-* [Document canonicalisation rules](https://github.com/iipc/openwayback/issues/40)
-
-<hr>
-### In 2 months
-
-#### * 2.0.0.BETA.3 Release (0/8)
-**Labels:** _[documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation), [enhancement](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=enhancement)_
-
-**open**
-
+* [Move unit tests over from heritrix3 to webarchive-commons](https://github.com/iipc/openwayback/issues/84)
 * [Documentation on ZipNum format?](https://github.com/iipc/openwayback/issues/77)
 * [Add development documentation](https://github.com/iipc/openwayback/issues/75)
+* [Update user installation/other documentation](https://github.com/iipc/openwayback/issues/74)
 * [Annotation of archived pages](https://github.com/iipc/openwayback/issues/72)
 * [Document URL-encoding Rules](https://github.com/iipc/openwayback/issues/58)
 * [Support other protocols, e.g. ftp resources or folders.](https://github.com/iipc/openwayback/issues/57)
@@ -38,29 +16,36 @@
 * [Session management, user-session data like entry point](https://github.com/iipc/openwayback/issues/36)
 * [Session management, i.e. target time persistance](https://github.com/iipc/openwayback/issues/35)
 
-<hr>
-### In 3 months
-
-#### * 2.0.0 Release (0/1)
+#### * 2.0.0.BETA.2 Release (6/13)
+**Labels:** _[bug](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=bug), [documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation), [enhancement](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=enhancement)_
 
 **open**
 
-* [Move unit tests over from heritrix3 to commons-web](https://github.com/iipc/openwayback/issues/84)
-
-<hr>
-### No due date
+* [Query string being stripped from Memento queries.](https://github.com/iipc/openwayback/issues/106)
+* [Ensure support for uncompressed ARC files](https://github.com/iipc/openwayback/issues/101)
+* [ulrichhave](https://github.com/ulrichhave) -- ["State of the Art" Documentation](https://github.com/iipc/openwayback/issues/81)
+* [hhockx](https://github.com/hhockx) -- [Manual Testing](https://github.com/iipc/openwayback/issues/80)
+* [ulrichhave](https://github.com/ulrichhave) -- [Decide on Outline of Documentation](https://github.com/iipc/openwayback/issues/78)
+* [egh](https://github.com/egh) -- [Strip out IA defaults and branding](https://github.com/iipc/openwayback/issues/45)
+* [egh](https://github.com/egh) -- [Document canonicalisation rules](https://github.com/iipc/openwayback/issues/40)
 
 #### * No milestone (0/30)
 **Labels:** _[enhancement](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=enhancement), [documentation](https://github.com/iipc/openwayback/issues?page=1&state=open&labels=documentation)_
 
 **open**
 
+* [ARCRecordingProxy times out](https://github.com/iipc/openwayback/issues/116)
+* [Re-enable the redirect URL field in generated CDXs](https://github.com/iipc/openwayback/pull/115)
+* [CDX redirect field not populated by cdx-indexer](https://github.com/iipc/openwayback/issues/114)
+* [Problem in BDB Database on remove file from store folder](https://github.com/iipc/openwayback/issues/113)
+* [Removing partial translations as per issue #111](https://github.com/iipc/openwayback/pull/112)
+* [Incomplete German translation](https://github.com/iipc/openwayback/issues/111)
+* [Need OpenWayback logo](https://github.com/iipc/openwayback/issues/100)
+* [When deploying in non-ROOT context in Archival mode, ServerRelativeArchivalRedirect does not resolve URLs correctly](https://github.com/iipc/openwayback/issues/92)
 * [Wayback AnchorDate/Window is too sticky](https://github.com/iipc/openwayback/issues/87)
 * [Wayback calculates current year at JVM startup. Should be recalculated for each request.](https://github.com/iipc/openwayback/issues/86)
 * [Better solution for frames](https://github.com/iipc/openwayback/issues/85)
 * [Implement the IIPC HWG's Proposal for Standardizing the Recording of Arbitrary Duplicates in WARC Files](https://github.com/iipc/openwayback/issues/83)
-* [New repo for sample Wayback overlay.](https://github.com/iipc/openwayback/issues/76)
-* [Update user installation/other documentation](https://github.com/iipc/openwayback/issues/74)
 * [Support Other Compression Methods](https://github.com/iipc/openwayback/issues/73)
 * [Access-time actions, e.g. migration/conversion/etc.](https://github.com/iipc/openwayback/issues/71)
 * [More modular codebase](https://github.com/iipc/openwayback/issues/70)
@@ -79,9 +64,8 @@
 * [JavaScript injection or re-writes, inc. facebook/twitter/youtube?](https://github.com/iipc/openwayback/issues/55)
 * [No hard-coded, sprinkled, 1996!](https://github.com/iipc/openwayback/issues/51)
 * [Smarter Exclusions (url+timerange, others)](https://github.com/iipc/openwayback/issues/50)
-* [jQuery getting stomped on](https://github.com/iipc/openwayback/issues/48)
-* [Use XML capture results outside of Wayback](https://github.com/iipc/openwayback/issues/47)
-* [UI Localisation](https://github.com/iipc/openwayback/issues/46)
-* [UI Customisation](https://github.com/iipc/openwayback/issues/44)
-* [Live Archiving Proxy integration](https://github.com/iipc/openwayback/issues/43)
-* [Support ARC/WARC/.GZ type detection and loading](https://github.com/iipc/openwayback/issues/42)
+
+<hr>
+### In 2 Weeks
+
+#### * 2.0.0 Release (0/0)
