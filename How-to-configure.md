@@ -26,6 +26,9 @@ Edit CDXCollection.xml as follows:
 ```
 
 ### Configuring ZipNumCluster
+
+For information on ZipNum format http://aaron.blog.archive.org/2013/05/28/zipnum-and-cdx-cluster-merging/
+
 Note: It is working on git checkout bc7513ddcc10c11f6989a8c14b07b398010a00f7
 
 Edit CDXCollection.xml as follows:
