@@ -1,5 +1,3 @@
-The openwayback project is under active development, so this documentation may not be up-to-date.
-
 # Configuring Wayback Machine
 
 ## Configuring CDX
@@ -25,7 +23,7 @@ Edit CDXCollection.xml as follows:
    </bean>
 ```
 
-### Configuring ZipNumCluster
+## Configuring ZipNumCluster
 
 For information on ZipNum format http://aaron.blog.archive.org/2013/05/28/zipnum-and-cdx-cluster-merging/
 
@@ -64,7 +62,7 @@ This file consists of 4 fields separated by tab as follows:
 3. Offset: gzip member offset
 4. Length: gzip member length
 
-## Configuring a remote ResourceStore
+### Configuring a remote ResourceStore
 
 Edit resourceStore property in CDXCollection.xml as follows:
 ```xml
@@ -94,10 +92,11 @@ Uncomment
     <property name="path" value="${wayback.basedir}/path-index.txt" />
   </bean>
 ```
+Restart Tomcat:
 `invoke-rc.d tomcat6 restart`
 
 ### Building a path-index File
-The format of the path-index.txt is \<NAME\>\<TAB\>\<PATH-OR-URL\>. If there is x.arc.gz under /a, then path-index.txt will be as follows:
+The format of the **path-index.txt** is \<NAME\>\<TAB\>\<PATH-OR-URL\>. If there is x.arc.gz under /a, then path-index.txt will be as follows:
 
 x    /a/x.arc.gz
 
