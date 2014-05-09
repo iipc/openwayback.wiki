@@ -1,7 +1,7 @@
-Please note! The openwayback project is under active development, so this documentation may not be complete/up-to-date.
 ## System Requirements
 - **Java:** [Oracle Java version 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or higher. 
 - **Tomcat:** [Apache Tomcat version 6.0](http://tomcat.apache.org/download-60.cgi) or higher.
+Please note! The recommended environment for OpenWayback is UNIX/Linux.
 
 ## Download Wayback Machine
 Wayback Machine is packaged as a web application file (.war file). You can choose to download the binary distribution or build from source.
