@@ -32,9 +32,9 @@ To install OpenWayback Machine, you'll first need a running Apache Tomcat Instal
 You will then need to deploy the web application file (.war) to Tomcat.
 
 ### Deploying Wayback Machine into Tomcat
-Installation involves the following steps:
+To deploy Wayback Machine, follow these steps:
 
-1. Placing .war file in the appropriate location.
-2. Waiting for Tomcat to unpack the .war file.
-3. Customizing base `wayback.xml` and possibly other XML configuration files. See Configuration. TODO: link to Configuration page.
-4. Restarting Tomcat.
+1. Place the .war file in the appropriate location.
+2. Wait for Tomcat to unpack the .war file.
+3. Customize base configuration file `wayback.xml` and possibly other XML configuration files as described in [the configuration instructions](https://github.com/iipc/openwayback/wiki/How-to-configure).
+4. Restart Tomcat.
