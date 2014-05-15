@@ -10,7 +10,7 @@ If you want to keep in touch with what's going on, you should [join the OpenWayb
 * [[How to contribute]]
 * [[Development Roadmap]]
 * [[Build management]]
-* [Maven Project Site Documentation](http://iipc.github.io/openwayback/) which is a long way out of date and needs revising.
+* [Maven Project Site Documentation for 2.0.0.BETA.2](http://iipc.github.io/openwayback/2.0.0.BETA.2/) which is a long way out of date and needs revising.
 * [[Technical overview]]
 * [[Notes on migrating from older version of Wayback to IIPC OpenWayback]]
 
