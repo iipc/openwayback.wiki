@@ -6,7 +6,7 @@ If you want to keep in touch with what's going on, you should [join the OpenWayb
 
 * [[How to install]], including system requirements and basic usage.
 * [[How to configure]]
-* [[Notes on migrating from older version of Wayback to IIPC OpenWayback]]
+* [[How to upgrade]]
 * Release history (continuing [as here](http://iipc.github.io/openwayback/2.0.0.BETA.2/#News))
 
 ## Developer Documentation
