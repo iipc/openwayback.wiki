@@ -6,13 +6,15 @@ If you want to keep in touch with what's going on, you should [join the OpenWayb
 
 * [[How to install]], including system requirements and basic usage.
 * [[How to configure]]
+* [[Notes on migrating from older version of Wayback to IIPC OpenWayback]]
+* Release history (continuing [as here](http://iipc.github.io/openwayback/2.0.0.BETA.2/#News))
+
+## Developer Documentation
+
+* [[Technical overview]]
 * [[How to report bugs and request new features/enhancements|Features Enhancements & Bug Reports]]
 * [[How to contribute]]
-* [[Development Roadmap]]
 * [[Build management]]
-* [Maven Project Site Documentation for 2.0.0.BETA.2](http://iipc.github.io/openwayback/2.0.0.BETA.2/) which is a long way out of date and needs revising.
-* [[Technical overview]]
-* [[Notes on migrating from older version of Wayback to IIPC OpenWayback]]
-
-## Testing
+* [[Development Roadmap]]
 * [[PROPOSAL: Web Archive Replay Test Suite]]
+* [Maven Project Site Documentation for 2.0.0.BETA.2](http://iipc.github.io/openwayback/2.0.0.BETA.2/) which is a long way out of date and needs revising.
