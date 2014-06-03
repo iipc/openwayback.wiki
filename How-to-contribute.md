@@ -1,4 +1,4 @@
-The page outlines how to contribute in terms of code. TODO: How to contribute in terms of documentations, bug reports etc.
+The page outlines how to contribute in terms of code. If you'd like to report a bug or request a feature, see [[Features Enhancements & Bug Reports]]  
 
 # The process
 There are four basic steps - outlined below - that anyone can follow; Issue, Branch, Code, Pull Request. This document assumes you know how to check the code out of GitHub and get it running in a development environment. TODO: Developers instructions.
