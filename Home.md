@@ -6,6 +6,7 @@ If you want to keep in touch with what's going on, you should [join the OpenWayb
 
 * [[How to install]], including system requirements and basic usage.
 * [[How to configure]]
+* [[Creating a WAR overlay]]
 * [[How to upgrade]]
 * [[Technical overview]]
 * Release history (continuing [as here](http://iipc.github.io/openwayback/2.0.0.BETA.2/#News))
