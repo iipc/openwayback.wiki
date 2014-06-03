@@ -83,6 +83,10 @@ Should then generate a WAR file that contains your customizations and is ready f
 
 Note that this only generates the WAR file for deployment in Tomcat. If you are using any of the command line tools provided with OpenWayback (e.g. to build CDXs) you'll still need the regular build of OpenWayback to access them.
 
+## Sample overlay project
+
+An example of doing this is available as a sample project here on Github: https://github.com/iipc/openwayback-sample-overlay
+
 ## Working in Eclipse
 
 [Eclipse](http://www.eclipse.org/) is the IDE most commonly used when working on OpenWayback. You are free to use any Java IDE however. 
