@@ -1,4 +1,6 @@
 # Configuring Wayback Machine
+## Access Point Path Config
+TODO: copy text from Maven generated doc
 
 ## Configuring CDX
 
