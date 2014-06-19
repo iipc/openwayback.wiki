@@ -2,7 +2,10 @@
 ## Access Point Path Config
 TODO: copy text from Maven generated doc
 
-## Configuring CDX
+## Configuring BDB Indexing
+TODO: Configuration instructions for BDB Indexing
+
+## Configuring CDX Indexing
 
 Edit wayback.xml as follows:
 
