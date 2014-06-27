@@ -1,0 +1,1 @@
+Copyright © 2005-2014 [IIPC](http://netpreserve.org/). All Rights Reserved.
