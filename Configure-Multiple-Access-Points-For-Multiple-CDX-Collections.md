@@ -50,6 +50,94 @@ $ tree /archives
     ├── news-path-idx.txt
     └── all-path-idx.txt
 ```
+
 # Configuration
+
+First of all we need to install [Apache Tomcat](http://tomcat.apache.org/), if not already installed. Once Tomcat is up and running, it will have a ``webapps`` directory. In our case it is located at ``/var/lib/tomcat7/webapps``, but it may differ based on how Tomcat is configured on your machine. Now we need to obtain the latest copy of [OpenWayback](https://github.com/iipc/openwayback) and install it. Please refer [How to Install](https://github.com/iipc/openwayback/wiki/How-to-install) guide for further details. In this setup we will assume that you have installed Wayback as ``ROOT`` application. Although you can choose to name it anything else, but the configurations are easier for ``ROOT`` application.
+
+Now we will focus on configuration files available in ``WEB-INF`` directory of Wayback application. Now let's have a look at the default ``wayback.xml`` file. Comments and unnecessary commented blocks have been removed to reduce the number of lines:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans-3.0.xsd"
+       default-init-method="init">
+
+  <bean class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+    <property name="properties">
+      <value>
+        wayback.basedir=/tmp/wayback
+        wayback.urlprefix=http://localhost:8080/wayback/
+      </value>
+    </property>
+  </bean>
+
+  <bean id="waybackCanonicalizer" class="org.archive.wayback.util.url.AggressiveUrlCanonicalizer" />
+
+  <bean id="resourcefilelocationdb" class="org.archive.wayback.resourcestore.locationdb.BDBResourceFileLocationDB">
+    <property name="bdbPath" value="${wayback.basedir}/file-db/db/" />
+    <property name="bdbName" value="DB1" />
+    <property name="logPath" value="${wayback.basedir}/file-db/db.log" />
+  </bean>
+
+<!--
+  <bean id="resourcefilelocationdb" class="org.archive.wayback.resourcestore.locationdb.FlatFileResourceFileLocationDB">
+    <property name="path" value="${wayback.basedir}/path-index.txt" />
+  </bean>
+-->
+
+  <import resource="BDBCollection.xml"/>
+<!--
+  <import resource="CDXCollection.xml"/>
+  <import resource="RemoteCollection.xml"/>
+  <import resource="NutchCollection.xml"/>
+-->
+
+  <import resource="ArchivalUrlReplay.xml"/>
+
+  <bean name="+" class="org.archive.wayback.webapp.ServerRelativeArchivalRedirect">
+    <property name="matchPort" value="8080" />
+    <property name="useCollection" value="true" />
+  </bean>
+
+  <bean name="standardaccesspoint" class="org.archive.wayback.webapp.AccessPoint">
+    <property name="accessPointPath" value="http://localhost:8080/wayback/"/>
+    <property name="internalPort" value="8080"/>
+    <property name="serveStatic" value="true" />
+    <property name="bounceToReplayPrefix" value="false" />
+    <property name="bounceToQueryPrefix" value="false" />
+    <property name="replayPrefix" value="${wayback.urlprefix}" />
+    <property name="queryPrefix" value="${wayback.urlprefix}" />
+    <property name="staticPrefix" value="${wayback.urlprefix}" />
+
+    <property name="collection" ref="localbdbcollection" />
+<!--
+    <property name="collection" ref="localcdxcollection" />
+-->
+
+    <property name="replay" ref="archivalurlreplay" />
+    <property name="query">
+      <bean class="org.archive.wayback.query.Renderer">
+        <property name="captureJsp" value="/WEB-INF/query/CalendarResults.jsp" />
+      </bean>
+    </property>
+
+    <property name="uriConverter">
+      <bean class="org.archive.wayback.archivalurl.ArchivalUrlResultURIConverter">
+        <property name="replayURIPrefix" value="${wayback.urlprefix}"/>
+      </bean>
+    </property>
+
+    <property name="parser">
+      <bean class="org.archive.wayback.archivalurl.ArchivalUrlRequestParser">
+        <property name="maxRecords" value="10000" />
+      </bean>
+    </property>
+  </bean>
+
+</beans>
+```
 
 [A work in progress...]
