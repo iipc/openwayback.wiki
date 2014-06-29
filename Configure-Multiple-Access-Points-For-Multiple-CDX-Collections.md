@@ -16,4 +16,14 @@ $ tree /archives
         └── news-20140418034624-001.warc.gz
 ```
 
+Suppose that our Wayback server has a domain name ``wayback.example.com`` and we want to setup three access points as follows:
+
+* ``/art/`` access point only searches in the ``art`` collection.
+* ``/news/`` access point only searches in the ``news`` collection.
+* ``/all/`` access point searches in all the collections and gives the composite result.
+
+# Indexing
+
+# Configuration
+
 [A work in progress...]
