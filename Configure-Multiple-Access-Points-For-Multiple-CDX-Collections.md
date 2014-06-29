@@ -30,7 +30,7 @@ In this case we will need one or more CDX indexes for each collection along with
 
     [TODO: Write a separate guide to describe the CDX generation.]
 
-Suppose that we have generated one CDX file and one path index file for the `art`` collection and similarly for the ``news`` collection. There can be more than one CDX files for each collection, but for the sake of simplicity, we are keeping one CDX file per collection. We have also created an additional path index file that contains the file and path listing of both the collections (this can be created by merging the two path index files and sorting them). Suppose that our archives directory now has the following directory structure:
+Suppose that we have generated one CDX file and one path index file for the ``art`` collection and similarly for the ``news`` collection. There can be more than one CDX files for each collection, but for the sake of simplicity, we are keeping one CDX file per collection. We have also created an additional path index file that contains the file and path listing of both the collections (this can be created by merging the two path index files and sorting them). Suppose that our archives directory now has the following directory structure:
 
 ```
 $ tree /archives
