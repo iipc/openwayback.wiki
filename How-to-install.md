@@ -16,8 +16,7 @@ Extract the .tar.gz file containing the webapp (.war) file:
 This will produce a folder named 'openwayback' containing two (2) folders (bin and lib) and the web application file: 'openwayback-(version).war'. 
 
 ### Building From Source
-Note! To build OpenWayback from source, you'll need [Apache Maven 2](http://maven.apache.org/) or higher.
-This involves the following steps:
+You'll need [Apache Maven 2](http://maven.apache.org/) or higher  to build OpenWayback from source, which involves the following steps:
 
 1. Download the source code from the OpenWayback GitHub repository using git: 
 `git clone https://github.com/iipc/openwayback.git`
