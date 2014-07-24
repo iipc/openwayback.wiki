@@ -9,7 +9,6 @@ I.e. how OpenWayback goes from an URL being requested and to serving up either a
 Additional topics on this are:
 
 * [[Configuring ZipNumCluster]]
-
 * [[Configuring a remote ResourceStore]]
 
 ## Configuring access point
