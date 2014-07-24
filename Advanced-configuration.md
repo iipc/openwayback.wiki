@@ -1,6 +1,6 @@
 # Advanced configuration
 
-OpenWayback configuration can, broadly, be divided into two categories:
+This page deals with advanced configuration options. Many of these require a considerable understanding of how OpenWayback operates under the hood. For the basics of getting OpenWayback up and running, see [[How to configure]].
 
 ## Configuring indexes
 
@@ -23,7 +23,7 @@ Alternative and additional access point configurations are provided in OpenWayba
 
 For more see:
 
-* [[AccessPoint]] Configuration overview
+* [[AccessPoint overview]]
 * [[Configuring Memento access]]
 * [[Configuring proxy replay mode]]
 
