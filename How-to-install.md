@@ -26,17 +26,19 @@ You'll need [Apache Maven 2](http://maven.apache.org/) or higher  to build OpenW
 Maven will build the web application, e.g. `openwayback-2.0.0.BETA.2-SNAPSHOT.war`. It will be located in the  `wayback-webapp/target` directory.
 
 ## Installation
-To install OpenWayback, you'll first need a running Apache Tomcat Installation. For instructions, please refer to the README file included with your Tomcat distribution. In the instructions below, $CATALINA_HOME is the directory where you install Tomcat.
+Apache Tomcat is required to run OpenWayback. Please refer to the README file in your Tomcat distribution For instructions. The instructions below assumes that Tomcat is installed under the directory $CATALINA_HOME.
 
-Important! You must rename the .war web application file to **ROOT.war** before deploying it to Tomcat.
+You must rename the .war web application file to **ROOT.war** before deploying it to Tomcat.
 
 Please follow these steps:
 
 1. Locate the .war file you built or downloaded. Rename it to **ROOT.war**.
 2. Place the ROOT.war file in the `webapps` folder of Tomcat, usually `$CATALINA_HOME/webapps/`.
 3. Wait for Tomcat to unpack the .war file.
-4. Customise base configuration file `wayback.xml` and possibly other XML configuration files. See "Basic Usage" below.
+4. Customise configuration file `wayback.xml` and possibly other XML configuration files. See "Basic Usage" below.
 5. Restart Tomcat.
+
+OpenWayback can also be deployed in a non-ROOT context. Please see Deploying OpenWayback in non-ROOT Context  for details.
 
 ## Basic Usage
 Wayback is configured through a series of Spring configuration files, the main one being `wayback.xml` which is located in: `$CATALINA_HOME/webapps/ROOT/WEB-INF/`.
