@@ -26,7 +26,7 @@ You'll need [Apache Maven 2](http://maven.apache.org/) or higher  to build OpenW
 Maven will build the web application, e.g. `openwayback-2.0.0.BETA.2-SNAPSHOT.war`. It will be located in the  `wayback-webapp/target` directory.
 
 ## Installation
-Apache Tomcat is required to run OpenWayback. Please refer to the README file in your Tomcat distribution For instructions. The instructions below assumes that Tomcat is installed under the directory $CATALINA_HOME.
+Apache Tomcat is required to run OpenWayback. Please refer to the README file in your Tomcat distribution For instructions. The instructions below assume that Tomcat is installed under the directory $CATALINA_HOME.
 
 You must rename the .war web application file to **ROOT.war** before deploying it to Tomcat.
 
