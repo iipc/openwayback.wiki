@@ -35,24 +35,8 @@ Please follow these steps:
 1. Locate the .war file you built or downloaded. Rename it to **ROOT.war**.
 2. Place the ROOT.war file in the `webapps` folder of Tomcat, usually `$CATALINA_HOME/webapps/`.
 3. Wait for Tomcat to unpack the .war file.
-4. Customise configuration file `wayback.xml` and possibly other XML configuration files. See "Basic Usage" below.
+4. Customise configuration file `wayback.xml` and possibly other XML configuration files. See [How to configure ](https://github.com/iipc/openwayback/wiki/How-to-configure) for details.
 5. Restart Tomcat.
 
 OpenWayback can also be deployed in a non-ROOT context. Please see Deploying OpenWayback in non-ROOT Context  for details.
 
-## Basic Usage
-Wayback is configured through a series of Spring configuration files, the main one being `wayback.xml` which is located in: `$CATALINA_HOME/webapps/ROOT/WEB-INF/`.
-
-The main parts of a configuration include the wayback collection, the index (BDB or CDX) source and the archive (WARC, ARC) files.
-
-### The access URL for the collection
-By default, OpenWayback assumes deployment as ROOT context (ROOT.war) with an AccessPoint called wayback. The default URL for accessing OpenWayback is:
-`http://localhost:8080/wayback/`.
-TODO: How to change the context to something other than ROOT.
-
-### Collection Index
-By default, OpenWayback will create a BDBCollection that uses automatic indexing (BDB indexing). You can point to a folder of WARCs and it will perform the indexing for you, storing it the results in a local Berkley Database instance (hence BDB).
-
-Many archiving institutions generate so-called CDX files from the WARCs and point Wayback at those two sets of resources. This is known as a CDX Collection, and the CDX provides a way to look up a URL and find which WARCs contain copies of it. 
-
-You choose between the two options by modifying the relevant Spring configuration files. Please see the [the configuration instructions](https://github.com/iipc/openwayback/wiki/How-to-configure) for information.
