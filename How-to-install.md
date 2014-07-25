@@ -38,5 +38,5 @@ Please follow these steps:
 4. Customise configuration file `wayback.xml` and possibly other XML configuration files. See [How to configure ](https://github.com/iipc/openwayback/wiki/How-to-configure) for details.
 5. Restart Tomcat.
 
-OpenWayback can also be deployed in a non-ROOT context. Please see Deploying OpenWayback in non-ROOT Context  for details.
+OpenWayback can also be deployed in a non-ROOT context. Please see [Deployuing OpenWayack in non-ROOT context](https://github.com/iipc/openwayback/wiki/Deploying-OpenWayback-in-non-ROOT-Context)  for details.
 
