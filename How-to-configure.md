@@ -66,9 +66,11 @@ OpenWayback ships with several command line tools in addition to the WAR file. I
 
 To generate a CDX file of the contents of a single ARC or WARC you simple invoke:
 
-```bash
+```
 $WAYBACK_HOME/bin/cdx-indexer <ARCHIVE-FILE> <CDX-FILE>
 ```
+
+Here `$WAYBACK_HOME` refers to the directory created when you untarred the distribution tarball as discussed in the [[installation instructions|How to install]]. 
 
 This will generate a CDX called `CDX-FILE` for the contents of `ARCHIVE-FILE`.
 
