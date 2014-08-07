@@ -3,7 +3,7 @@ For developers, this page provides a technical overview of how the OpenWayback c
 A primary reference for this topic is Brad Tofel's "[Wayback for Accessing Web Archives](http://iwaw.europarchive.org/07/IWAW2007_tofel.pdf)," published in IWAW`07, where the architecture of the original Wayback developed at the Internet Archive is described. What is described therein has largely remained unchanged in recent versions of the OpenWayback [confirmation needed].
 
 TODO: Illustrative diagrams needed.
-TODO: Incorporate architectural bits and pieces (including diagrams) from old Sourceforge documentation
+TODO: Incorporate architectural bits and pieces (including diagrams) from [old Sourceforge documentation](http://archive-access.sourceforge.net/projects/wayback/administrator_manual.html).
 
 ## FileLocationDB
 The Location Database provides a mapping between ARC/WARC file names and the absolution location of those ARC/WARC files. Absolute location, in this case, can refer to either HTTP URLs or absolute paths to files on the local file system. 
