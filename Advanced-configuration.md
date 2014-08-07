@@ -29,4 +29,5 @@ For more see:
 
 ## Other configuration
 
-[[Configuring access control]]
+* [[Deploying WAR in non ROOT context|Deploying OpenWayback in non ROOT Context ]]
+* [[Configuring access control]]
