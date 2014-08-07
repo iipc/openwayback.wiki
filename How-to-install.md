@@ -2,7 +2,7 @@
 - **Java:** [Oracle Java version 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or higher. 
 - **Tomcat:** [Apache Tomcat version 6.0](http://tomcat.apache.org/download-60.cgi) or higher.
 
-Please note that the recommended operating environment for OpenWayback is UNIX/Linux and is assumed in this documentation.
+Please note that the recommended operating environment for OpenWayback is UNIX/Linux and this is assumed in this documentation.
 
 ## Download OpenWayback
 OpenWayback is packaged as a web application file (.war file). You can choose to download the binary distribution or build from source.
@@ -16,7 +16,7 @@ Extract the .tar.gz file containing the webapp (.war) file:
 This will produce a folder named 'openwayback' containing two (2) folders (bin and lib) and the web application file: 'openwayback-(version).war'. 
 
 ### Building From Source
-You'll need [Apache Maven 2](http://maven.apache.org/) or higher  to build OpenWayback from source, which involves the following steps:
+You'll need [Apache Maven 2](http://maven.apache.org/) or higher to build OpenWayback from source, which involves the following steps:
 
 1. Download the source code from the OpenWayback GitHub repository using git: 
 `git clone https://github.com/iipc/openwayback.git`
@@ -38,5 +38,5 @@ Please follow these steps:
 4. Customise configuration file `wayback.xml` and possibly other XML configuration files. See [How to configure ](https://github.com/iipc/openwayback/wiki/How-to-configure) for details.
 5. Restart Tomcat.
 
-OpenWayback can also be deployed in a non-ROOT context. Please see [Deployuing OpenWayack in non-ROOT context](https://github.com/iipc/openwayback/wiki/Deploying-OpenWayback-in-non-ROOT-Context)  for details.
+OpenWayback can also be deployed in a non-ROOT context. Please see [Deploying OpenWayback in non-ROOT context](https://github.com/iipc/openwayback/wiki/Deploying-OpenWayback-in-non-ROOT-Context)  for details.
 
