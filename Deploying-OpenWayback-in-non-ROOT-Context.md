@@ -1,8 +1,8 @@
 OpenWayback by default assumes deployment as ROOT context (ROOT.war) with an AccessPoint called wayback. The default URL for accessing OpenWayback is: `http://localhost:8080/wayback/`.
 
-OpenWayback can also be installed in a non-ROOT context (e.g. mycontext). `wayback.xml` need to be configured to reflect. The default AccessPoint URL would then be `http://localhost:8080/mycontext/wayback/`.
+OpenWayback can also be installed in a non-ROOT context (e.g. mycontext). For this `wayback.xml` needs to be configured to accordingly. The default AccessPoint URL would then be `http://localhost:8080/mycontext/wayback/`.
 
-### Configuring wayback.xml for the non-ROOT context
+### Configuring wayback.xml for deployment in a non-ROOT context
 
 Edit `wayback.xml` as follows to change the `wayback.url.prefix` to include `mycontext`:
 
