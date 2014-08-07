@@ -19,34 +19,4 @@ Edit `wayback.xml` as follows to change the `wayback.url.prefix` to include `myc
     </property>
   </bean>
 ```
-and for the AccessPoint:
-```xml
-  <bean name="standardaccesspoint" class="org.archive.wayback.webapp.AccessPoint">
-    <property name="accessPointPath" value="/wayback/"/>
-    <property name="internalPort" value="${wayback.url.port}"/>
-    <property name="serveStatic" value="true" />
-    <property name="bounceToReplayPrefix" value="false" />
-    <property name="bounceToQueryPrefix" value="false" />
-
-	<!--
-	  These properties enable customized handling of query, replay, and static
-	  requests by different URL prefixes
-	-->
-	
-    <property name="replayPrefix" value="${wayback.url.prefix}/wayback/" />
-    <property name="queryPrefix" value="${wayback.url.prefix}/wayback/" />
-    <property name="staticPrefix" value="${wayback.url.prefix}/wayback/" />
-
-    ...
-
-    <property name="uriConverter">
-      <bean class="org.archive.wayback.archivalurl.ArchivalUrlResultURIConverter">
-        <property name="replayURIPrefix" value="${wayback.url.prefix}/wayback/"/>
-      </bean>
-    </property>
-
-    ...
-
-  </bean>
-```
 Restart Tomcat.
