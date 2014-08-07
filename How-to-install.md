@@ -59,9 +59,9 @@ To skip unit test add `-Dmaven.test.skip=true` to the command. This is mostly us
 OpenWayback consists of several sub-modules, all of which are built when this method is invoked in the root of the project. You can also build the individual modules by changing into those directories, but this may cause Maven to fetch other OpenWayback modules from online repositories, rather than building on the downloaded code.
 
 #### 3. Locate the Build Artifacts
-Once you've built OpenWayback as described above, you can find the full binary distribution under `dist/target/`. You can then untar it and use in the same way that you'd use a pre-built distribution downloaded from the Internet and discussed above.
+Once you've built OpenWayback as described above, you can find the full binary distribution under `openwayback/dist/target/`. You can then untar it and use in the same way that you'd use a pre-built distribution downloaded from the Internet and discussed above.
 
-If you just need the WAR file (and not the various command line tools, such as the `cdx-indexer`) you can get that directly from `wayback-webapp/target/`. It is the same file as the one added to the distribution tarball.
+If you just need the WAR file (and not the various command line tools, such as the `cdx-indexer`) you can get that directly from `openwayback/wayback-webapp/target/`. It is the same file as the one added to the distribution tarball.
 
 
 ## Installation
