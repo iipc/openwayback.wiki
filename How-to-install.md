@@ -35,8 +35,8 @@ Please follow these steps:
 1. Locate the .war file you built or downloaded. Rename it to **ROOT.war**.
 2. Place the ROOT.war file in the `webapps` folder of Tomcat, usually `$CATALINA_HOME/webapps/`.
 3. Wait for Tomcat to unpack the .war file.
-4. Customise configuration file `wayback.xml` and possibly other XML configuration files. See [How to configure ](https://github.com/iipc/openwayback/wiki/How-to-configure) for details.
+4. Customise configuration file `wayback.xml` and possibly other XML configuration files. See [[How to configure|How to configure]] for details.
 5. Restart Tomcat.
 
-OpenWayback can also be deployed in a non-ROOT context. Please see [Deploying OpenWayback in non-ROOT context](https://github.com/iipc/openwayback/wiki/Deploying-OpenWayback-in-non-ROOT-Context)  for details.
+OpenWayback can also be deployed in a non-ROOT context. Please see [[Deploying OpenWayback in non-ROOT|Deploying OpenWayback in non ROOT Context]]  for details.
 
