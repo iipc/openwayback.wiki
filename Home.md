@@ -11,11 +11,12 @@ If you want to keep in touch with what's going on, you should [join the OpenWayb
 * [[How to configure]]
 * [[How to create a WAR overlay|Creating a WAR overlay]]
 * [[How to upgrade]]
-* [[Technical overview]]
+* [[Architecture overview]]
 * Release history (continuing [as here](http://iipc.github.io/openwayback/2.0.0.BETA.2/#News))
 
 ## Developer Documentation
 
+* [[Technical overview]]
 * [[How to report bugs and request new features/enhancements|Features Enhancements & Bug Reports]]
 * [[How to contribute]]
 * [[Build management]]
