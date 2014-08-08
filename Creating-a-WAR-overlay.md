@@ -65,9 +65,9 @@ Then in the POM's plugin section, add:
     </configuration>
 </plugin>
 ```
-You can now replace files in OpenWayback by adding them in the same place in your project. E.g. the `wayback.xml` file is located under `src/main/webapp/WEB-INF/wayback.xml` and the `WaybackUI.properties` file can be found under `src/main/resources/WaybackUI.properties`
+You can now replace files in OpenWayback by adding them in the same place in your project. E.g. the `wayback.xml` file is located under `src/main/webapp/WEB-INF/wayback.xml` and the `WaybackUI.properties` file can be found under `src/main/resources/WaybackUI.properties`.
 
-Any file in the `wayback-webapp` sub-project, can thus be replaced. 
+Any file in the `wayback-webapp` sub-project can thus be replaced. 
 
 You can also add your own JSP pages and even Java classes. Doing so will, however, require modifying the `wayback.xml` more extensively to wire the new functionality in. Basically, any aspect of the web application can be overridden.
 
@@ -85,7 +85,7 @@ Note that this only generates the WAR file for deployment in Tomcat. If you are 
 
 ## Sample overlay project
 
-An example of doing this is available as a sample project here on Github: https://github.com/iipc/openwayback-sample-overlay
+An example of doing this is available as a sample project here on Github: https://github.com/iipc/openwayback-sample-overlay.
 
 ## Working in Eclipse
 
