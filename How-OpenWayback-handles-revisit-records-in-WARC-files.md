@@ -25,7 +25,7 @@ I.e. the WARC-Record-ID of the original.
 
 Unfortunately, this hasn't typically been done. In practice no one has an index of **WARC-Record-IDs**. Indexes are always of the *URL+Timestamp* variety.
 
-Consequently a lot of WARCs exist where there is no pointer at the original record. It can only be presumed that it has the same **WARC-Target-URI** as the revisit record and that **WARC-Payload-Digest** matches. 
+Consequently, a lot of WARCs exist where there is no pointer at the original record. It can only be presumed that it has the same **WARC-Target-URI** as the revisit record and that **WARC-Payload-Digest** matches. 
 
 To resolve this the [IIPC's Harvesting Working Group published the following recommendation](https://docs.google.com/document/d/1QyQBA7Ykgxie75V8Jziz_O7hbhwf7PF6_u9O6w6zgp0):
 
@@ -39,12 +39,12 @@ To resolve this the [IIPC's Harvesting Working Group published the following rec
 >
 > Additionally, the use of fields specifying the actual WARC file name and offsets where the record can be found should be discouraged as it is potentially very brittle.
 
-It is the IIPC's position that this should be treated as if it were part of the official specification and it may be included in the next revision of the WARC specification.
+It is the IIPC's position that this should be treated as if it were part of the official specification, and it may be included in the next revision of the WARC specification.
 
 
 ### OpenWayback's handling of Identical Payload Digest records
 
-When OpenWayback encounters a revisit record using this profile it will, in addition to the usual WARC sanity checks, see if it conforms to the IIPC HWG's recommendation and contains the **WARC-Refers-To-Target-URI** and **WARC-Refers-To-Date**
+When OpenWayback encounters a revisit record using this profile it will, in addition to the usual WARC sanity checks, see if it conforms to the IIPC HWG's recommendation and contains the **WARC-Refers-To-Target-URI** and **WARC-Refers-To-Date**.
 
 If both are present, it will consult the resource index using the values provided. The **WARC-Payload-Digest** of the revisit and target record is compared. Assuming they match the document body of the target will then be used, otherwise an error is reported. If the revisit record contains a response header it is used. Otherwise OpenWayback will report that no response header is available. The response header of the original record is not a suitable substitute.
 
