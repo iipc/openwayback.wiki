@@ -1,9 +1,9 @@
 # Configuring OpenWayback
-This document outlines the core configuration element needed to get OpenWayback up and running, including building your CDX index. 
+This document outlines the core configuration element needed to get OpenWayback up and running, including building your CDX index.
 
 For advanced options see [[Advanced configuration]] 
 
-As describe in [[How to install]] OpenWayback typically runs inside a [Tomcat](http://tomcat.apache.org/) web server deployed on a Linux or Unix system. The following documentation assumes this is the case and that the reader is generally familiar with both Tomcat and the [bash command shell](https://www.gnu.org/software/bash/) commonly found on Linux and Unix operating systems.
+As described in [[How to install]] OpenWayback typically runs inside a [Tomcat](http://tomcat.apache.org/) web server deployed on a Linux or Unix system. The following documentation assumes this is the case and that the reader is generally familiar with both Tomcat and the [bash command shell](https://www.gnu.org/software/bash/) commonly found on Linux and Unix operating systems.
 
 ## The configuration file
 
@@ -35,10 +35,10 @@ To get started with OpenWayback you only need to edit a few of the properties sp
 </bean>
 ```
 
-* **Directories** These are settings that direct the BDB indexing
- * **wayback.basedir** should point at a directory where OpenWayback can store its internal state and keep temporary files
+* **Directories** These are settings that direct the BDB indexing.
+ * **wayback.basedir** should point at a directory where OpenWayback can store its internal state and keep temporary files.
 
- * **wayback.archivedir** points at two directories where OpenWayback can find ARC and/or WARC files. OpenWayback will search these two directories recursively. By default they are relative to the `basedir` but you may specify any fully qualified path. Do note, that it may take OpenWayback a very long time to process a large collection of ARC/WARC files. For larger collections, you should read on about how to use CDX indexes. If you need to specify more than two directories, you will need to edit the `BDBCollection.xml` configuration file. 
+ * **wayback.archivedir** points at two directories where OpenWayback can find ARC and/or WARC files. OpenWayback will search these two directories recursively. By default they are relative to the `basedir` but you may specify any fully qualified path. Do note, it may take OpenWayback a very long time to process a large collection of ARC/WARC files. For larger collections, you should read on about how to use CDX indexes. If you need to specify more than two directories, you will need to edit the `BDBCollection.xml` configuration file. 
 
 * **Web access** These are more general settings telling OpenWayback how the webserver hosting it is configured.
 
@@ -126,7 +126,7 @@ You then need to configure your access point to use the CDX collection. Further 
 -->
 ```
 
-Simply comment out or remove the reference to `localbdbcollection` and uncomment the reference to `localcdxcollection`
+Simply comment out or remove the reference to `localbdbcollection` and uncomment the reference to `localcdxcollection`.
 
 OpenWayback will now expect to find a single CDX index at `wayback.basedir/cdx-index/index.cdx`. If you only have one CDX index file you can simply leave it at that.
 
@@ -176,7 +176,7 @@ WARCNAME002.warc.gz	http://example.com/WARCS02/WARCNAME001.arc.gz
 
 The first field should be as it is in the CDX index (9th or 10th field).
 
-OpenWayback does not provide any special tools for generating this file. It should however, be fairly straightforward to do so with *nix tools.
+OpenWayback does not provide any special tools for generating this file. It should, however, be fairly straightforward to do so with *nix tools.
 
 The following script is an example of how this might be accomplished assuming all ARC/WARC files share a root directory:
 ```bash
