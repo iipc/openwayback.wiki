@@ -6,7 +6,7 @@ Also, the default CI configuration has been extended so that each commit to the 
 
 ## Release Procedure
 
-Like SNAPSHOT deployment, publication of releases requires SonaType credentials with access to the org.netpreserve namespace. You can use the comments on the [original ticket for that namespace][6] in order to request the appropriate permissions. Full details of how to perform releases are in the [Sonatype guide][7]
+Like SNAPSHOT deployment, publication of releases requires SonaType credentials with access to the org.netpreserve namespace. You can use the comments on the [original ticket for that namespace][6] in order to request the appropriate permissions. Full details of how to perform releases are in the [Sonatype guide][7].
 
 [1]: https://travis-ci.org/
 [2]: https://travis-ci.org/ukwa/openwayback
