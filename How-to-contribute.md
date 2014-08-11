@@ -18,3 +18,19 @@ Make any changes that are necessary within the branch. Avoid making unnecessary 
 Once your changes are, in your opinion, ready for inclusion in the project, please raise pull request. You can explain your choices in how this issue was addressed in the issue tracker, as part of the pull-request and/or via the [OpenWayback developers mailing list](https://groups.google.com/forum/#!forum/openwayback-dev).
 
 Pull requests are reviewed by the core commiters of the project. As noted earlier, any work that significantly affects the codebase should be discussed in advance on the [mailing list](https://groups.google.com/forum/#!forum/openwayback-dev) to improve the chances of it being included in the core project.
+
+## Acknowledgements
+
+Members (developers and others with direct commit privileges) and contributors are recorded in the relevant fields of the projects POM and displayed on the Maven site's "Project team" page. If you wish to be included, update the relevant section as per the following and include it in your pull request or as a separate pull request.
+
+For members (developers section of POM) the following fields should be used:
+
+* name
+* url - should point at Github account (e.g. https://github.com/kris-sigur). The heading for this has been changed from "URL" to "Github Profile"
+* organization - The English form of your organizations name. In case of contractors, please use the organizations that is paying for your work.
+* organizationUrl - Please use this for the homepage of the organization referenced above.
+* Roles/role - May be omitted. Will likely evolve a bit over time
+
+Other fields should not be used. It's just clutter on the page.
+
+For contributors, it is sufficient to post your name (although you are welcome to provide additional data as per the members)
