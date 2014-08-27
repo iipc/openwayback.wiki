@@ -2,5 +2,5 @@ Wayback is an open source Java application designed to query and access archived
 
 The Internet Archive (IA), also a member of the IIPC, handed over the lead repository of OSWM to the IIPC, who launched the OpenWayback project in October 2012. The objectives of the project are to address common requirments, and to set up stable testing and release processes so that changes from all parties (including the IA) could be tested across a range of deployment contexts in different organisations before making it into an ‘official’ release.
 
-The Internet Archive continues to develop Wayback. The latest IA Wayback fork can be found at [https://github.com/internetarchive/wayback/](https://github.com/internetarchive/wayback/). The intention is to include and merge changes in the IA fork so that the two forks do not diverge significantly.
+The Internet Archive continues to develop Wayback. The latest IA Wayback fork can be found at [https://github.com/internetarchive/wayback/](https://github.com/internetarchive/wayback/). The intention is to include and merge changes on the IA fork so that the two forks do not diverge significantly.
 
