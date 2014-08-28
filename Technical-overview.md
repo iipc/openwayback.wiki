@@ -37,11 +37,12 @@ When using the automatic indexing functionality, you need to provide a list of R
 
 ## Canonicalization Scheme
 Currently OpenWayback includes only a single reference implementation of a canonicalization scheme, which is currently called AggressiveUrlCanonicalizer. This implementation provides the following canonicalization:
-- www# removal http://www.example.com => example.com, http://www13.example.com => example.com 
-- user info removal http://user@example.com => example.com, http://user:password@example.com => example.com, 
-- default port removal http://example.com:80 => example.com, 
-- session ID removal http://www.example.com/(S(a63098d96360a63098d96360))/page1.aspx => example.com/page1.aspx (and other common session ID path injection schemes) 
-- path and CGI argument lowercasing http://www.example.com/Interviews.cgi?Interview=Left => example.com/interviews.cgi?interview=left 
-- extra query argument delimiter removal http://www.example.com/Interviews.cgi?Interview=Left& => example.com/interviews.cgi?interview=left 
-- unneeded query specifier removal http://www.example.com/Interviews.cgi? => example.com/interviews.cgi
+- www# removal: `http://www.example.com => example.com`, `http://www13.example.com => example.com`.
+- user info removal: `http://user@example.com => example.com`, `http://user:password@example.com => example.com`.
+- default port removal: `http://example.com:80 => example.com`. 
+- session ID removal: `http://www.example.com/(S(a63098d96360a63098d96360))/page1.aspx => example.com/page1.aspx` (and other common session ID path injection schemes).
+- path and CGI argument lowercasing: `http://www.example.com/Interviews.cgi?Interview=Left => example.com/interviews.cgi?interview=left`. 
+- extra query argument delimiter removal: `http://www.example.com/Interviews.cgi?Interview=Left& => example.com/interviews.cgi?interview=left`.
+- unneeded query specifier removal: `http://www.example.com/Interviews.cgi? => example.com/interviews.cgi`.
+
 These heuristics generally lead to correcting many common URL lookup problems, but in some cases, these operation do the wrong thing, typically by making content which is actually different appear to be the same thing.
