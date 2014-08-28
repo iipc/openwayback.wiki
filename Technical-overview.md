@@ -34,3 +34,14 @@ The FileProxyServlet can be used to make all ARC/WARC files accessible within a 
 When using the automatic indexing functionality, you need to provide a list of ResourceFileSource objects to the ResourceFileSourceUpdater class. Wayback currently contains 2 ResourceFileSource implementations: 
 - DirectoryResourceFileSource will recursively scan a local directory for ARC/WARC files (ending with: .arc, .arc.gz, .warc, or .warc.gz). The 'name' property of each DirectoryResourceFileSource must be unique, and consist of valid filename characters. 
 - JspUrlResourceFileSource is a highly experimental implementation which executes a local .jsp file, passing the 'url' parameter to the .jsp. The local .jsp is expected to produce output of the form (NAME URL) for all ARC/WARC files appearing under the argument url prefix, presumably by parsing the directory index HTML from the server hosting 'url'.
+
+## Canonicalization Scheme
+Currently OpenWayback includes only a single reference implementation of a canonicalization scheme, which is currently called AggressiveUrlCanonicalizer. This implementation provides the following canonicalization:
+- www# removal http://www.example.com => example.com, http://www13.example.com => example.com 
+- user info removal http://user@example.com => example.com, http://user:password@example.com => example.com, 
+- default port removal http://example.com:80 => example.com, 
+- session ID removal http://www.example.com/(S(a63098d96360a63098d96360))/page1.aspx => example.com/page1.aspx (and other common session ID path injection schemes) 
+- path and CGI argument lowercasing http://www.example.com/Interviews.cgi?Interview=Left => example.com/interviews.cgi?interview=left 
+- extra query argument delimiter removal http://www.example.com/Interviews.cgi?Interview=Left& => example.com/interviews.cgi?interview=left 
+- unneeded query specifier removal http://www.example.com/Interviews.cgi? => example.com/interviews.cgi
+These heuristics generally lead to correcting many common URL lookup problems, but in some cases, these operation do the wrong thing, typically by making content which is actually different appear to be the same thing.
