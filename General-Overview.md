@@ -6,7 +6,7 @@ The Internet Archive continues to develop Wayback. The latest IA Wayback fork ca
 
 OpenWayback supports two access or Replay modes: "Archival URL" and "Proxy".
 
-In Archival URL replay mode, archived content is modified as it is returned to users.  Specifically, this includes altering HTML documents by rewriting FRAME:SRC attributes, updating or inserting BASE:HREF attributes, and inserting JavaScript at the end of the document. This inserted JavaScript executes in the client browser and is responsible for rewriting hyperlink anchors and embedded objects found in the page so they refer back into the Wayback Replay UI service. 
+In Archival URL mode, archived content is modified as it is returned to users.  Specifically, this includes altering HTML documents by rewriting FRAME:SRC attributes, updating or inserting BASE:HREF attributes, and inserting JavaScript at the end of the document. This inserted JavaScript executes in the client browser and is responsible for rewriting hyperlink anchors and embedded objects found in the page so they refer back into the Wayback Replay UI service. 
 
 In Proxy URL mode the Wayback Replay UI acts as an HTTP proxy server, allowing users to configure their browsers to proxy all HTTP requests through Wayback. No hyperlink alteration is needed – content just works as-is.  Any hyperlink references found in replayed documents will automatically be requested though Wayback, including dynamic content, such as embedded Flash or Java objects, and hyperlink references constructed by JavaScript found in the original page. 
 
