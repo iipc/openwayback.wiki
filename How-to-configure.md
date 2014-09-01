@@ -76,7 +76,7 @@ This will generate a CDX called `CDX-FILE` for the contents of `ARCHIVE-FILE`.
 
 The `cdx-indexer` does have a few option for configuring the exact nature of the CDX file. However, the default options are typically correct if you are using the `cdx-indexer` from the same OpenWayback distribution as the WAR web application comes from.
 
-This generates an *unsorted* CDX file for one archive. You will need to either manually or (and this is recommended) via script generate a CDX file for each and every ARC and WARC file you have.
+This generates an *unsorted* CDX file for one archive. You will need to either manually or (and this is recommended) via script generate a CDX file for each and every ARC and WARC file you have. This process is largely limited by I/O and running multiple `cdx-indexer` instances in parallel can be useful, especially if the CDXs are spread over many physical HDDs. The exact number of instances to use depends entirely on your hardware.
 
 Then you need to merge and sort the resultant files to get a CDX index file. As you'll see, OpenWayback can handle multiple CDX index files. However, we do recommend merging them until each file is at least 10 GB assuming the filesystem allows large files. There is no limit to the size of CDX index files other than those imposed by the filesystem being used. 
 
