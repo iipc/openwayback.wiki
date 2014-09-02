@@ -1,10 +1,51 @@
-Full details of how to perform releases are in the [Sonatype guide][7] - here we present a breakdown of the major steps, and add some additional details concerning documentation.
+Full details of how to perform releases are in the [Sonatype guide][1] - here we present a breakdown of the major steps, and add some additional details concerning documentation.
 
 ## Step 1: Credentials
 
 Like SNAPSHOT releases, publication of releases requires SonaType credentials with access to the org.netpreserve namespace. In the case of [[Build management]], this can be done with static authorisation keys held in the [config](https://github.com/iipc/travis).
 
-However, full releases must be performed manually, and so we must ensure that various users have the rights to do this. We can add comments on the [original ticket for that namespace][6] in order to request the appropriate permissions. 
+However, full releases must be performed manually, and so we must ensure that various users have the rights to do this. We can add comments on the [original ticket for that namespace][2] in order to request the appropriate permissions. 
 
-[6]: https://issues.sonatype.org/browse/OSSRH-5333
-[7]: https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide
+In order to sign the build artefacts, the individual performing the release must also create an appropriate PGP signature. Again, [Sonatype provide detailed information on how to set this up][3].
+
+## Step 2: Documentation
+
+For each project, the documentation should be up to date. In particular, the log of changes to the code should record each of the issues and pull-requests that have been resolved since the last release.
+
+For [webarchive-commons](https://github.com/iipc/webarchive-commons) this is in the [CHANGES.md](https://github.com/iipc/webarchive-commons/blob/master/CHANGES.md) file.
+
+For OpenWayback, the full details are in [release_notes.xml](https://github.com/iipc/openwayback/blob/master/src/site/xdoc/release_notes.xml). Furthermore, each release should be briefly summarised in [index.xml](https://github.com/iipc/openwayback/blob/master/src/site/xdoc/index.xml)
+
+
+## Step 3: Maven Release Process
+
+Following [the appropriate Sonatype guidelines](http://central.sonatype.org/pages/apache-maven.html), we can now perform the actual release. As mentioned above, you need to have your credentials set up (including your Sonatype username/password in your ~/.m2/settings.xml), and you also need the full JDK available so the build process can run javadoc.
+
+The IIPC repository should be checked out, and committed and pushed, including any documentation changes. From there, you run this:
+
+    $ mvn release:prepare
+
+This asks for the release version and the new version, does a 'dry run' of the release process, tags the repository, and pushes the tag (I think!). Then, you do this:
+
+    $ mvn release:perform
+
+This checks out the tagged version and runs the release process on it. This means building, running tests, generating the javadoc, tagging the build artefacts, and uploading the artefacts to the Sonatype release server. For OpenWayback, the build process also uploads a the Maven site documentation to GitHub Pages, just as for a SNAPSHOT build.
+
+### When the build goes wrong
+
+Occasionally, the build process can go a bit wrong. You can use:
+
+    $ mvn release:rollback
+
+to change the Maven POM back to the original version. However, note that you will have to delete the tagged version from git before you can attempt to re-release that version, and that the tag will also need to be deleted from the remote (origin). Google 'git delete remote tag' for details.
+
+## Step 4: Close and Release to Maven Central
+There are two more final steps to carry out, via the Sonatype system. Go to https://oss.sonatype.org/, login, and go to [staging repositories](https://oss.sonatype.org/#stagingRepositories). Your release package should be on that list (usually at the bottom, so you can change the Repository sort order to see it at the top).
+
+You can look inside and check it looks ok. If so, select it, and select 'Close'. This closes the release, and so prevents any additional artefacts being added to the same package. This also performs some validation checks, which can take a little while.
+
+Eventually, after a refresh, the package will be marked as closed. You can then select it and click 'Release'. This will release the binary package and, after a couple of hours, you package will show up in [Maven Central](http://search.maven.org/#search|ga|1|org.netpreserve).
+
+[1]: http://central.sonatype.org/pages/ossrh-guide.html
+[2]: https://issues.sonatype.org/browse/OSSRH-5333
+[3]: http://central.sonatype.org/pages/working-with-pgp-signatures.html
