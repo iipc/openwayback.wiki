@@ -21,6 +21,10 @@ If you want to keep in touch with what's going on, you should [join the OpenWayb
 * [[How to contribute]]
 * [[Build management]]
 * [[Development Roadmap]]
-* [[PROPOSAL: Web Archive Replay Test Suite]]
+* [[Release Procedure]]
 * [Maven Project Site Documentation for 2.0.0.BETA.2](http://iipc.github.io/openwayback/2.0.0.BETA.2/) which is a long way out of date and needs revising.
-* See also [Wayback Player](https://github.com/ukwa/webarchive-explorer#wayback-player)
+
+### Ideas
+* Embed the [Wayback Player](https://github.com/ukwa/webarchive-explorer#wayback-player)?
+* [[PROPOSAL: Web Archive Replay Test Suite]]
+
