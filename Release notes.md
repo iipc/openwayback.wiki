@@ -26,7 +26,7 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 * Provided an [OpenWayback Sample Overlay](https://github.com/iipc/openwayback-sample-overlay). 
 * Carried out and documented manual testing.[#80]
 (https://github.com/iipc/openwayback/issues/80) 
-* Updated and improved documentation (as on the [wiki]) (https://github.com/iipc/openwayback/wiki)
+* Updated and improved documentation (as on the [wiki](https://github.com/iipc/openwayback/wiki)wiki). 
 * Renamed artefacts and repositories “webarchive-commons” and updated POMs. [#90] (https://github.com/iipc/openwayback/issues/90) 
 
 ### Bug fixes
