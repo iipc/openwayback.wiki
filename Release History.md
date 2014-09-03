@@ -10,7 +10,7 @@ OpenWayback BETA 1 release mainly reflects the move of ownership of the lead rep
 
 _**The following releases of the Open Source Wayback Machine (OSWM) were made by the Internet Archive, who led its development since 2005. The on-going development of Wayback was handed over to the International Internet Preservation Consortium (IIPC) in October 2013, when the OpenWayback project was launched. For more details please see [https://github.com/iipc/openwayback/wiki/General-Overview](https://github.com/iipc/openwayback/wiki/General-Overview). **_
 
-_**## New Release – 1.8.0, 18/12/2013**_
+## New Release – 1.8.0, 18/12/2013
 Release notes not available.
 
 ## New Release – 1.7.0, 09/02/2013
