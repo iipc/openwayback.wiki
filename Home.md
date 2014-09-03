@@ -1,4 +1,4 @@
-Welcome to the OpenWayback wiki!
+Welcome to the OpenWayback wiki.
 
 OpenWayback is the open source project aimed to develop the Wayback Machine, the key software used by web archives worldwide to replay back archived websites in the user's browser. OpenWayback is supported by the members of the International Internet Preservation Consortium (IIPC). 
 For more background information, please see the [[General Overview]] page.
