@@ -69,5 +69,5 @@ Release 0.4.0 offers many new features and improvements, including:
 * live web robots.txt caching and retroactive compliance.
 * "Classic" Wayback Machine query User Interface.
 
-# First Release - 0.2.0, 12/09/2005
+## First Release - 0.2.0, 12/09/2005
 First public release of the open source wayback.
