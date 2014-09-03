@@ -8,7 +8,7 @@ OpenWayback BETA 2 release includes bug fixes and a number of enhancements, incl
 OpenWayback BETA 1 release mainly reflects the move of ownership of the lead repository from the Internet Archive to the IIPC. This includes a set of changes to the IA codebase to make it more independent of their build server and some non-public artefacts. Moreover, it includes updates from the internetarchive/wayback fork, corresponding to the move of critical code from internetarchive/heritrix3 to iipc/iipc-web-commons.
 [https://github.com/iipc/openwayback/tree/openwayback-2.0.0.BETA.1](https://github.com/iipc/openwayback/tree/openwayback-2.0.0.BETA.1)
 
-_**The following releases of the Open Source Wayback Machine (OSWM) were made by the Internet Archive, who led its development since 2005. The on-going development of Wayback was handed over to the International Internet Preservation Consortium (IIPC) in October 2013, when the OpenWayback project was launched. For more details please see [https://github.com/iipc/openwayback/wiki/General-Overview](https://github.com/iipc/openwayback/wiki/General-Overview). **_
+**_The following releases of the Open Source Wayback Machine (OSWM) were made by the Internet Archive, who led its development since 2005. The on-going development of Wayback was handed over to the International Internet Preservation Consortium (IIPC) in October 2013, when the OpenWayback project was launched. For more details please see [https://github.com/iipc/openwayback/wiki/General-Overview](https://github.com/iipc/openwayback/wiki/General-Overview)._** 
 
 ## New Release – 1.8.0, 18/12/2013
 Release notes not available.
