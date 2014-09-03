@@ -1,4 +1,4 @@
-OpenWayback is supported the International Internet Preservation Consortium (IIPC) and the member institutions with which the contributors of the project are affiliated.
+OpenWayback is enabled and supported by the International Internet Preservation Consortium (IIPC) and the member institutions with which the contributors of the project are affiliated.
 
 ## OpenWayback 2.0.0 Release – forthcoming September 2014
 
