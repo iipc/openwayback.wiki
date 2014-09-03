@@ -11,36 +11,32 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 
 ## OpenWayback BETA 2 Release 
 ### Features
-* Added PrefixFieldCollapser and RegexFieldMatcher to CDX server. #7 
 
-•	Added support for WARC Revisit including URL-Agnostic.
-https://github.com/iipc/openwayback/issues/21
-•	Added support for WARC metadata records.
-https://github.com/iipc/openwayback/issues/23
-•	Added support for WARC resource records.
-https://github.com/iipc/openwayback/issues/24
-•	Removed Internet Archive defaults and branding.
-https://github.com/iipc/openwayback/issues/45
-•	Integrated JWAT ResorceStore.
-https://github.com/iipc/openwayback/issues/54 
-•	Provided an OpenWayback Sample Overlay.
-https://github.com/iipc/openwayback-sample-overlay 
-•	Carried out and documented manual testing.
-https://github.com/iipc/openwayback/issues/80 
-•	Updated and improved documentation.
-•	https://github.com/iipc/openwayback/wiki
-•	Renamed artefacts and repositories “webarchive-commons” and updated POMs.
-https://github.com/iipc/openwayback/issues/90 
+* Added PrefixFieldCollapser and RegexFieldMatcher to CDX server. [#7](https://github.com/iipc/openwayback/issues/7) 
+* Added support for WARC Revisit including URL-Agnostic. [#21]
+(https://github.com/iipc/openwayback/issues/21)
+* Added support for WARC metadata records. [#23]
+(https://github.com/iipc/openwayback/issues/23)
+* Added support for WARC resource records. [#24]
+(https://github.com/iipc/openwayback/issues/24)
+* Removed Internet Archive defaults and branding. [#45]
+(https://github.com/iipc/openwayback/issues/45)
+* Integrated JWAT ResorceStore. [#54]
+(https://github.com/iipc/openwayback/issues/54) 
+* Provided an [OpenWayback Sample Overlay](https://github.com/iipc/openwayback-sample-overlay). 
+* Carried out and documented manual testing.[#80]
+(https://github.com/iipc/openwayback/issues/80) 
+Updated and improved documentation (as on the [wiki] (https://github.com/iipc/openwayback/wiki)
+* Renamed artefacts and repositories “webarchive-commons” and updated POMs. [#90] (https://github.com/iipc/openwayback/issues/90) 
 
-Bug fixes
+### Bug fixes
 
-•	Query string being stripped from Memento queries.
-https://github.com/iipc/openwayback/issues/106 
-•	Support for uncompressed ARC files. 
-https://github.com/iipc/openwayback/issues/101
+* Query string being stripped from Memento queries. [#106]
+(https://github.com/iipc/openwayback/issues/106)
+* Support for uncompressed ARC files. [#101] 
+(https://github.com/iipc/openwayback/issues/101)
 
-
-OpenWayback BETA 1 Release 
+## OpenWayback BETA 1 Release 
 Features
 •	Added livewebPrefix to wayback.xml. 
 https://github.com/iipc/openwayback/issues/3  
