@@ -12,7 +12,7 @@ If you would like to keep in touch with what's going on, please [join the OpenWa
 * [[How to create a WAR overlay|Creating a WAR overlay]]
 * [[How to upgrade]]
 * [[Architecture overview]]
-* Release history (continuing [as here](http://iipc.github.io/openwayback/2.0.0.BETA.2/#News))
+* Release history and release notes
 
 ## Developer Documentation
 
