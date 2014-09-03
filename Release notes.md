@@ -26,7 +26,7 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 * Provided an [OpenWayback Sample Overlay](https://github.com/iipc/openwayback-sample-overlay). 
 * Carried out and documented manual testing.[#80]
 (https://github.com/iipc/openwayback/issues/80) 
-Updated and improved documentation (as on the [wiki] (https://github.com/iipc/openwayback/wiki)
+* Updated and improved documentation (as on the [wiki]) (https://github.com/iipc/openwayback/wiki)
 * Renamed artefacts and repositories “webarchive-commons” and updated POMs. [#90] (https://github.com/iipc/openwayback/issues/90) 
 
 ### Bug fixes
@@ -37,41 +37,35 @@ Updated and improved documentation (as on the [wiki] (https://github.com/iipc/op
 (https://github.com/iipc/openwayback/issues/101)
 
 ## OpenWayback BETA 1 Release 
-Features
-•	Added livewebPrefix to wayback.xml. 
-https://github.com/iipc/openwayback/issues/3  
-•	Removed dependencies on Internet Archive’s Maven artefacts, enabling Tarvis CI builds and clean releases. 
-https://github.com/iipc/openwayback/issues/10 
-•	Moved critical code for OpenWayback from the heritrix-commons codebase into webarchive-commons.
-https://github.com/iipc/openwayback/issues/12 and https://github.com/iipc/webarchive-commons/issues/4
-Bug fixes
-•	Dependency on heritrix-commons SNAPSHOT release.
-https://github.com/iipc/openwayback/issues/11 
+### Features
+* Added livewebPrefix to wayback.xml. [#3]
+(https://github.com/iipc/openwayback/issues/3)  
+* Removed dependencies on Internet Archive’s Maven artefacts, enabling Tarvis CI builds and clean releases. [#10] (https://github.com/iipc/openwayback/issues/10) 
+* Moved critical code for OpenWayback from the heritrix-commons codebase into webarchive-commons. [#4]
+(https://github.com/iipc/openwayback/issues/12 and https://github.com/iipc/webarchive-commons/issues/4)
+### Bug fixes
+* Dependency on heritrix-commons SNAPSHOT release. [#11] (https://github.com/iipc/openwayback/issues/11) 
 
+The following releases of the Open Source Wayback Machine (OSWM) were made by the Internet Archive. The on-going development of Wayback was handed over to the International Internet Preservation Consortium (IIPC) in October 2013. For more details please see [General overview] (https://github.com/iipc/openwayback/wiki/General-Overview). 
 
-
-
-
-
-
-The following releases of the Open Source Wayback Machine (OSWM) were made by the Internet Archive. The on-going development of Wayback was handed over to the International Internet Preservation Consortium (IIPC) in October 2013. For more details please see https://github.com/iipc/openwayback/wiki/General-Overview. 
-
-New Release – 1.8.0
+## New Release – 1.8.0
 Release notes not available.
-New Release – 1.7.0
+
+## New Release – 1.7.0
 Release notes not available.
-Release 1.6.0
-Major Features
-•	Memento integration.
-•	Improved live-web fetching, enabling simpler external caching of robots.txt documents, or other arbitrary content used to improve function of a replay session.
-•	Customizable logging, via a logging.properties configuration file.
-•	Vastly improved Server-side HTML rewriting capabilities, including customizable rewriting of specific tags and attributes, rewriting of (some easily recognizable) URLs within JavaScript and CSS.
-•	Snazzy embedded toolbar with "sparkline" indicating the distribution of captures for a given HTML page, control elements enabling navigation between various versions of the current page, and a search box to navigate to other URLs directly from a replay session.
-•	Improved hadoop CDX generation capabilities for large scale indexes.
-•	SWF (Flash) rewriting, to contextualize absolute URLs embedded within flash content.
-•	ArchivalUrl mode now accepts identity ("id_") flag to indicate transparent replaying of original content.
-•	NotInArchive can now optionally trigger an attempt to fill in content from the live web, on the fly.
-•	Updated license to Apache 2.
+
+## Release 1.6.0
+### Features
+* Memento integration.
+* Improved live-web fetching, enabling simpler external caching of robots.txt documents, or other arbitrary content used to improve function of a replay session.
+* Customizable logging, via a logging.properties configuration file.
+* Vastly improved Server-side HTML rewriting capabilities, including customizable rewriting of specific tags and attributes, rewriting of (some easily recognizable) URLs within JavaScript and CSS.
+* Snazzy embedded toolbar with "sparkline" indicating the distribution of captures for a given HTML page, control elements enabling navigation between various versions of the current page, and a search box to navigate to other URLs directly from a replay session.
+* Improved hadoop CDX generation capabilities for large scale indexes.
+* SWF (Flash) rewriting, to contextualize absolute URLs embedded within flash content.
+* ArchivalUrl mode now accepts identity ("id_") flag to indicate transparent replaying of original content.
+* NotInArchive can now optionally trigger an attempt to fill in content from the live web, on the fly.
+* Updated license to Apache 2.
 Major Bug Fixes
 •	More robust handling of chunk encoded resources.
 •	Fixed problem with improperly resolving path-relative URLs found in HTML, CSS, Javascript, SWF content.
