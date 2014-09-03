@@ -1,4 +1,4 @@
-Full listing of changes and bug fixes are not available prior to release 1.2.0 and between release 1.6.0 and OpeWayback BETA 1 release. 
+Full listing of changes and bug fixes are not available prior to release 1.2.0 and between release 1.6.0 and OpeWayback 2.0.0 BETA 1 release. 
 
 **Issues resolved for OpenWayback 2.0.0 Release (forthcoming September 2014)**
 * Fixed URL resolution in ServerRelativeArchivalRedirect in non-ROOT context. [#92](https://github.com/iipc/openwayback/issues/92) 
@@ -9,7 +9,7 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 * Fixed Javadoc output in Java8. [#136](https://github.com/iipc/openwayback/issues/136) 
 * Updated 'developers' and 'contributors' lists in POM. [#137](https://github.com/iipc/openwayback/issues/137) 
 
-## OpenWayback BETA 2 Release 
+## OpenWayback 2.0.0 BETA 2 Release 
 ### Features
 
 * Added PrefixFieldCollapser and RegexFieldMatcher to CDX server. [#7](https://github.com/iipc/openwayback/issues/7) 
@@ -36,7 +36,7 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 * Support for uncompressed ARC files. [#101] 
 (https://github.com/iipc/openwayback/issues/101)
 
-## OpenWayback BETA 1 Release 
+## OpenWayback 2.0.0 BETA 1 Release 
 ### Features
 * Added livewebPrefix to wayback.xml. [#3]
 (https://github.com/iipc/openwayback/issues/3)  
