@@ -1,5 +1,4 @@
-
-# OpenWayback 2.2.0 Release – forthcoming September 2014
+## OpenWayback 2.2.0 Release – forthcoming September 2014
 
 # OpenWayback BETA 2 Release - 14th May 2014
 OpenWayback BETA 2 release includes bug fixes and a number of enhancements, including better support for WARCs and integration of JWAT ResourceStore. A consistent naming scheme has been applied to the artifactId, the github project name, and the jar name. In addition, documentation has been improved, manual testing experience documented and a sample overlay provided, allowing easier customisations of the standard wayback-webapp.
