@@ -43,6 +43,7 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 * Removed dependencies on Internet Archive’s Maven artefacts, enabling Tarvis CI builds and clean releases. [#10] (https://github.com/iipc/openwayback/issues/10) 
 * Moved critical code for OpenWayback from the heritrix-commons codebase into webarchive-commons. [#4]
 (https://github.com/iipc/openwayback/issues/12 and https://github.com/iipc/webarchive-commons/issues/4)
+
 ### Bug fixes
 * Dependency on heritrix-commons SNAPSHOT release. [#11] (https://github.com/iipc/openwayback/issues/11) 
 
