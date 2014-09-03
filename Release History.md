@@ -21,20 +21,22 @@ Release notes not available.
 Release notes not available.
 
 ## New Release - 1.6.0, 1/3/2011
-The 1.6.0 release is now available, with improved server-side rewriting of HTML, CSS, Javascript, and SWF content. This version includes other new features and bug fixes, which are detailed on the release notes page. Upgrading to this version will require changes to Wayback Spring XML configuration.
-Maintenance Release - 1.4.2, 7/17/2009
-Release 1.4.2 fixes several problems discovered in the 1.4.1 release. Please see the release notes for a detailed list of changes.
+The 1.6.0 release is now available, with improved server-side rewriting of HTML, CSS, Javascript, and SWF content. This version includes other new features and bug fixes, which are detailed on the [release notes](https://github.com/iipc/openwayback/wiki/Release-notes) page. Upgrading to this version will require changes to Wayback Spring XML configuration.
+
+## Maintenance Release - 1.4.2, 7/17/2009
+Release 1.4.2 fixes several problems discovered in the 1.4.1 release. Please see the [release notes](https://github.com/iipc/openwayback/wiki/Release-notes) for a detailed list of changes.
 
 ## Maintenance Release - 1.4.1, 11/10/2008
-Release 1.4.1 fixes several problems discovered in the 1.4.0 release, and most notably disables by default the AnchorDate and AnchorWindow features which generated some confusion. Please see the release notesfor a detailed list of changes.
+Release 1.4.1 fixes several problems discovered in the 1.4.0 release, and most notably disables by default the AnchorDate and AnchorWindow features which generated some confusion. Please see the [release notes](https://github.com/iipc/openwayback/wiki/Release-notes) for a detailed list of changes.
 
 ## New Release - 1.4.0, 8/20/2008
 Release 1.4.0 has several new features, as well as several bug-fixes. This version includes substantial code changes and refactoring to consolidate and expand current functionality as well as enable several future planned features. Notable new features include the ability to insert content in replayed HTML pages within Proxy and DomainPrefix replay modes, the ability to scan multiple local directories recursively for ARC/WARC files, and a feature within Archival URL replay mode to prevent time drift during a replay session.
-Please see the Release Notes for specific features and bug fixes.
+
+Please see the [release notes](https://github.com/iipc/openwayback/wiki/Release-notes) for specific features and bug fixes.
 
 ## New Release - 1.2.0, 1/30/2008
 Release 1.2.0 has several new features, as well as several bug-fixes. Wayback now supports compressed and uncompressed ARC and WARC formats. Previously there was only support for compressed ARC files. This version also includes a new Archival URL replay mechanism, where all URL rewriting occurs on the server, obviating the need for client-side Javascript, and preventing some request leakage. This version also includes the capability to replace the default URL canonicalization scheme(currently there is still only one implementation available, but the groundwork for using different schemes is now in place.) This version also includes support for de-duplicated WARC records.
-Please see the Release Notes for specific features and bug fixes.
+Please see the [release notes](https://github.com/iipc/openwayback/wiki/Release-notes) for specific features and bug fixes.
 
 ## New Release - 1.0.0, 10/12/2007
 Release 1.0.0 has several significant changes, most notably a completely new configuration mechanism using Spring IOC. This new configuration system introduces some deployment concepts:
