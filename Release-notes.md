@@ -1,4 +1,4 @@
-Full listing of changes and bug fixes are not available prior to release 1.2.0 and between release 1.6.0 and OpeWayback 2.0.0 BETA 1 release. 
+Full listing of changes and bug fixes are not available prior to release 1.2.0 and between release 1.6.0 and OpeWayback 2.0.0 BETA 1 release.
 
 **Issues resolved for OpenWayback 2.0.0 Release (forthcoming September 2014)**
 * Fixed URL resolution in ServerRelativeArchivalRedirect in non-ROOT context. [#92](https://github.com/iipc/openwayback/issues/92) 
@@ -8,6 +8,8 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 * Added Java cross-reference and updated site generation with dependencies. [#128](https://github.com/iipc/openwayback/issues/128) [#130](https://github.com/iipc/openwayback/issues/130) 
 * Fixed Javadoc output in Java8. [#136](https://github.com/iipc/openwayback/issues/136) 
 * Updated 'developers' and 'contributors' lists in POM. [#137](https://github.com/iipc/openwayback/issues/137) 
+* Cleaned up the Memento configuration. [#150](https://github.com/iipc/openwayback/issues/150) 
+* Added new logos to project. [#100](https://github.com/iipc/openwayback/issues/100) 
 
 ## OpenWayback 2.0.0 BETA 2 Release 
 ### Features
