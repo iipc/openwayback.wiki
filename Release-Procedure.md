@@ -49,7 +49,9 @@ This is an example of an `settings.xml` file:
 
 The entry for the GitHub account is needed to deploy the Site. The SonaType credentials are needed for deployment.
 
-The IIPC repository should be checked out, and committed and pushed, including any documentation changes. From there, you run this:
+The IIPC repository should be checked out, and committed and pushed, including any documentation changes. The repository should be checked out using SSH. You need to [generate SSH-keys](https://help.github.com/articles/generating-ssh-keys) and add it to your GitHub account. This is needed because Maven uses SSH to tag the release on GitHub.
+
+Now you are ready to do the actual release. You run this:
 
     $ mvn release:prepare
 
