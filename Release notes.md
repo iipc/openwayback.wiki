@@ -12,6 +12,7 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 * Added new logos to project. [#100](https://github.com/iipc/openwayback/issues/100) [#156] (https://github.com/iipc/openwayback/pull/156)
 * Cleaned up default config file. [#144] (https://github.com/iipc/openwayback/pull/144)
 * Updated and improved documentation.
+* Updated dependency on Webarchive-commons 1.1.4.
 
 ### Bug fixes
 * Fixed the date locale issue. Creations of java.text.SimpleDateFormat now independent of local setting. [#148] (https://github.com/iipc/openwayback/issues/100) [#157] (https://github.com/iipc/openwayback/pull/157) [#149] (https://github.com/iipc/openwayback/pull/149) [#154] (https://github.com/iipc/openwayback/pull/154)
