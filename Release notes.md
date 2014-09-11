@@ -3,7 +3,7 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 **Issues resolved for OpenWayback 2.0.0 Release (forthcoming September 2014)**
 * Fixed URL resolution in ServerRelativeArchivalRedirect in non-ROOT context. [#92](https://github.com/iipc/openwayback/issues/92) 
 * Deprecated use of bean name in spring to provide configuration. [#94](https://github.com/iipc/openwayback/issues/94) 
-* Updated and improved documentation. [#125](https://github.com/iipc/openwayback/issues/125) [#121](https://github.com/iipc/openwayback/issues/121) [#133](https://github.com/iipc/openwayback/issues/133) 
+* Updated and improved documentation. [#125](https://github.com/iipc/openwayback/issues/125) [#121](https://github.com/iipc/openwayback/issues/121) [#133](https://github.com/iipc/openwayback/issues/133) [#152] (https://github.com/iipc/openwayback/pull/152) 
 * Reviewed and updated mailing lists. [#126](https://github.com/iipc/openwayback/issues/126) [#127](https://github.com/iipc/openwayback/issues/127) 
 * Added Java cross-reference and updated site generation with dependencies. [#128](https://github.com/iipc/openwayback/issues/128) [#130](https://github.com/iipc/openwayback/issues/130) 
 * Fixed Javadoc output in Java8. [#136](https://github.com/iipc/openwayback/issues/136) 
