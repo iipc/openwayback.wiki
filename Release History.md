@@ -17,7 +17,7 @@ OpenWayback 2.0.0 BETA 1 release mainly reflects the move of ownership of the le
 **_The following releases of the Open Source Wayback Machine (OSWM) were made by the Internet Archive, who led its development since 2005. The on-going development of Wayback was handed over to the International Internet Preservation Consortium (IIPC) in October 2013, when the OpenWayback project was launched. For more details please see [https://github.com/iipc/openwayback/wiki/General-Overview](https://github.com/iipc/openwayback/wiki/General-Overview)._** 
 
 ## New Release – 1.8.0, 18/12/2013
-Release notes not available.
+Release notes not available. Among other features, the [wayback-cdx-server](https://github.com/iipc/openwayback/tree/master/wayback-cdx-server) was introduced, which a standalone HTTP servlet that serves the index that the wayback machine uses to lookup captures. 
 
 ## New Release – 1.7.0, 09/02/2013
 Release notes not available.
