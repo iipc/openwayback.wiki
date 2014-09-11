@@ -11,8 +11,10 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 * Cleaned up the Memento configuration. [#150](https://github.com/iipc/openwayback/issues/150) 
 * Added new logos to project. [#100](https://github.com/iipc/openwayback/issues/100) 
 
+
 ### Bug fixes
 * Fixed the date locale issue. Creations of java.text.SimpleDateFormat now independent of local setting. [#148] (https://github.com/iipc/openwayback/issues/100) [#157] (https://github.com/iipc/openwayback/pull/157) [#149] (https://github.com/iipc/openwayback/pull/149)
+* Added 'accessPointPath' to default proxy config. [#158] (https://github.com/iipc/openwayback/pull/158)
 
 ## OpenWayback 2.0.0 BETA 2 Release 
 ### Features
