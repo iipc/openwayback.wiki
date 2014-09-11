@@ -24,7 +24,7 @@ For OpenWayback, the full details are in [release_notes.xml](https://github.com/
 Following [the appropriate Sonatype guidelines](http://central.sonatype.org/pages/apache-maven.html), we can now perform the actual release. As mentioned above, you need to have your credentials set up (including your Sonatype username/password in your ~/.m2/settings.xml), and you also need the full JDK available so the build process can run javadoc.
 
 This is an example of an `settings.xml` file:
-
+```xml
     <settings>
       ...
       <servers>
@@ -46,7 +46,7 @@ This is an example of an `settings.xml` file:
       </servers>
       ...
     </settings>
-
+```
 The entry for the GitHub account is needed to deploy the Site. The SonaType credentials are needed for deployment.
 
 The IIPC repository should be checked out, and committed and pushed, including any documentation changes. The repository should be checked out using SSH. You need to [generate SSH-keys](https://help.github.com/articles/generating-ssh-keys) and add it to your GitHub account. This is needed because Maven uses SSH to tag the release on GitHub.
