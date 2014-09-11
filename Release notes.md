@@ -9,7 +9,7 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 * Fixed Javadoc output in Java8. [#136](https://github.com/iipc/openwayback/issues/136) 
 * Updated 'developers' and 'contributors' lists in POM. [#137](https://github.com/iipc/openwayback/issues/137) 
 * Cleaned up the Memento configuration. [#150](https://github.com/iipc/openwayback/issues/150) 
-* Added new logos to project. [#100](https://github.com/iipc/openwayback/issues/100) 
+* Added new logos to project. [#100](https://github.com/iipc/openwayback/issues/100) [#156] (https://github.com/iipc/openwayback/pull/156)
 
 
 ### Bug fixes
