@@ -11,6 +11,9 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 * Cleaned up the Memento configuration. [#150](https://github.com/iipc/openwayback/issues/150) 
 * Added new logos to project. [#100](https://github.com/iipc/openwayback/issues/100) 
 
+Bug fixes
+* Creations of java.text.SimpleDateFormat now independent of local setting. [#148] https://github.com/iipc/openwayback/issues/100)
+
 ## OpenWayback 2.0.0 BETA 2 Release 
 ### Features
 
