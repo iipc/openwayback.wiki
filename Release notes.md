@@ -60,7 +60,8 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 _**The following releases of the Open Source Wayback Machine (OSWM) were made by the Internet Archive. The on-going development of Wayback was handed over to the International Internet Preservation Consortium (IIPC) in October 2013. For more details please see [General overview] (https://github.com/iipc/openwayback/wiki/General-Overview).**_ 
 
 ## New Release – 1.8.0
-Release notes not available.
+* Introduced the wayback-cdx-server. 
+No further release notes available.
 
 ## New Release – 1.7.0
 Release notes not available.
