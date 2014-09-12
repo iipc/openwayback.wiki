@@ -4,7 +4,7 @@ OpenWayback can also be installed in a non-ROOT context (e.g. mycontext). For th
 
 ### Configuring wayback.xml for deployment in a non-ROOT context
 
-Edit `wayback.xml` as follows to change the `wayback.url.prefix` to include `mycontext`:
+Edit `wayback.xml` as follows to add `wayback.url.context` and change the `wayback.url.prefix` to include `mycontext`:
 
 ```xml
   <bean class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
