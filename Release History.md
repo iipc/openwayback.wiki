@@ -1,5 +1,7 @@
 OpenWayback is enabled and supported by the International Internet Preservation Consortium (IIPC) and the member institutions with which the contributors of the project are affiliated.
 
+A detailed list of changes (per release) can be found in the [Release Notes](https://github.com/iipc/openwayback/wiki/Release-notes).
+
 ## OpenWayback 2.0.0 Release – forthcoming September 2014
 
 OpenWayback 2.0.0 release is a culmination of the two previous beta releases. It includes bug fixes and significant improvement of documentation. Existing documentation has been identified, reorganised and updated. A set of essential documentation is included in the release.
