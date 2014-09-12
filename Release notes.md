@@ -61,6 +61,7 @@ _**The following releases of the Open Source Wayback Machine (OSWM) were made by
 
 ## New Release – 1.8.0
 * Introduced the wayback-cdx-server. 
+
 No further release notes available.
 
 ## New Release – 1.7.0
