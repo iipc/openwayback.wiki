@@ -2,9 +2,11 @@ OpenWayback is enabled and supported by the International Internet Preservation 
 
 A detailed list of changes (per release) can be found in the [Release Notes](https://github.com/iipc/openwayback/wiki/Release-notes).
 
-## OpenWayback 2.0.0 Release – forthcoming September 2014
+## OpenWayback 2.0.0 Release – 12th September 2014
 
 OpenWayback 2.0.0 release is a culmination of the two previous beta releases. It includes bug fixes and significant improvement of documentation. Existing documentation has been identified, reorganised and updated. A set of essential documentation is included in the release.
+
+A detailed list of changes (per release) can be found in the [Release notes.](https://github.com/iipc/openwayback/wiki/Release-notes).
 
 ## OpenWayback 2.0.0 BETA 2 Release - 14th May 2014
 OpenWayback 2.0.0 BETA 2 release includes bug fixes and a number of enhancements, including better support for WARCs and integration of JWAT ResourceStore. A consistent naming scheme has been applied to the artifactId, the github project name, and the jar name. In addition, documentation has been improved, manual testing experience documented and a sample overlay provided, allowing easier customisations of the standard wayback-webapp.
