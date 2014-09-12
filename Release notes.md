@@ -17,6 +17,7 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 
 ### Bug fixes
 * Fixed the date locale issue. Creations of java.text.SimpleDateFormat now independent of local setting.  [#157] (https://github.com/iipc/openwayback/pull/157) [#148] (https://github.com/iipc/openwayback/pull/148) [#154] (https://github.com/iipc/openwayback/pull/154)
+* Fixed support for uncompressed ARCs files [#101] (https://github.com/iipc/openwayback/issues/101)
 
 ## OpenWayback 2.0.0 BETA 2 Release 
 ### Features
