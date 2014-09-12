@@ -1,6 +1,7 @@
 Full listing of changes and bug fixes are not available prior to release 1.2.0 and between release 1.6.0 and OpeWayback 2.0.0 BETA 1 release.
 
-**Issues resolved for OpenWayback 2.0.0 Release (forthcoming September 2014)**
+## OpenWayback 2.0.0 Release
+### Features
 * Fixed URL resolution in ServerRelativeArchivalRedirect in non-ROOT context. [#92](https://github.com/iipc/openwayback/issues/92) 
 * Deprecated use of bean name in spring to provide configuration. [#94](https://github.com/iipc/openwayback/issues/94) 
 * Reviewed and updated mailing lists. [#126](https://github.com/iipc/openwayback/issues/126) [#127](https://github.com/iipc/openwayback/issues/127) 
