@@ -14,9 +14,24 @@ Edit `wayback.xml` as follows to change the `wayback.url.prefix` to include `myc
       wayback.url.scheme=http
       wayback.url.host=localhost
       wayback.url.port=8080
-      wayback.url.prefix=${wayback.url.scheme}://${wayback.url.host}:${wayback.url.port}/mycontext
+      wayback.url.context=mycontext
+      wayback.url.prefix=${wayback.url.scheme}://${wayback.url.host}:${wayback.url.port}/${wayback.url.context}
       </value>
     </property>
   </bean>
+```
+
+Then in the AccessPoint bean in `wayback.xml`, change `accessPointPath`, `replayPrefix`, `queryPrefix`, `staticPrefix`, and `replayURIPrefix` as follows:
+
+```xml
+  <bean name="standardaccesspoint" class="org.archive.wayback.webapp.AccessPoint">
+    <property name="accessPointPath" value="/wayback/"/>
+    ...
+    <property name="replayPrefix" value="/${wayback.url.context}/wayback/" />
+    <property name="queryPrefix" value="/${wayback.url.context}/wayback/" />
+    <property name="staticPrefix" value="/${wayback.url.context}/wayback/" />
+    ...
+    <property name="replayURIPrefix" value="/${wayback.url.context}/wayback/"/>
+    ...
 ```
 Restart Tomcat.
