@@ -22,9 +22,8 @@ If you would like to keep in touch with what's going on, please [join the OpenWa
 * [[Build management]]
 * [[Development Roadmap]]
 * [[Release Procedure]]
-* [Maven Project Site Documentation for 2.0.0.BETA.2](http://iipc.github.io/openwayback/2.0.0.BETA.2/) which is a long way out of date and needs revising.
+* [Maven Project Site Documentation for 2.0.0](http://iipc.github.io/openwayback/2.0.0/).
 
 ### Ideas
 * Embed the [Wayback Player](https://github.com/ukwa/webarchive-explorer#wayback-player)?
 * [[PROPOSAL: Web Archive Replay Test Suite]]
-
