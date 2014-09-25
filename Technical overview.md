@@ -11,8 +11,11 @@ The Location Database provides a mapping between ARC/WARC file names and the abs
 Whenever locations are added for a new filename that was not previously present in the location database, a record (in this case a line) is added to a log file. This log file can then be used to determine which files have been seen by the location database. The ResourceFileLocationDatabase interface includes methods to retrieve the current length of this log file, and to return an iterator with all records between two points in the log. This interface allows an observer to poll the location database to create events when new files are added to the underlying database.
 
 ## Automatic Indexing Components
-Wayback includes 5 Thread/Worker classes to enable automatic indexing of new content: 
+
+![](http://archive-access.sourceforge.net/projects/wayback/images/AutoIndexing.png)
 (http://archive-access.sourceforge.net/projects/wayback/images/AutoIndexing.png)
+
+Wayback includes 5 Thread/Worker classes to enable automatic indexing of new content: 
 - **ResourceFileSourceUpdater** is responsible for repeatedly scanning one or more ResourceFileSource instances, creating manifests of the files seen in each, and handing the manifests off to the ResourceFileLocationDBUpdater. In the future, for larger installations, with 100s to 1000s of machines holding ARC/WARC files, multiple instances of this component may run in parallel. 
 - **ResourceFileLocationDBUpdater** is responsible for noticing new manifests appearing in an incoming directory, and merging the contents of those manifests with the actual location database, which is currently implemented using a BDBJE database. 
 - **IndexQueueUpdater** is responsible for polling the location database log, and adding newly discovered ARC/WARC files to the IndexQueue. 
