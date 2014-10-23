@@ -170,8 +170,8 @@ Example of how this file might look:
 ```
 ARCNAME001.arc.gz	/data/ARCS01/ARCNAME001.arc.gz
 ARCNAME002.arc.gz	/data/ARCS02/ARCNAME002.arc.gz
-WARCNAME001.warc.gz	http://example.com/WARCS01/WARCNAME001.arc.gz
-WARCNAME002.warc.gz	http://example.com/WARCS02/WARCNAME001.arc.gz
+WARCNAME001.warc.gz	http://example.com/WARCS01/WARCNAME001.warc.gz
+WARCNAME002.warc.gz	http://example.com/WARCS02/WARCNAME001.warc.gz
 ```
 
 The first field should be as it is in the CDX index (9th or 10th field).
