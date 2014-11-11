@@ -11,7 +11,7 @@
 * [Problem building new version of project](https://github.com/iipc/openwayback/issues/164)
 * [Openwayback replays metadata record for the revisit records with duplicate hash instead of the original response](https://github.com/iipc/openwayback/issues/146)
 * [NoSuchMethodException in WarcResource class](https://github.com/iipc/openwayback/issues/145)
-* [some @import url's in <style> section of html are not rewritten](https://github.com/iipc/openwayback/issues/131)
+* [some @import url's in 'style' section of html are not rewritten](https://github.com/iipc/openwayback/issues/131)
 * [youssefeldakar](https://github.com/youssefeldakar) -- [ARCRecordingProxy times out](https://github.com/iipc/openwayback/issues/116)
 * [Wayback calculates current year at JVM startup. Should be recalculated for each request.](https://github.com/iipc/openwayback/issues/86)
 * [No hard-coded, sprinkled, 1996!](https://github.com/iipc/openwayback/issues/51)
