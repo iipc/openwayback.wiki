@@ -27,3 +27,4 @@ If you would like to keep in touch with what's going on, please [join the OpenWa
 ### Ideas
 * Embed the [Wayback Player](https://github.com/ukwa/webarchive-explorer#wayback-player)?
 * [[PROPOSAL: Web Archive Replay Test Suite]]
+* [[Refactoring ideas|Refactoring-ideas]]
