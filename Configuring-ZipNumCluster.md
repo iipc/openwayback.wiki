@@ -14,6 +14,7 @@ Enable and edit CDXCollection.xml as follows:
                 <property name="cluster">
                         <bean class="org.archive.format.gzip.zipnum.ZipNumCluster">
                                 <property name="summaryFile" value="/<PATH-TO-SUMMARYFILE>"/>
+                                <property name="locFile" value="/<PATH-TO-LOCFILE>" />
                         </bean>
                 </property>
                 <property name="params">
