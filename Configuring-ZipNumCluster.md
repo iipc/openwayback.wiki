@@ -28,7 +28,7 @@ Enable and edit CDXCollection.xml as follows:
       </bean>
     </property>
 ```
-
+<br/>
 **Summary file format**
 
 Summary file consists of 4 columns separated by tab as follows:<br/>
