@@ -28,3 +28,19 @@ Enable and edit CDXCollection.xml as follows:
       </bean>
     </property>
 ```
+
+**Summary file format**
+
+Summary file consists of 4 columns separated by tab as follows:<br/>
+1. The first line of each chunk <br/>
+2. Chunk name (or shard name) <br/>
+3. Offset: the starting byte-offset of the chunk <br/>
+4. Length: the length of the chunk <br/><br/>
+
+**loc file format**
+
+Loc file consists of 2 columns separated by tab as follows: <br/>
+1. Chunk name (or shard name) <br/>
+2. Chunk URL: e.g. hdfs://url or http://url <br/><br/>
+
+For more information on how to generate summary file using hadoop, please see link at the top.
