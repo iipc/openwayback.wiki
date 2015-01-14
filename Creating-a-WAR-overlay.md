@@ -34,12 +34,12 @@ Simply create a new [Maven webapp project](https://maven.apache.org/guides/mini/
 <dependency>
 	<groupId>org.netpreserve.openwayback</groupId>
 	<artifactId>openwayback-core</artifactId>
-	<version>2.0.0.BETA.2</version>
+	<version>2.0.0</version>
 </dependency>
 <dependency>
 	<groupId>org.netpreserve.openwayback</groupId>
 	<artifactId>openwayback-webapp</artifactId>
-	<version>2.0.0.BETA.2</version>
+	<version>2.0.0</version>
 	<type>war</type>
 	<scope>runtime</scope>
 </dependency>
