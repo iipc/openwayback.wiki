@@ -128,7 +128,7 @@ You then need to configure your access point to use the CDX collection. Further 
 
 Simply comment out or remove the reference to `localbdbcollection` and uncomment the reference to `localcdxcollection`.
 
-OpenWayback will now expect to find a single CDX index at `wayback.basedir/cdx-index/index.cdx`. If you only have one CDX index file you can simply leave it at that.
+OpenWayback will now expect to find a single CDX index at `${wayback.basedir}/cdx-index/index.cdx`. If you only have one CDX index file you can simply leave it at that.
 
 Alternatively, you can edit the `CDXCollection.xml` configuration file. There you will need to remove the simple `CDXIndex` resource index and enable the `CompositeSearchResultSource` that is commented out.
 
