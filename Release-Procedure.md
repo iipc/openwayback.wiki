@@ -78,6 +78,26 @@ You can look inside and check it looks ok. If so, select it, and select 'Close'.
 
 Eventually, after a refresh, the package will be marked as closed. You can then select it and click 'Release'. This will release the binary package and, after a couple of hours, you package will show up in [Maven Central](http://search.maven.org/#search|ga|1|org.netpreserve).
 
+## Step 5: Update Maven generated site documentation
+Check out the newly created release and build the site documentation
+
+    $ git checkout openwayback-<VERSION>
+    $ mvn clean
+    $ mvn site
+
+Check out branch gh-pages and copy the generated site into it.
+
+    $ git checkout gh-pages
+    $ cp -r target/site <VERSION>
+
+Commit and push the new site
+
+    $ git add <VERSION>
+    $ git commit -m 'Creating site for <VERSION>'
+    $ git push
+
+The site pages should show up in http://iipc.github.io/openwayback/<VERSION>
+
 [1]: http://central.sonatype.org/pages/ossrh-guide.html
 [2]: https://issues.sonatype.org/browse/OSSRH-5333
 [3]: http://central.sonatype.org/pages/working-with-pgp-signatures.html
