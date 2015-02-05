@@ -21,17 +21,11 @@ Edit `wayback.xml` as follows to add `wayback.url.context` and change the `wayba
   </bean>
 ```
 
-Then in the AccessPoint bean in `wayback.xml`, change `accessPointPath`, `replayPrefix`, `queryPrefix`, `staticPrefix`, and `replayURIPrefix` as follows:
+Then in the AccessPoint bean in `wayback.xml`, change the `accessPointPath`:
 
 ```xml
   <bean name="standardaccesspoint" class="org.archive.wayback.webapp.AccessPoint">
     <property name="accessPointPath" value="/wayback/"/>
-    ...
-    <property name="replayPrefix" value="/${wayback.url.context}/wayback/" />
-    <property name="queryPrefix" value="/${wayback.url.context}/wayback/" />
-    <property name="staticPrefix" value="/${wayback.url.context}/wayback/" />
-    ...
-    <property name="replayURIPrefix" value="/${wayback.url.context}/wayback/"/>
     ...
 ```
 Restart Tomcat.
