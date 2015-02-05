@@ -96,7 +96,7 @@ Commit and push the new site
     $ git commit -m 'Creating site for <VERSION>'
     $ git push
 
-The site pages should show up in http://iipc.github.io/openwayback/<VERSION>
+The site pages should show up in `http://iipc.github.io/openwayback/<VERSION>`
 
 [1]: http://central.sonatype.org/pages/ossrh-guide.html
 [2]: https://issues.sonatype.org/browse/OSSRH-5333
