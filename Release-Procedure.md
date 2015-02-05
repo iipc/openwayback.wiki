@@ -51,6 +51,8 @@ The entry for the GitHub account is needed to deploy the Site. The SonaType cred
 
 > As of Oktober 2014 there is a bug in the GitHub site module (version 0.10) which require that you set username and public email address in your GitHub profile. See this issue https://github.com/github/maven-plugins/issues/69
 
+> Due to new restrictions on size of data submitted with the GitHub site module, we are no longer deploying the site with the Maven release plugin. Instead this is done as a separate step as documented at the bottom of this page.
+
 The IIPC repository should be checked out, and committed and pushed, including any documentation changes. The repository should be checked out using SSH. You need to [generate SSH-keys](https://help.github.com/articles/generating-ssh-keys) and add it to your GitHub account. This is needed because Maven uses SSH to tag the release on GitHub.
 
 Now you are ready to do the actual release. You run this:
