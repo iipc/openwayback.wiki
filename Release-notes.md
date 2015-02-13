@@ -1,5 +1,79 @@
 Full listing of changes and bug fixes are not available prior to release 1.2.0 and between release 1.6.0 and OpeWayback 2.0.0 BETA 1 release.
 
+## OpenWayback 2.1.0 Release
+### Features
+* Synchronised with latest changes from the Internet Archive fork. [#195] 
+(https://github.com/iipc/openwayback/pull/195)
+* URL-decode timestamp segment of replay URL. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internerarchive#23] 
+(https://github.com/internetarchive/wayback/issues/23)
+* Revisits can be resolved with excluded capture. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#65]
+(https://github.com/internetarchive/wayback/issues/65)
+* Added rudimentary mime-type sniffing (work in progress). [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#46](https://github.com/internetarchive/wayback/issues/46)
+*Timestamp-collapsing can be configured to return the last best capture in eacho collapse group. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#64] (https://github.com/internetarchive/wayback/issues/64)
+*UIResults now has makePlainCaptureQueryUrl() method for generating clean, short URL for capture query links. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#60](https://github.com/internetarchive/wayback/issues/60)
+* MultipleRegexReplaceStringTransformer may also be used as RewriteRule. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#54] (https://github.com/internetarchive/wayback/issues/54)
+* Allow for using different collapseTime for replay and capture search. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#49]
+(https://github.com/internetarchive/wayback/issues/49)
+* Make collection-dependent exclusion configurable. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#48]
+(https://github.com/internetarchive/wayback/issues/48)
+* Removed CustomUserResourceIndex class, which does not appear to have broad utility. [#195]
+(https://github.com/iipc/openwayback/pull/195)
+* Performance information in response header can now be in JSON format. [#195] 
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#69]
+(https://github.com/internetarchive/wayback/issues/69)
+*FastArchivalUrlReplayParseEventHandler no longer rewrite relative URLs for better replay quality. [#195]
+(https://github.com/iipc/openwayback/pull/195)
+*Made start date configurable (defaults to old value of 1996), end date dynamic to current year. [#51]
+(https://github.com/iipc/openwayback/issues/51)
+
+###Bug Fixes
+* Fixed [issue #196] (https://github.com/iipc/openwayback/issues/196) to allow running under Tomcat 8. [#198]
+(https://github.com/iipc/openwayback/pull/198)
+* Fixed incorrect Content-Type in replay of resource record with JWATFlexResource. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#68] (https://github.com/internetarchive/wayback/issues/68)
+* Fixed ClassCastException when JWATFlexResourceStore is in use. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#67]
+(https://github.com/internetarchive/wayback/issues/67)
+* Pass-through Content-Range header field for audio playback to work. [#195]
+( https://github.com/iipc/openwayback/pull/195), [internetarchive#66]
+(https://github.com/internetarchive/wayback/issues/66)
+* Fixed undesirable rewrite of in-page (fragment-only) links. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#63]
+(https://github.com/internetarchive/wayback/issues/63)
+*Fixed XHTML parse error due to banner insert before XML declaration. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#61]
+(https://github.com/internetarchive/wayback/issues/61)
+* Fixed PrivTokenAuthChecker resetting ignoreRobots. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#51]
+(https://github.com/internetarchive/wayback/issues/51)
+* Made CharsetDetector adher to WHAT-NG recommendation. [#195]
+(https://github.com/iipc/openwayback/pull/195), [internetarchive#47]
+(https://github.com/internetarchive/wayback/issues/47)
+* Fixed building with JDK 8. [#141]
+(https://github.com/iipc/openwayback/pull/141)
+* NullPointerException for RemoteResourceIndex [#193]
+(https://github.com/iipc/openwayback/issues/193)
+* Removed direct references to Unix specific TMP paths /tmp and /var/tmp. [#172]
+(https://github.com/iipc/openwayback/issues/172)
+* Initial thread-safety fix for Memento. [#188]
+(https://github.com/iipc/openwayback/issues/180)
+* Fixed xml-markup in Toolbar.jsp which caused probelsm on some sites. [#171] (https://github.com/iipc/openwayback/issues/171), [#60] (https://github.com/iipc/openwayback/issues/60
+* Fixed some @import url's in <style> section of html are not rewritten. [#131] 
+(https://github.com/iipc/openwayback/issues/131)
+* Fixed issue [#48] (https://github.com/iipc/openwayback/issues/48) jQuery getting stomped on.
+* Support for loading resources from S3 buckets. [#189]
+(https://github.com/iipc/openwayback/issues/189)
+* Refactored CDX Server into a war and jar module. [#164]
+(https://github.com/iipc/openwayback/issues/164)
+
 ## OpenWayback 2.0.0 Release
 ### Features
 * Fixed URL resolution in ServerRelativeArchivalRedirect in non-ROOT context. [#92](https://github.com/iipc/openwayback/issues/92) 
