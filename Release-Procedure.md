@@ -83,7 +83,7 @@ Eventually, after a refresh, the package will be marked as closed. You can then 
 ## Step 5: Update Maven generated site documentation
 Check out the newly created release and build the site documentation
 
-    $ git checkout openwayback-<VERSION>
+    $ git checkout -b openwayback-<VERSION>
     $ mvn clean
     $ mvn site
 
