@@ -29,9 +29,9 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 * Performance information in response header can now be in JSON format. [#195] 
 (https://github.com/iipc/openwayback/pull/195), [internetarchive#69]
 (https://github.com/internetarchive/wayback/issues/69)
-*FastArchivalUrlReplayParseEventHandler no longer rewrite relative URLs for better replay quality. [#195]
+* FastArchivalUrlReplayParseEventHandler no longer rewrite relative URLs for better replay quality. [#195]
 (https://github.com/iipc/openwayback/pull/195)
-*Made start date configurable (defaults to old value of 1996), end date dynamic to current year. [#51]
+* Made start date configurable (defaults to old value of 1996), end date dynamic to current year. [#51]
 (https://github.com/iipc/openwayback/issues/51)
 
 ###Bug Fixes
