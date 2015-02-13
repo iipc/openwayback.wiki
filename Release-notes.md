@@ -66,7 +66,7 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 * Initial thread-safety fix for Memento. [#188]
 (https://github.com/iipc/openwayback/issues/180)
 * Fixed xml-markup in Toolbar.jsp which caused probelsm on some sites. [#171] (https://github.com/iipc/openwayback/issues/171), [#60] (https://github.com/iipc/openwayback/issues/60
-* Fixed some @import url's in <style> section of html are not rewritten. [#131] 
+* Fixed some @import url's in  &lt;style&gt; section of html are not rewritten. [#131] 
 (https://github.com/iipc/openwayback/issues/131)
 * Fixed issue [#48] (https://github.com/iipc/openwayback/issues/48) jQuery getting stomped on.
 * Support for loading resources from S3 buckets. [#189]
