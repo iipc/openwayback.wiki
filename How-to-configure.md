@@ -48,7 +48,7 @@ To get started with OpenWayback you only need to edit a few of the properties sp
 
  * **wayback.url.port** The port on which Tomcat is listening. By default this is `8080` which is also the default port for Tomcat.
 
- * **wayback.url.prefix** Assembles the scheme, host name and port into an URL prefix. You do not need to edit this setting unless you are [[deploying OpenWayback in a non-ROOT context|Deploying OpenWayback in non ROOT Context]].
+ * **wayback.url.prefix** Assembles the scheme, host name and port into an URL prefix. You do not need to edit this setting unless you are [[deploying OpenWayback in a non-ROOT context|Deploying OpenWayback in non ROOT Context]] or if you are using a load balancer, in which case you configure it with the frontend URL prefix.
 
 Setting these correctly is enough to get a small collection up and running in OpenWayback. When you restart Tomcat, OpenWayback will automatically index all the ARC and WARC files under `wayback.archivedir.1` and `wayback.archivedir.2` (this can take some time!). You can then view them in a browser at `http://localhost:8080/wayback` (or whatever you configured the scheme, host name and port to be).
 
