@@ -54,6 +54,7 @@ The entry for the GitHub account is needed to deploy the Site. The SonaType cred
 > Due to new restrictions on size of data submitted with the GitHub site module, we are no longer deploying the site with the Maven release plugin. Instead this is done as a separate step as documented at the bottom of this page.
 
 The IIPC repository should be checked out using SSH in a clean directory.
+
     $ git clone git@github.com:iipc/openwayback.git
 
 You need to [generate SSH-keys](https://help.github.com/articles/generating-ssh-keys) and add it to your GitHub account. This is needed because Maven uses SSH to tag the release on GitHub.
