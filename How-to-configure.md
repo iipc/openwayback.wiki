@@ -15,40 +15,54 @@ The file contains multiple configuration options, with various parts commented o
 
 The default configuration that comes with OpenWayback uses a [Berkeley DB](https://en.wikipedia.org/wiki/Berkeley_DB) (BDB) database to store information about where to find your ARC and/or WARC files and an index of their content. It is also configured to automatically populate these indexes.
 
-To get started with OpenWayback you only need to edit a few of the properties specified right near the top of the file:
+To get started with OpenWayback you only need to edit a few of the properties specified right near the top of the [WEB-INF/wayback.xml](https://github.com/iipc/openwayback/blob/master/wayback-webapp/src/main/webapp/WEB-INF/wayback.xml) file:
 
 ```xml
 <bean class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
   <property name="properties">
     <value>
-      wayback.basedir=/tmp/openwayback
-      
+      <!-- Customize these basic placeholders. -->
+      wayback.basedir.default=/tmp/openwayback
+      wayback.url.scheme.default=http
+      wayback.url.host.default=localhost
+      wayback.url.port.default=8080
+
+      <!-- Environment variables (if present) override defaults. No need to customize these. -->
+      wayback.basedir=#{ systemEnvironment['WAYBACK_BASEDIR'] ?: '${wayback.basedir.default}' }
+      wayback.url.scheme=#{ systemEnvironment['WAYBACK_URL_SCHEME'] ?: '${wayback.url.scheme.default}' }
+      wayback.url.host=#{ systemEnvironment['WAYBACK_URL_HOST'] ?: '${wayback.url.host.default}' }
+      wayback.url.port=#{ systemEnvironment['WAYBACK_URL_PORT'] ?: '${wayback.url.port.default}' }
+
+      <!-- No need to edit this setting unless deploying in a non-ROOT context
+           or using a load balancer, in which case configure it with the frontend URL prefix. -->
+      wayback.url.prefix.default=${wayback.url.scheme}://${wayback.url.host}:${wayback.url.port}
+
+      <!-- Environment variable (if present) overrides default. No need to customize this. -->
+      wayback.url.prefix=#{ systemEnvironment['WAYBACK_URL_PREFIX'] ?: '${wayback.url.prefix.default}' }
+
+      <!-- Customize or add additional placeholders if needed to use elsewhere.
+           Check BDBCollection.xml for following placeholders being used. -->
       wayback.archivedir.1=${wayback.basedir}/files1/
       wayback.archivedir.2=${wayback.basedir}/files2/
-      
-      wayback.url.scheme=http
-      wayback.url.host=localhost
-      wayback.url.port=8080
-      wayback.url.prefix=${wayback.url.scheme}://${wayback.url.host}:${wayback.url.port}
     </value>
   </property>
 </bean>
 ```
 
 * **Directories** These are settings that direct the BDB indexing.
- * **wayback.basedir** should point at a directory where OpenWayback can store its internal state and keep temporary files.
+ * **wayback.basedir.default** should point at a directory where OpenWayback can store its internal state and keep temporary files.
 
  * **wayback.archivedir** points at two directories where OpenWayback can find ARC and/or WARC files. OpenWayback will search these two directories recursively. By default they are relative to the `basedir` but you may specify any fully qualified path. Do note, it may take OpenWayback a very long time to process a large collection of ARC/WARC files. For larger collections, you should read on about how to use CDX indexes. If you need to specify more than two directories, you will need to edit the `BDBCollection.xml` configuration file. 
 
 * **Web access** These are more general settings telling OpenWayback how the webserver hosting it is configured.
 
- * **wayback.url.scheme** Whether access to the OpenWayback instance is via `http` or `https`. For `https` you will also need to configure the Tomcat web server accordingly. By default `http` is selected and this is usually the right choice.
+ * **wayback.url.scheme.default** Whether access to the OpenWayback instance is via `http` or `https`. For `https` you will also need to configure the Tomcat web server accordingly. By default `http` is selected and this is usually the right choice.
 
- * **wayback.url.host** The host name used to access OpenWayback. Typically the host name of the server running OpenWayback. If you leave it at the default, `localhost`, OpenWayback will only behave normally if accessed from the machine hosting it.
+ * **wayback.url.host.default** The host name used to access OpenWayback. Typically the host name of the server running OpenWayback. If you leave it at the default, `localhost`, OpenWayback will only behave normally if accessed from the machine hosting it.
 
- * **wayback.url.port** The port on which Tomcat is listening. By default this is `8080` which is also the default port for Tomcat.
+ * **wayback.url.port.default** The port on which Tomcat is listening. By default this is `8080` which is also the default port for Tomcat.
 
- * **wayback.url.prefix** Assembles the scheme, host name and port into an URL prefix. You do not need to edit this setting unless you are [[deploying OpenWayback in a non-ROOT context|Deploying OpenWayback in non ROOT Context]] or if you are using a load balancer, in which case you configure it with the frontend URL prefix.
+ * **wayback.url.prefix.default** Assembles the scheme, host name and port into an URL prefix. You do not need to edit this setting unless you are [[deploying OpenWayback in a non-ROOT context|Deploying OpenWayback in non ROOT Context]] or if you are using a load balancer, in which case you configure it with the frontend URL prefix.
 
 Setting these correctly is enough to get a small collection up and running in OpenWayback. When you restart Tomcat, OpenWayback will automatically index all the ARC and WARC files under `wayback.archivedir.1` and `wayback.archivedir.2` (this can take some time!). You can then view them in a browser at `http://localhost:8080/wayback` (or whatever you configured the scheme, host name and port to be).
 
