@@ -106,7 +106,7 @@ The last thing that needs to be done is to create a link in the Releases section
 
     $ git push origin tags/openwayback-<VERSION>
 
-The site pages should show up in `http://iipc.github.io/openwayback/<VERSION>`
+The site pages should show up in `http://iipc.github.io/openwayback-<VERSION>`
 
 [1]: http://central.sonatype.org/pages/ossrh-guide.html
 [2]: https://issues.sonatype.org/browse/OSSRH-5333
