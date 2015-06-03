@@ -102,6 +102,10 @@ Commit and push the new site
     $ git commit -m 'Creating site for <VERSION>'
     $ git push
 
+The last thing that needs to be done is to create a link in the Releases section. This is done by pushing the tag.
+
+    $ git push origin tags/openwayback-<VERSION>
+
 The site pages should show up in `http://iipc.github.io/openwayback/<VERSION>`
 
 [1]: http://central.sonatype.org/pages/ossrh-guide.html
