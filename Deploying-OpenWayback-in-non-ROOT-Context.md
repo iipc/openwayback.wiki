@@ -4,18 +4,21 @@ OpenWayback can also be installed in a non-ROOT context (e.g. mycontext). For th
 
 ### Configuring wayback.xml for deployment in a non-ROOT context
 
-Edit `wayback.xml` as follows to add `wayback.url.context` and change the `wayback.url.prefix` to include `mycontext`:
+Edit `wayback.xml` as follows to add `wayback.url.context` and change the `wayback.url.prefix.default` to include `mycontext`:
 
 ```xml
   <bean class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
     <property name="properties">
       <value>
         ...
-      wayback.url.scheme=http
-      wayback.url.host=localhost
-      wayback.url.port=8080
-      wayback.url.context=mycontext
-      wayback.url.prefix=${wayback.url.scheme}://${wayback.url.host}:${wayback.url.port}/${wayback.url.context}
+        wayback.url.scheme=http
+        wayback.url.host=localhost
+        wayback.url.port=8080
+        wayback.url.context=mycontext
+        ...
+
+        wayback.url.prefix.default=${wayback.url.scheme}://${wayback.url.host}:${wayback.url.port}/${wayback.url.context}
+
       </value>
     </property>
   </bean>
