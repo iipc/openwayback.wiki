@@ -1,5 +1,5 @@
 ## System Requirements
-- **Java:** [Oracle Java version 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or higher. 
+- **Java:** [Oracle Java version 1.7](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or higher. 
 - **Tomcat:** [Apache Tomcat version 6.0](http://tomcat.apache.org/download-60.cgi) or higher.
 
 Please note that the recommended operating environment for OpenWayback is UNIX/Linux and this is assumed in this documentation.
