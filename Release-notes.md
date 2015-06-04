@@ -2,7 +2,32 @@ Full listing of changes and bug fixes are not available prior to release 1.2.0 a
 
 ## OpenWayback 2.2.0 Release
 ### Features
+
+* WatchedCDXSource now monitors directories for new CDX files. [#181] (https://github.com/iipc/openwayback/pull/181)
+* System environment variables can be used to override some basic configurations without chaging the XML. [#220] 
+(https://github.com/iipc/openwayback/pull/220) and [#217] (https://github.com/iipc/openwayback/issues/217)
+* Minor fixes to replace hardcoded port numbers aun URL prefixes with placeholders. [#223]
+(https://github.com/iipc/openwayback/pull/223)
+* Require Java 7. [#178] (https://github.com/iipc/openwayback/pull/178)
+* Enable use of standard proxy servers (e.g. Squid) [#250] (https://github.com/iipc/openwayback/issue/250)
+* WatchedCDXSource now optionally recurses and filters on filenames. [#219] 
+(https://github.com/iipc/openwayback/pull/219)
+* Support for Internationalized Domain Name (IDN) [#27] 
+(https://github.com/iipc/openwayback/pull/27)
+* UI localization. [#46]
+(https://github.com/iipc/openwayback/pull/46)
+      
 ### Bug fixes
+* Removed duplicate accessPointPath property in proxy replay section of wayback.xml [#229] 
+(https://github.com/iipc/openwayback/issues/229)
+* Failing test: testPadDateStr(org.archive.wayback.util.TimestampTest) [#231]
+(https://github.com/iipc/openwayback/issues/231)
+* Replace current (IA) favicon with one matching OpenWayback logo. [#247] 
+(https://github.com/iipc/openwayback/issues/247)
+* Fixed ARCRecordingProxy times out. [#116]
+(https://github.com/iipc/openwayback/issues/116)
+* Moved 'SWFReplayRenderer' to external file; imported to maintain functionality. [#176]
+(https://github.com/iipc/openwayback/issues/176)
 
 ## OpenWayback 2.1.0 Release
 ### Features
