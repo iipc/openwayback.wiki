@@ -13,4 +13,4 @@ The _<lang> <territory>_ parts should match the value of the **LANG** environmen
 `WaybackUI.properties WaybackUI_nb_NO.properties`
 
 _LANG=nb_NO.UTF-8_ Makes OpenWayback use the Norwegian translation.
-_LANG=nb_NO.UTF-8_ Makes OpenWayback use the text from the original properties file.
+_LANG=en_US.UTF-8_ Makes OpenWayback use the text from the original properties file.
