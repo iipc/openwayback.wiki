@@ -8,9 +8,9 @@ Make a copy of the original **WaybackUI.properties** and name it using the follo
 
 `WaybackUI_<lang>_<territory>.properties`
 
-The **<lang> <territory>** parts should match the value of the **LANG** environment variable. The OpenWayback engine will choose the language file that matches the setting of **LANG** eg. if **WEB-INF/classes** contains the following two files:
+The _<lang> <territory>_ parts should match the value of the **LANG** environment variable. The OpenWayback engine will choose the language file that matches the setting of **LANG** eg. if **WEB-INF/classes** contains the following two files:
 
 `WaybackUI.properties WaybackUI_nb_NO.properties`
 
-**LANG=nb_NO.UTF-8** Makes OpenWayback use the Norwegian translation.
-**LANG=en_US.UTF-8** Makes OpenWayback use the text from the original properties file.
+_LANG=nb_NO.UTF-8_ Makes OpenWayback use the Norwegian translation.
+_LANG=nb_NO.UTF-8_ Makes OpenWayback use the text from the original properties file.
