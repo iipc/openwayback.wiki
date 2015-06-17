@@ -2,7 +2,7 @@ It is possible to set up the GUI of OpenWayback to use nationalized strings. The
 
 To create a localized version of the file use the following:
 
-## Linux - Tomcat
+### Linux - Tomcat
 
 Make a copy of the original **WaybackUI.properties** and name it using the following scheme
 
