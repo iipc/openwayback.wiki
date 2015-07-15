@@ -22,7 +22,7 @@ If you would like to keep in touch with what's going on, please [join the OpenWa
 * [[Build management]]
 * [[Development Roadmap]]
 * [[Release Procedure]]
-* [Maven Project Site Documentation for 2.1.0](http://iipc.github.io/openwayback/2.1.0/).
+* [Maven Project Site Documentation for 2.2.0](http://iipc.github.io/openwayback/2.2.0/).
 
 ### Ideas
 * Embed the [Wayback Player](https://github.com/ukwa/webarchive-explorer#wayback-player)?
