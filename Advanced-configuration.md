@@ -6,9 +6,18 @@ This page deals with advanced configuration options. Many of these require a con
 
 I.e. how OpenWayback goes from an URL being requested and to serving up either a list of matches or the actual content captured for that URL. The topics discussed in the basic configuration are mostly related to this. 
 
-Additional topics on this are:
+### Coping with very large indexes
+
+When dealing with large collections, plain CDX files can become difficult to manage due to their size. One option is to use block or chunk compression to reduce the size of the files (as CDX data compresses easily). Options include:
 
 * [[Configuring ZipNumCluster]]
+* Using file-system block-level compression, e.g. [Btrfs compression](https://btrfs.wiki.kernel.org/index.php/Compression)
+* Using a database that supports data compression, e.g. HBase (see [warcbase](https://github.com/lintool/warcbase)) or RocksDB (see [tinycdxserver](https://github.com/nla/tinycdxserver), but be aware of [this](https://github.com/nla/tinycdxserver/blob/master/pom.xml#L62-L63)).
+
+Using a database rather than CDX files is more complicated to set up, but has the advantage of allowing the index continually updated.
+
+### Additional topics
+
 * [[Configuring a remote ResourceStore]]
 
 ## Configuring access points
