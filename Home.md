@@ -9,6 +9,7 @@ If you would like to keep in touch with what's going on, please [join the OpenWa
 
 * [[How to install]], including system requirements and basic usage.
 * [[How to configure]]
+    * [[Advanced configuration]]
 * [[How to create a WAR overlay|Creating a WAR overlay]]
 * [[How to upgrade]]
 * [[Architecture overview]]
