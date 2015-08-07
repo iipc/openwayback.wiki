@@ -48,4 +48,4 @@ Currently OpenWayback includes only a single reference implementation of a canon
 - **extra query argument delimiter removal:** `http://www.example.com/Interviews.cgi?Interview=Left& => example.com/interviews.cgi?interview=left`.
 - **unneeded query specifier removal:** `http://www.example.com/Interviews.cgi? => example.com/interviews.cgi`.
 
-These heuristics generally lead to correcting many common URL lookup problems, but in some cases, these operation do the wrong thing, typically by making content which is actually different appear to be the same thing.
+These heuristics generally lead to correcting many common URL lookup problems, but in some cases, these operation do the wrong thing, typically by making content which is actually different appear to be the same thing. Note that this does not re-order the query parameters, so a URL with the same query but with the parameters in a different order will not match.
