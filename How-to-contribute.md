@@ -14,7 +14,7 @@ Please create a branch of the existing code base in your own GitHub repo. This b
 ## Code
 Make any changes that are necessary within the branch. Avoid making unnecessary changes such as reformatting code or otherwise touching parts of the codebase that are not directly relevant to the issue at hand. Please include appropriate JavaDoc documentation. Do follow the code style of the project. TODO: Style guide.
 
-Please also edit [`/src/site/xdoc/release_notes.xml`](https://github.com/iipc/openwayback/blob/master/src/site/xdoc/release_notes.xml) *in your branch* and add the issue you are resolving to the next expected release.
+Please also edit [`/src/site/markdown/release_notes.md`](https://github.com/iipc/openwayback/blob/master/src/site/markdown/release_notes.md) *in your branch* and add the issue you are resolving to the next expected release.
 
 ## Pull Request 
 Once your changes are, in your opinion, ready for inclusion in the project, please raise pull request. You can explain your choices in how this issue was addressed in the issue tracker, as part of the pull-request and/or via the [OpenWayback developers mailing list](https://groups.google.com/forum/#!forum/openwayback-dev).
