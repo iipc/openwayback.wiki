@@ -6,4 +6,4 @@ This page contains a *partial* list of organizations who utilize OpenWayback in 
 |The British Library| 2.2.0 | Minor UI changes | Public | http://www.webarchive.org.uk/ |
 |Archive-It Mirror @ ODU| 2.0.0.BETA.2 | No Customization | Password Protected | http://archiveit.prod.odu.edu:8080/ |
 |Stanford Web Archive Portal | 2.0.1 | UI Customization | Public | https://swap.stanford.edu/ |
-|The Library of Congress | 2.1.0 | UI changes for branding. | Public | Collections accessed via http://www.loc.gov/websites/collections/ |
+|The Library of Congress | 2.1.0 | Minor UI changes | Public | Collections accessed via http://www.loc.gov/websites/collections/ |
