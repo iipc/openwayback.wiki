@@ -4,3 +4,4 @@ This page contains a *partial* list of organizations who utilize OpenWayback in 
 |-------------------|------------------------|------------------------|--------|-----|
 |National and University Library of Iceland| 2.2.0 | UI changes for branding and translation. Custom query interface | Public | http://vefsafn.is |
 |The British Library| 2.2.0 | Minor UI changes | Public | http://www.webarchive.org.uk/ |
+|Archive-It Mirror @ ODU| 2.0.0.BETA.2 | No Customization | Password Protected | http://archiveit.prod.odu.edu:8080/ |
