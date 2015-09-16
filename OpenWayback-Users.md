@@ -9,3 +9,4 @@ This page contains a *partial* list of organizations who utilize OpenWayback in 
 |The Library of Congress | 2.1.0 | Minor UI changes | Public | Collections accessed via http://www.loc.gov/websites/collections/ |
 |Bibliotheca Alexandrina| 2.2.0 | Minor UI changes and robots exclusion | Public | http://archive.bibalex.org |
 |York University Digital Library | 2.0.1 | Minor UI changes | Public | http://digital.library.yorku.ca/wayback/ |
+|Bibliothèque nationale de France | 2.0.1 | Several changes (UI, session mgt, minor others) | Onsite | http://www.bnf.fr/fr/collections_et_services/livre_presse_medias/a.archives_internet.html |
