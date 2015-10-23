@@ -3,6 +3,7 @@ The coding style conventions that OpenWayback should follow is based on the docu
 ## Code Style
 * Use spaces, not tabs. Tabs should not appear in project source code.
 * Indent 4 spaces per level.
+* (Deviation from Sun recommendations) Lines should not be longer than 100 columns. Sun recommends 80, but screens have grown larger. Since method and variable names shouldn't be abbreviated, lines tend to be broken to frequently if they are only 80 columns.
 * Place the opening bracket for a code block on the same line as the declaration/test expecting a block.
 * Use brackets even when a branch/block is only a single line of code (to provide an additional visual cue, and for robustness if other lines are added later).
 * Prefer longs over ints anywhere a large count of artifacts or large-sized file/range is possible. 
@@ -11,5 +12,4 @@ The coding style conventions that OpenWayback should follow is based on the docu
 * (Deviation from some recommendations) Early- and multiple- returns from methods are encouraged to minimize indention-levels, and handle simple or error cases quickly.
 * All classes and methods should have Javadoc comments. See Sun's style guide for Javadoc for tips on good Javadoc comments.
 * Avoid broad catches (of all Exception or all Throwable) where possible. (Testing code and other all-or-nothing situations excepted.)
-* Preserve toString()
 
