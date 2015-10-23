@@ -12,7 +12,7 @@ If you wish to work on an issue which may heavily impact the codebase you would 
 Please create a branch of the existing code base in your own GitHub repo. This branch should be based on, as up-to-date as possible master branch of the project. This branch should only be used to address one specific issue (or a small number of interrelated issues).
 
 ## Code
-Make any changes that are necessary within the branch. Avoid making unnecessary changes such as reformatting code or otherwise touching parts of the codebase that are not directly relevant to the issue at hand. Please include appropriate JavaDoc documentation. Do follow the code style of the project. TODO: Style guide.
+Make any changes that are necessary within the branch. Avoid making unnecessary changes such as reformatting code or otherwise touching parts of the codebase that are not directly relevant to the issue at hand. Please include appropriate JavaDoc documentation. Do follow the code style of the project. [[Style guide]].
 
 Please also edit [`/src/site/markdown/release_notes.md`](https://github.com/iipc/openwayback/blob/master/src/site/markdown/release_notes.md) *in your branch* and add the issue you are resolving to the next expected release.
 
