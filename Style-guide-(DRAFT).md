@@ -1,4 +1,4 @@
-The coding style conventions that OpenWayback should follow is based on the document [Sun's Code Conventions for the Java Programming Language].(http://java.sun.com/docs/codeconv/html/CodeConvTOC.doc.html)
+The coding style conventions that OpenWayback should follow is based on the document [Sun's Code Conventions for the Java Programming Language](http://java.sun.com/docs/codeconv/html/CodeConvTOC.doc.html).
 We have loosened some of the requrements and strengthen others. Most important points are listed below.
 
 ## Code Style
