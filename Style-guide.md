@@ -15,7 +15,8 @@ We have loosened some of the requirements and strengthened others. Most importan
 * Prefer 'package private' (i.e. no modifier) over 'private' unless a consideration of potential subclass use suggests direct access will be dangerous.
 * (Deviation from Sun recommendations) It is permissible to declare local variables as close to first use as practical (as opposed to at the start of the enclosing block).
 * (Deviation from some recommendations) Early- and multiple- returns from methods are encouraged to minimize indention-levels, and handle simple or error cases quickly.
-* All classes and methods should have Javadoc comments. See Sun's style guide for Javadoc for tips on good Javadoc comments.
+* All classes must have a Javadoc comment. All public and protected methods should have a Javadoc comment. The use of Javadoc comments for other methods is encouraged, especially if they are more than 5 lines long.
+* Do not include @author in class documentation. Since a class might have many edits from different authors, an author annotation for the class doesn't say much. Instead you can use the blame function on GitHub to find who wrote what.
 * Avoid broad catches (of all Exception or all Throwable) where possible. (Testing code and other all-or-nothing situations excepted.)
 
 ## Tip
