@@ -16,7 +16,7 @@ For each project, the documentation should be up to date. In particular, the log
 
 For [webarchive-commons](https://github.com/iipc/webarchive-commons) this is in the [CHANGES.md](https://github.com/iipc/webarchive-commons/blob/master/CHANGES.md) file.
 
-For OpenWayback, the full details are in [release_notes.xml](https://github.com/iipc/openwayback/blob/master/src/site/xdoc/release_notes.xml). Furthermore, each release should be briefly summarised in [index.xml](https://github.com/iipc/openwayback/blob/master/src/site/xdoc/index.xml)
+For OpenWayback, the full details are in [release_notes.md](https://github.com/iipc/openwayback/blob/master/src/site/markdown/release_notes.md). Furthermore, each release should be briefly summarised in [index.md](https://github.com/iipc/openwayback/blob/master/src/site/markdown/index.md)
 
 
 ## Step 3: Maven Release Process
