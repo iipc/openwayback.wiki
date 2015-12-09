@@ -4,7 +4,7 @@ A detailed list of changes (per release) can be found in the [Release Notes](htt
 
 ### OpenWayback 2.3.0 Release - TBD
 
-OpenWayback 2.3.0 release is a minor release. It includes bug fixes and some modest new features. See [release notes](release_notes.html) for full details.
+OpenWayback 2.3.0 is a minor release including bug fixes and some modest new features.
 
 [https://github.com/iipc/openwayback/tree/openwayback-2.3.0](https://github.com/iipc/openwayback/tree/openwayback-2.3.0)
 
