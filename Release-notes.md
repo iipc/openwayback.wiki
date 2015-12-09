@@ -1,5 +1,25 @@
 Full listing of changes and bug fixes are not available prior to release 1.2.0 and between release 1.6.0 and OpeWayback 2.0.0 BETA 1 release.
 
+## OpenWayback 2.3.0 Release
+### Features
+* Use Markdown for documentation. [#265](https://github.com/iipc/openwayback/issues/265)
+* Display # of snapshots of a selected year in BubbleCalendar. [#256](https://github.com/iipc/openwayback/issues/256)
+* New FilenameFilter to include or exclude files using regular expressions [#237](https://github.com/iipc/openwayback/issues/237)
+* Add a system to manage specific rules for some URL [#182] (https://github.com/iipc/openwayback/pull/182)
+* TransparentReplayRenderer now has limited support for Range requests. [#179] (https://github.com/iipc/openwayback/issues/179)
+
+### Bug fixes
+* Fix for WatchedCDXSourceTest on MaxOSX. [#271] (https://github.com/iipc/openwayback/issues/271)
+* UTF BOM detection is not working at all [#283](https://github.com/iipc/openwayback/issues/283)
+* Failing test on Windows: EmbeddedCDXServerIndexTest.handleRequest() depends on plattform line ending. [#236](https://github.com/iipc/openwayback/issues/236)
+* Remove "contrib/ia" directory [#264](https://github.com/iipc/openwayback/issues/264)
+* Set exclusionFilter on wbRequest via AccessPoint only if not already set. [#259] (https://github.com/iipc/openwayback/issues/259)
+* robots.txt exclusion: Disallow: rules after empty Disallow: get ignored. [#268] (https://github.com/iipc/openwayback/issues/268)
+* Fix closestGroup race condition in RemoteResourceIndex. [#239] (https://github.com/iipc/openwayback/pull/239)
+* Minor clean up of typos and references to Wayback Machine in WaybackUI.properties. [#300] (https://github.com/iipc/openwayback/issues/300)
+* Use trimmed filename so readers can infer format. [#302] (https://github.com/iipc/openwayback/pull/302)
+* Fix for Date range queries. [#293] (https://github.com/iipc/openwayback/pull/293)
+
 ## OpenWayback 2.2.0 Release
 ### Features
 
