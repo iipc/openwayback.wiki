@@ -87,7 +87,7 @@ Eventually, after a refresh, the package will be marked as closed. You can then 
 ## Step 5: Update Maven generated site documentation
 Check out the newly created release and build the site documentation
 
-    $ git checkout -b openwayback-<VERSION>
+    $ git checkout tags/openwayback-<VERSION>
     $ mvn clean
     $ mvn site
 
@@ -106,7 +106,7 @@ The last thing that needs to be done is to create a link in the Releases section
 
     $ git push origin tags/openwayback-<VERSION>
 
-The site pages should show up in `https://github.com/iipc/openwayback/releases/openwayback-<VERSION>`
+The site pages should show up in `http://iipc.github.io/openwayback/<VERSION>`
 
 [1]: http://central.sonatype.org/pages/ossrh-guide.html
 [2]: https://issues.sonatype.org/browse/OSSRH-5333
