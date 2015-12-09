@@ -2,6 +2,12 @@ OpenWayback is enabled and supported by the International Internet Preservation 
 
 A detailed list of changes (per release) can be found in the [Release Notes](https://github.com/iipc/openwayback/wiki/Release-notes).
 
+### OpenWayback 2.3.0 Release - TBD
+
+OpenWayback 2.3.0 release is a minor release. It includes bug fixes and some modest new features. See [release notes](release_notes.html) for full details.
+
+[https://github.com/iipc/openwayback/tree/openwayback-2.3.0](https://github.com/iipc/openwayback/tree/openwayback-2.3.0)
+
 ## OpenWayback 2.2.0 Release - 3 June 2015
 
 OpenWayback 2.2.0 is a minor release including bug fixes and some modest new features.
