@@ -23,7 +23,7 @@ If we would like to keep the factory, then UsableURI should be immutable. This c
 
 # Access Check and Exclusion
 
-(this is still a pile of random thoughts - I'd welcome comments/clean ups - Kenji) There are two frameworks for filtering out captures: one for `ResourceIndex`/`CaptureSearchResult` and another for `CDXServer`/`CDXLine`. As we plan to consolidating on `CDXServer`, I focus on `CDXServer` version of capture filtering here. In order to reuse filtering components originally written for `ResourceIndex` framework, there is some dirty bridge work in `CDXServer`/`CDXLine`. That's one area needing clean-ups. 
+(this is still a pile of random thoughts - I'd welcome comments/clean ups - Kenji) There are two frameworks for filtering out captures: one for `ResourceIndex`/`CaptureSearchResult` and another for `CDXServer`/`CDXLine`. As we plan to consolidate index implementation into `CDXServer`, I focus on `CDXServer` version of capture filtering here. In order to reuse filtering components originally written for `ResourceIndex` framework, there is some dirty bridge work in `CDXServer`/`CDXLine`. That's one area needing clean-ups. 
 
 Two kinds of filtering are recognized to date:
 * scope filtering (for hosting multiple _collections_ on top of single Wayback index)
