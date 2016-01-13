@@ -114,4 +114,4 @@ Adopting full JAAS would make Wayback configuration way too complex without clea
 * add more arguments to `ContextExclusionFilterFactory#getExclusionFilter`
   * `AuthToken`
 
-See iipc/openwayback#290 on requirements for exclusion based on client's IP address. While I (Kenji) suggested WaybackRequest as an additional argument, it shall not be part of CDX server API. Use of extended AuthToken carrying client's IP address would meet the requirements.
+See [iipc/openwayback#290](https://github.com/iipc/openwayback/issues/290) on requirements for exclusion based on client's IP address. While I (Kenji) suggested `WaybackRequest` as an additional argument, it shall not be part of CDX server API. Use of extended `AuthToken` carrying client's IP address would meet the requirements.
