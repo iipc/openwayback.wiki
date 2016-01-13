@@ -91,3 +91,18 @@ Semantics of the first two exceptions are loose. `AccessCheckFilter` throws `Adm
 As its `filterObject` method needs `CaptureSearchResult` as an argument,  `AccessCheckFilter` creates temporary wrapper `CaptureSearchResult` object for every `CDXLine` (`CDXLine` cannot implement `CaptureSearchResult` as it is not an interface). This is very inefficient.
 
 Older code did not have this issue because filtering was run in `CDXToCaptureSearchResultsWriter` who already had `CaptureSearchResult` objects. This old method is still supported, but strongly discouraged as it screws up CDX query result if exclusion and collapsing are combined. `CDXWriter` should focus on converting `CDXLine` to final output - other `CDXWriter` implementations, like `PlainTextWriter`, do not implement exclusion. 
+
+## Possible Refactoring & API Changes
+
+### Authentication/Authorization
+Adopt design pattern from JAAS:
+* AuthToken as Subject
+* AuthChecker as LoginModule (or LoginContext)
+This implies:
+* moving permission attributes and test methods from AuthChecker to AuthToken
+* add a new method to AuthChecker interface, that corresponds to LoginModule#initialize and LoginModule#login
+* remove `createAccessFilter` method from `AuthChecker`, embed the essential portion of its functionality in `CDXServer`
+
+Adopting full JAAS would make Wayback configuration way too complex without clear benefits. Unless other requirements arise, simplified framework would suffice. Alignment with JAAS design makes it easier to understand and extend.
+
+### Exclusion
