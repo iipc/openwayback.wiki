@@ -102,7 +102,7 @@ Adopt design pattern from JAAS:
 
 This implies:
 * moving permission attributes and test methods from AuthChecker to AuthToken
-* add a new method to AuthChecker interface, that corresponds to LoginModule#initialize and LoginModule#login\
+* add a new method to AuthChecker interface, that corresponds to LoginModule#initialize and LoginModule#login
 * remove code related to cookie-based authorization from `CDXServer` to `PrivTokenAuthChecker` (ex. constant `CDX_AUTH_TOKEN`, `cookieAuthToken` fields and its getter/setter, `extractAuthToken` method etc.)
 * remove `createAccessFilter` method from `AuthChecker`, embed the essential portion of its functionality in `CDXServer`
 
