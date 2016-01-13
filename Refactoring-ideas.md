@@ -100,7 +100,8 @@ Adopt design pattern from JAAS:
 * AuthChecker as LoginModule (or LoginContext)
 This implies:
 * moving permission attributes and test methods from AuthChecker to AuthToken
-* add a new method to AuthChecker interface, that corresponds to LoginModule#initialize and LoginModule#login
+* add a new method to AuthChecker interface, that corresponds to LoginModule#initialize and LoginModule#login\
+* remove code related to cookie-based authorization from `CDXServer` to `PrivTokenAuthChecker` (ex. constant `CDX_AUTH_TOKEN`, `cookieAuthToken` fields and its getter/setter, `extractAuthToken` method etc.)
 * remove `createAccessFilter` method from `AuthChecker`, embed the essential portion of its functionality in `CDXServer`
 
 Adopting full JAAS would make Wayback configuration way too complex without clear benefits. Unless other requirements arise, simplified framework would suffice. Alignment with JAAS design makes it easier to understand and extend.
@@ -109,6 +110,6 @@ Adopting full JAAS would make Wayback configuration way too complex without clea
 
 * remove `CDXToCaptureSearchResultWriter#setExclusionFilter` and `#getExclusionFilter`
 * add more arguments to `ContextExclusionFilterFactory#getExclusionFilter`
-** AuthToken
+** `AuthToken`
 
 See iipc/openwayback#290 on requirements for exclusion based on client's IP address. While I (Kenji) suggested WaybackRequest as an additional argument, it shall not be part of CDX server API. Use of extended AuthToken carrying client's IP address would meet the requirements.
