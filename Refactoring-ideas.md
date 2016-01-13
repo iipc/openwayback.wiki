@@ -83,6 +83,7 @@ Another purpose of this method is to communicate the act of filtering. If this m
 - `RobotControlAccessControlException` - excluded by robots.txt rules
 - `RobotNotAvailableException` - unused in `CDXServer`
 - `RobotTimeOutAccessControlException` - unused in `CDXServer`
+
 `EmbeddedCDXServerIndex.doQuery` catches wrapping `RuntimeIOException` and re-throws inner `AccessControlException`. We should be able to make `AuthChecker` and `CDXAccessFilter` throw `AccessControlException` directly.
 
 Semantics of the first two exceptions are loose. `AccessCheckFilter` throws `AdministrativeAccessControlException` when whatever `ExclusionFilter` given to its `adminFilter` parameter returns values other than `FILTER_INCLUDE`.  Similarly it throws `RobotAccessControlException` whenever its `robotsFilter` returns non-`FILTER_INCLUDE` value. As such, `AccessCheckFilter` is not extensible to allow other types of exclusions. For this reason, recent changes are moving away from this approach; New `AccessPointAuthChecker` creates `AccessCheckFilter` with just one `ExclusionFilter` object, returned by `AccessPoint.createExclusionFilter()`.
@@ -98,6 +99,7 @@ Older code did not have this issue because filtering was run in `CDXToCaptureSea
 Adopt design pattern from JAAS:
 * AuthToken as Subject
 * AuthChecker as LoginModule (or LoginContext)
+
 This implies:
 * moving permission attributes and test methods from AuthChecker to AuthToken
 * add a new method to AuthChecker interface, that corresponds to LoginModule#initialize and LoginModule#login\
