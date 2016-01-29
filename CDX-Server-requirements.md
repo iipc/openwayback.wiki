@@ -12,8 +12,10 @@ The following is a list of use-cases seen from the perspective of a user. Many o
 ### 1. The user has a link to a particular version of a document
 This case could be a user referencing a document from a thesis. It is important that the capture referenced is exactly the one the user used when writing the thesis. In this case the user should get the capture that exactly matches both the url and timestamp.
 
+The digest needs also to be considered to actually guarantee that the user gets the same version. In addition you need to know that all embeds also are the same version the user originally requested. Achieving all this might be hard or impossible to do.
+
 ### 2. The user selects one particular capture in the calendar
-Pretty much the same as above, but it might be allowed to return a capture close in time if the requested capture is missing.
+Similar to the above, but it might be allowed to return a capture close in time if the requested capture is missing i.e. the requirement for getting the same version is slightly loosened.
 
 ### 3. Get the best matching page when following a link
 User is looking at a page and want to follow a link by clicking it. User then expects to be brought to closest in time capture of the new page. 
