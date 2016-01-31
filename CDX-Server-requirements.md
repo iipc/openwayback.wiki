@@ -35,3 +35,10 @@ The summary of captures might be presented in different ways, for example a list
 ### 9. User navigates back and forth in the calendar
 
 ### 10. User wants to see when content of a page has changed
+
+### 11. User requests/searchers for an exact url with a partial timestamp, expecting to get a summary of captures for the url over time
+
+### 12. Get a random page within a partial timestamp
+Possibly add a go to "random page" feature.
+
+### 13. Get number of snapshots taken per year in BubbleCalendar
