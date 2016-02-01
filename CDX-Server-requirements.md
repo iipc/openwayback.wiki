@@ -42,3 +42,6 @@ The summary of captures might be presented in different ways, for example a list
 Possibly add a go to "random page" feature.
 
 ### 13. Get number of snapshots taken per year in BubbleCalendar
+
+### 14. Bulk/batch requests
+The ability to get big portions of the CDX-data to be used by processing tools like Map Reduce. The data needs to be returned in chunks. It is preferable if the chunks could be requested in parallel from different processing nodes.
