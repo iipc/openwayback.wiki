@@ -33,8 +33,10 @@ The summary of captures might be presented in different ways, for example a list
 ### 8. User searches with a truncated path expecting the results to show up as matching paths regardless of time and subdomain
 
 ### 9. User navigates back and forth in the calendar
+Requires the ability to request a date range.
 
 ### 10. User wants to see when content of a page has changed
+This require consulting the digest of the captures for a page. This could be done in the CDX-Server if only the captures with a change is needed. Otherwise it is probably best solved by the consumer of the CDX-Server API, for example OpenWayback.
 
 ### 11. User requests/searchers for an exact url with a partial timestamp, expecting to get a summary of captures for the url over time
 
