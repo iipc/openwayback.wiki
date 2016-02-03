@@ -99,16 +99,17 @@ If a wildcard is added to the first part of the access URL, all captured URLs wh
 
   * http://webarchive.archivedomain.tld/all/*/subjectdomain.tld*
     * List page displayed: Returns a list of all captures of pages with the prefix `subjectdomain.tld` for all dates.
+    ```
+    Showing 1 to 6,609 of 6,609 results for subjectdomain.tld
+    subjectdomain.tld/ 475 versions 
+    2,961 pages between Jun 16, 1997 and Jun 5, 2013 
 
-      Showing 1 to 6,609 of 6,609 results for subjectdomain.tld
-      subjectdomain.tld/ 475 versions 
-      2,961 pages between Jun 16, 1997 and Jun 5, 2013 
+    subjectdomain.tld/%22 3 versions 
+    7 pages between Mar 23, 2003 and Jan 22, 2009 
 
-      subjectdomain.tld/%22 3 versions 
-      7 pages between Mar 23, 2003 and Jan 22, 2009 
-
-      subjectdomain.tld/2009/12/07/today_in_history 1 version 
-      3 pages between Aug 27, 2010 and Nov 27, 2010 
+    subjectdomain.tld/2009/12/07/today_in_history 1 version 
+    3 pages between Aug 27, 2010 and Nov 27, 2010 
+    ```
 
     * URL in location bar: http://webarchive.archivedomain.tld/all/*/subjectdomain.tld*
     * HTTP response: 200
@@ -118,9 +119,11 @@ If a wildcard is added to the first part of the access URL, all captured URLs wh
   * http://webarchive.loc.gov/all/2008*/subjectdomain.tld*
     * List page displayed: Returns a list of all captures of pages with the prefix `subjectdomain.tld` for all dates.
 
-        Showing 1 to 2,012 of 2,012 results for subjectdomain.tld
-        subjectdomain.tld/ 80 versions 
-        500 pages between Jan 1, 2008 and Dec 31, 2008
+    ```
+    Showing 1 to 2,012 of 2,012 results for subjectdomain.tld
+    subjectdomain.tld/ 80 versions 
+    500 pages between Jan 1, 2008 and Dec 31, 2008
+    ```
 
       * URL in location bar: http://webarchive.loc.gov/all/2008*/subjectdomain.tld*
       * HTTP response: 200
