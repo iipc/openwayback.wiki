@@ -72,63 +72,60 @@ The simplest requests are for a specific access URL for a specific date.
 
 ### Fuzzy Date Requests for Specific Access URLs
 
-Requesting a specific access URL with an asterisk as the sole character in the date part of the OpenWayback URL will return a page showing the capture dates for the requested URL (different configurations of OpenWayback will return calendar pages for a single year - the year of the latest capture - or for multiple years, or return a table of capture dates):
+* Requesting a specific access URL with an asterisk as the sole character in the date part of the OpenWayback URL will return a page showing the capture dates for the requested URL (different configurations of OpenWayback will return calendar pages for a single year - the year of the latest capture - or for multiple years, or return a table of capture dates):
 
-    http://webarchive.archivedomain.tld/all/*/subjectdomain.tld
-        Capture date page displayed: Returns list of capture dates
-        URL in location bar: http://webarchive.archivedomain.tld/all/*/subjectdomain.tld 
-        HTTP response: 200
+  * http://webarchive.archivedomain.tld/all/*/subjectdomain.tld
+    * Capture date page displayed: Returns list of capture dates
+    * URL in location bar: http://webarchive.archivedomain.tld/all/*/subjectdomain.tld 
+    * HTTP response: 200
 
-    Adding the asterisk wildcard character after a year will return a list of capture dates for that year:
+* Adding the asterisk wildcard character after a year will return a list of capture dates for that year:
 
-    http://webarchive.archivedomain.tld/all/2000*/subjectdomain.tld 
-        Capture date page displayed: Returns list of capture dates in the year 2000
-        URL in location bar: http://webarchive.archivedomain.tld/all/2000*/subjectdomain.tld 
-        HTTP response: 200
+  * http://webarchive.archivedomain.tld/all/2000*/subjectdomain.tld 
+    * Capture date page displayed: Returns list of capture dates in the year 2000
+    * URL in location bar: http://webarchive.archivedomain.tld/all/2000*/subjectdomain.tld 
+    * HTTP response: 200
 
-    An ordered pair of dates, separated by a hyphen, and concluded by an asterisk represents a date range; a request with a date range will return a list of capture dates for that range:
+* An ordered pair of dates (whether all 14 characters or truncated), separated by a hyphen, and concluded by an asterisk represents a date range; a request with a date range will return a list of capture dates for that range:
 
-    http://webarchive.archivedomain.tld/all/2000-2012*/subjectdomain.tld - 
-        Capture date page displayed: Returns list of capture dates in the years 2000 to 2012
-        URL in location bar: http://webarchive.archivedomain.tld/all/2000-2012*/subjectdomain.tld - 
-        HTTP response: 200
+  * http://webarchive.archivedomain.tld/all/2000-2012*/subjectdomain.tld - 
+    * Capture date page displayed: Returns list of capture dates in the years 2000 to 2012
+      * URL in location bar: http://webarchive.archivedomain.tld/all/2000-2012*/subjectdomain.tld - 
+      * HTTP response: 200
 
-    Captured Page List Requests
+## Captured Page List Requests
 
-    If a wildcard is added to the first part of the access URL, all captured URLs whose original URL begins with the string in the access URL field will be listed, with the number of capture dates for each URL, the total count of captured pages, and the date range of captures.
+If a wildcard is added to the first part of the access URL, all captured URLs whose original URL begins with the string in the access URL field will be listed, with the number of capture dates for each URL, the total count of captured pages, and the date range of captures.
 
-    http://webarchive.archivedomain.tld/all/*/subjectdomain.tld*
-        List page displayed: Returns a list of all captures of pages with the prefix `subjectdomain.tld` for all dates.
+  * http://webarchive.archivedomain.tld/all/*/subjectdomain.tld*
+    * List page displayed: Returns a list of all captures of pages with the prefix `subjectdomain.tld` for all dates.
+      Showing 1 to 6,609 of 6,609 results for subjectdomain.tld
+      subjectdomain.tld/ 475 versions 
+      2,961 pages between Jun 16, 1997 and Jun 5, 2013 
 
-            Showing 1 to 6,609 of 6,609 results for subjectdomain.tld
-            subjectdomain.tld/ 475 versions 
-            2,961 pages between Jun 16, 1997 and Jun 5, 2013 
+      subjectdomain.tld/%22 3 versions 
+      7 pages between Mar 23, 2003 and Jan 22, 2009 
 
-            subjectdomain.tld/%22 3 versions 
-            7 pages between Mar 23, 2003 and Jan 22, 2009 
+      subjectdomain.tld/2009/12/07/today_in_history 1 version 
+      3 pages between Aug 27, 2010 and Nov 27, 2010 
+    * URL in location bar: http://webarchive.archivedomain.tld/all/*/subjectdomain.tld*
+    * HTTP response: 200
 
-            subjectdomain.tld/2009/12/07/today_in_history 1 version 
-            3 pages between Aug 27, 2010 and Nov 27, 2010 
+* As with capture list responses, page list responses can be limited by date ranges:
 
-        URL in location bar: http://webarchive.archivedomain.tld/all/*/subjectdomain.tld*
-        HTTP response: 200
+  * http://webarchive.loc.gov/all/2008*/subjectdomain.tld*
+    * List page displayed: Returns a list of all captures of pages with the prefix `subjectdomain.tld` for all dates.
+        Showing 1 to 2,012 of 2,012 results for subjectdomain.tld
+        subjectdomain.tld/ 80 versions 
+        500 pages between Jan 1, 2008 and Dec 31, 2008
 
-    As with capture list responses, page list responses can be limited by date ranges:
+      * URL in location bar: http://webarchive.loc.gov/all/2008*/subjectdomain.tld*
+      * HTTP response: 200
 
-    http://webarchive.loc.gov/all/2008*/subjectdomain.tld*
-        List page displayed: Returns a list of all captures of pages with the prefix `subjectdomain.tld` for all dates.
+* A wildcarded access URL request with a specific date will fail and return an error page with an HTTP response code of 400:
 
-            Showing 1 to 2,012 of 2,012 results for subjectdomain.tld
-            subjectdomain.tld/ 80 versions 
-            500 pages between Jan 1, 2008 and Dec 31, 2008
-
-        URL in location bar: http://webarchive.loc.gov/all/2008*/subjectdomain.tld*
-        HTTP response: 200
-
-    A wildcarded access URL request with a specific date will fail and return an error page with an HTTP response code of 400:
-
-    http://webarchive.loc.gov/all/200804051200/subjectdomain.tld*
-        Error page displayed: `The request is missing information, or is not understood by this server. Bad URL(subjectdomain.tld*)`
-        URL in location bar: http://webarchive.loc.gov/all/200804051200/subjectdomain.tld*
-        HTTP response: 400
+  * http://webarchive.loc.gov/all/200804051200/subjectdomain.tld*
+    * Error page displayed: `The request is missing information, or is not understood by this server. Bad URL(subjectdomain.tld*)`
+    * URL in location bar: http://webarchive.loc.gov/all/200804051200/subjectdomain.tld*
+    * HTTP response: 400
 
