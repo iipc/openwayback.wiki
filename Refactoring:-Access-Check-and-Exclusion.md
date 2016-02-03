@@ -25,50 +25,55 @@ Description of classes involved.
 
 This interface is a factory of `CDXAccessFilter`. CDXServer is configured with an implementation of this interface at startup. `CDXAccessFilter` is a per-session filtering object.
 
-`AuthChecker` also grants permissions to `AuthToken`. Primary implementation `PrivTokenAuthChecker` is configured with a list of pre-defined tokens, and determines whether a user (_principal_; represented by `AuthToken`) has certain permissions.
+`AuthChecker` also grants permissions to `AuthToken`. Primary implementation `PrivTokenAuthChecker` is configured with a list of pre-defined tokens, and determines whether a user (_subject_; represented by `AuthToken`) has certain permissions.
 
-Mix-up of these two functionality is a legacy of stand-alone CDXServer implementation. Common approach is to have separate authentication/authorization component, and let other parts of application consult with principal object for user permissions. With this architecture, we can remove `isAllUrlAccessAllowed` and `isAllCdxFieldAccessAllowed` methods. It is harder to reuse authentication/authorization functionality in Wayback because of this mix-up.
+Mix-up of these two functionality is a legacy of stand-alone CDXServer implementation. More common approach is to have separate authentication/authorization component, and let other parts of application consult with subject object for user permissions. With this architecture, we can remove `isAllUrlAccessAllowed` and `isAllCdxFieldAccessAllowed` methods from `AuthChecker`. It is harder to reuse authentication/authorization functionality in Wayback because of this mix-up.
 
 `getPublicCdxFields` method appears to be unused. Don't know why it must be part of AuthChecker interface. `PrivTokenAuthChecker` has `setPublicCdxFields(String)`, which updates `publicCdxFormat` property with `FieldSplitFormat` object. There's no `setPublicCdxFormat(FieldSplitFormat)` method.
 
 `getPublicCdxFormat` is used by `CDXServer.writeCdxResponse` method:
+
     if (!authChecker.isAllCdxFieldAccessAllowed(authToken)) {
         outputFields = this.authChecker.getPublicCdxFormat();
     }
+
 This property could be moved to `CDXServer`.
 
 `WaybackAPAuthChecker` has been superseded by `AccessPointAuthChecker` and there is no known user of `WaybackAPAuthChecker` currently. Its base class `WaybackAuthChecker` has no other sub-classes. These two classes can be removed.
 
 ### AuthToken
 
-Name of this class indicates close tie to `PrivTokenAuthChecker`. This is more like a `Principal` class defined by JAAS.
-`authToken` field is the name of principal. `cachedAllUrlAllow`, `cachedAllCdxAllow` and `ignoreRobots` are permissions.
+Name of this class indicates a close tie to `PrivTokenAuthChecker`. This is more like a `Subject` class defined by JAAS.
+`authToken` field is the name of a subject (JAAS allows for multiple identities, represented by sub-object `Principal`). `cachedAllUrlAllow`, `cachedAllCdxAllow` and `ignoreRobots` are permissions.
 
-`AuthToken` is abused to pass `AccessPoint` to `AuthChecker`. Its sole sub-class `APContextAuthToken` saves `AccessPoint` object passed to its constructor for `AuthChecker` implementation (ex. `AccessPointAuthChecker`) to build collection-specific `CDXAccessFilter`. By introduction of `AccessPoint.createExclusionFilter` method, this method has become a standard way of instantiating `ExclusionFilter`. We should add `CollectionContext` parameter to `CDXServer.getCdx`.
+`AuthToken` is abused to pass `AccessPoint` to `AuthChecker`. Its sole sub-class `APContextAuthToken` saves `AccessPoint` object passed to its constructor for later use by `AuthChecker` implementation (ex. `AccessPointAuthChecker`) to build collection-specific `CDXAccessFilter`. By introduction of `AccessPoint.createExclusionFilter` method, this method has become a standard way of instantiating `ExclusionFilter`. We should add `CollectionContext` (or CDX Server equivalent of it) parameter to `CDXServer.getCdx` to make this confusing trick unnecessary.
 
-`setAllCdxFieldsAllow()` method and `setIgnoreRobots(boolean)` methods are worth special note. These methods are used by `EmbeddedCDXServerIndex` for configuring `APContextAuthToken` for internal use of `CDXServer`
+`setAllCdxFieldsAllow()` method and `setIgnoreRobots(boolean)` methods are worth a special note. These methods are used by `EmbeddedCDXServerIndex` for configuring `APContextAuthToken` for internal use of `CDXServer`.
 
 ### CDXAccessFilter
 An interface for per-session filtering object. It defines two methods:
-- boolean `includeUrl(String urlKey, String originalUrl)`
-- boolean includeCapture(CDXLine line)
+- `boolean includeUrl(String urlKey, String originalUrl)`
+- `boolean includeCapture(CDXLine line)`
 
 `includeUrl` is called (by `CDXServer.getCdx(CDXQuery, AuthToken)`) just once for URL, before any calls to `includeCapture`, to check for per-URL filtering. This method exists so as to quickly detect per-URL exclusion, even before loading the first line of CDX.
 
 Another purpose of this method is to communicate the act of filtering. If this method returns `false`, CDXServer will silently return empty result; There's no way to tell if the URL has never been captured, or excluded per-URL basis. To communicate the act of filtering, `AccessCheckFilter` (primary implementation of `CDXAccessFilter`) throws `RuntimeIOException` wrapping an instance of `AccessControlException` carrying more information on the type of filtering applied. Wayback defines four sub-classes of `AccessControlException`:
+
 - `AdministrativeAccessControlException` - excluded by other (possibly manually set up) policy rules
 - `RobotControlAccessControlException` - excluded by robots.txt rules
 - `RobotNotAvailableException` - unused in `CDXServer`
 - `RobotTimeOutAccessControlException` - unused in `CDXServer`
 
-`EmbeddedCDXServerIndex.doQuery` catches wrapping `RuntimeIOException` and re-throws inner `AccessControlException`. We should be able to make `AuthChecker` and `CDXAccessFilter` throw `AccessControlException` directly.
+`EmbeddedCDXServerIndex.doQuery` catches `RuntimeIOException` and re-throws inner `AccessControlException`. We should be able to make `AuthChecker` and `CDXAccessFilter` throw `AccessControlException` directly.
 
-Semantics of the first two exceptions are loose. `AccessCheckFilter` throws `AdministrativeAccessControlException` when whatever `ExclusionFilter` given to its `adminFilter` parameter returns values other than `FILTER_INCLUDE`.  Similarly it throws `RobotAccessControlException` whenever its `robotsFilter` returns non-`FILTER_INCLUDE` value. As such, `AccessCheckFilter` is not extensible to allow other types of exclusions. For this reason, recent changes are moving away from this approach; New `AccessPointAuthChecker` creates `AccessCheckFilter` with just one `ExclusionFilter` object, returned by `AccessPoint.createExclusionFilter()`.
+Semantics of the first two exceptions are loose. `AccessCheckFilter` throws `AdministrativeAccessControlException` when whatever `ExclusionFilter` given to its `adminFilter` parameter returns values other than `FILTER_INCLUDE`.  Similarly it throws `RobotAccessControlException` whenever its `robotsFilter` returns non-`FILTER_INCLUDE` value. As such, `AccessCheckFilter` is not extensible to allow for other types of exclusions. For this reason, recent changes (at IA) are moving away from this approach; New `AccessPointAuthChecker` creates `AccessCheckFilter` with just one `ExclusionFilter` object, returned by `AccessPoint.createExclusionFilter()`, and new `CompositeExclusionFilterFactory` allows for configuring multiple exclusion filters.
 
 `ExclusionFilter` originates from `ResourceIndex`/`CaptureSearchResult` framework. `AccessCheckFilter` uses it so that existing exclusion filters (most notably `OracleExclusionFilter` and `StaticMapExclusionFilter`) can be reused with `CDXServer`.
 As its `filterObject` method needs `CaptureSearchResult` as an argument,  `AccessCheckFilter` creates temporary wrapper `CaptureSearchResult` object for every `CDXLine` (`CDXLine` cannot implement `CaptureSearchResult` as it is not an interface). This is very inefficient.
 
-Older code did not have this issue because filtering was run in `CDXToCaptureSearchResultsWriter` who already had `CaptureSearchResult` objects. This old method is still supported, but strongly discouraged as it screws up CDX query result if exclusion and collapsing are combined. `CDXWriter` should focus on converting `CDXLine` to final output - other `CDXWriter` implementations, like `PlainTextWriter`, do not implement exclusion. 
+Older code did not have this issue because filtering was run in `CDXToCaptureSearchResultsWriter` who already had `CaptureSearchResult` objects. This old method is still supported, but strongly discouraged as it screws up CDX query result if exclusion and collapsing are combined. `CDXWriter` should focus on converting `CDXLine` to final output. That fact other `CDXWriter` implementations, like `PlainTextWriter`, do not implement exclusion, supports this argument.
+
+I'd suggest re-implementing exclusion filters natively with CDX Server interfaces.
 
 ## Possible Refactoring & API Changes
 
