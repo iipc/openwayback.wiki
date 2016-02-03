@@ -90,6 +90,8 @@ This implies:
 
 Adopting full JAAS would make Wayback configuration way too complex without clear benefits. Unless other requirements arise, simplified framework would suffice. Alignment with JAAS design makes it easier to understand and extend.
 
+Update: recent change at IA is a move in this direction: [df182ec](https://github.com/internetarchive/wayback/commit/df182ecbd8e3dbbc6f027479e2947e142ae6d90a)
+
 ### Exclusion
 
 * remove `CDXToCaptureSearchResultWriter#setExclusionFilter` and `#getExclusionFilter`
