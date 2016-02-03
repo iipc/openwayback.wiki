@@ -52,5 +52,6 @@ The ability to get big portions of the CDX-data to be used by processing tools l
 ### 15. Lookup url with specific schema
 Current CDX Server seems to strip away the schema part of the url (i.e. `http://example.com` -> `example.com`) when looking up a url. Is there a need to sometimes be more strict? Let say you got `http://example.com/foo.html` and `ftp://example.com/foo.html` with different content. Is this a real world problem?
 
+## SURTing a CDX file
 The Library of Congress has implemented a cdxserver and surt-ordered a cdx file using the following script:
 grep -v -P '^(dns|filedesc)' final_index.cdx | java -jar ia-hadoop-tools-1.0-SNAPSHOT-jar-with-dependencies.jar cdx-convert > surt.cdx
