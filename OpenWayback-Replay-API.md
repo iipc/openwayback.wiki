@@ -8,21 +8,20 @@ The OpenWayback URL for a single archived web page for a specific date and time 
 
 * _Access points_ are indicated by strings in the first field of the OpenWayback URL after the hostname; this access point name is configured in the OpenWayback configuration file.
 
-Dates are represented in the second field of the OpenWayback URL after the hostname as fourteen-character integers in the format yyyymmddhhmmss; on requests, they may be truncated.
+* _Dates_ are represented in the second field of the OpenWayback URL after the hostname as fourteen-character integers in the format yyyymmddhhmmss; on requests, they may be truncated.
 
-    The access URL - the URL of the archived site - is represented in the third and last field of the OpenWayback URL after the hostname. Because an access URL may itself include a path, the fields of the OpenWayback URL should always be counted from the left; everything after the fifth slash is part of the access URL.
-
+* The _access URL_ - the URL of the archived site - is represented in the third and last field of the OpenWayback URL after the hostname. Because an access URL may itself include a path, the fields of the OpenWayback URL should always be counted from the left; everything after the fifth slash is part of the access URL.
 
 ## Direct Page Requests
 
-    The simplest requests are for a specific access URL for a specific date.
+The simplest requests are for a specific access URL for a specific date.
 
-    If there is an archive of the requested access URL for the requested date, that archive is returned to the browser by OpenWayback with an HTTP 200 response.
+* If there is an archive of the requested access URL for the requested date, that archive is returned to the browser by OpenWayback with an HTTP 200 response.
 
-    http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
-        Archived page displayed
-        URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
-        HTTP response: 200
+  *  http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
+     *   Archived page displayed
+     *   URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
+     *   HTTP response: 200
 
     If there is no archive of the requested access URL for the requested date, the archive whose date is closest to the requested date (whether earlier or later) is returned to the browser by OpenWayback with an HTTP 302 response:
 
