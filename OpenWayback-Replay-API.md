@@ -19,65 +19,60 @@ The simplest requests are for a specific access URL for a specific date.
 * If there is an archive of the requested access URL for the requested date, that archive is returned to the browser by OpenWayback with an HTTP 200 response.
 
   *  http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
-     *   Archived page displayed
-     *   URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
-     *   HTTP response: 200
+    * Archived page displayed
+    * URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
+    * HTTP response: 200
 
-    If there is no archive of the requested access URL for the requested date, the archive whose date is closest to the requested date (whether earlier or later) is returned to the browser by OpenWayback with an HTTP 302 response:
+* If there is no archive of the requested access URL for the requested date, the archive whose date is closest to the requested date (whether earlier or later) is returned to the browser by OpenWayback with an HTTP 302 response:
 
-    http://webarchive.archivedomain.tld/all/200101081200/subjectdomain.tld 
-        Archived page displayed: returns the page whose date most closely matches 2001-01-08 12:00
-        URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
-        HTTP response: 302
+  * http://webarchive.archivedomain.tld/all/200101081200/subjectdomain.tld 
+     * Archived page displayed: returns the page whose date most closely matches 2001-01-08 12:00
+     * URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
+     * HTTP response: 302
 
-    If there is no archive of the requested access URL for any date, OpenWayback will return an HTTP 404 response with a page indicated that the site is not found in the archive:
+* If there is no archive of the requested access URL for any date, OpenWayback will return an HTTP 404 response with a page indicated that the site is not found in the archive:
 
-    http://webarchive.archivedomain.tld/all/200101081200/nonexistentdomain.tld 
-        Error page displayed
-        URL in location bar: http://webarchive.archivedomain.tld/all/200101081200/nonexistentdomain.tld 
-        HTTP response: 404
+  * http://webarchive.archivedomain.tld/all/200101081200/nonexistentdomain.tld 
+    * Error page displayed
+    * URL in location bar: http://webarchive.archivedomain.tld/all/200101081200/nonexistentdomain.tld 
+    * HTTP response: 404
 
-    If the date part of the url is truncated, the date closest to the middle of the range implied by the
-    request is matched and the request is redirected to the matched page (while OpenWayback returns an HTTP 302 response). 
+* If the date part of the url is truncated, the date closest to the middle of the range implied by the request is matched and the request is redirected to the matched page (while OpenWayback returns an HTTP 302 response). 
 
-    http://webarchive.archivedomain.tld/all/2000/subjectdomain.tld 
-        Archived page displayed: Returns the capture of the page whose archival date most closely matches 2000-07-01
-        URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
-        HTTP response: 302
+  * http://webarchive.archivedomain.tld/all/2000/subjectdomain.tld 
+    * Archived page displayed: Returns the capture of the page whose archival date most closely matches 2000-07-01
+    * URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
+    * HTTP response: 302
 
-    http://webarchive.archivedomain.tld/all/200010/subjectdomain.tld 
-        Archived page displayed: Returns the capture of the page whose archival date most closely matches 2000-10-15
-        URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
-        HTTP response: 302
+  * http://webarchive.archivedomain.tld/all/200010/subjectdomain.tld 
+    * Archived page displayed: Returns the capture of the page whose archival date most closely matches 2000-10-15
+    * URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
+    * HTTP response: 302
 
-    http://webarchive.archivedomain.tld/all/subjectdomain.tld 
-        Archived page displayed: Returns the most recent capture of the page
-        URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
-        HTTP response: 302
+  * http://webarchive.archivedomain.tld/all/subjectdomain.tld 
+    * Archived page displayed: Returns the most recent capture of the page
+    * URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
+    * HTTP response: 302
 
 ###  First and last capture requests
 
-    There are special requests that will return either the first or the last capture from the archive.
+* There are special requests that will return either the first or the last capture from the archive.
 
-    http://webarchive.archivedomain.tld/all/1/subjectdomain.tld
-        Archived page displayed: Returns the first capture of the requested page
-        URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
-        HTTP response: 302
+  * http://webarchive.archivedomain.tld/all/1/subjectdomain.tld
+    * Archived page displayed: Returns the first capture of the requested page
+    * URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
+    * HTTP response: 302
 
-    http://webarchive.archivedomain.tld/all/2/subjectdomain.tld 
-        Archived page displayed: Returns the most most recent capture of the page
-        URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
-        HTTP response: 302
+  * http://webarchive.archivedomain.tld/all/2/subjectdomain.tld 
+    * Archived page displayed: Returns the most most recent capture of the page
+    * URL in location bar: http://webarchive.archivedomain.tld/all/200101092140/subjectdomain.tld 
+    * HTTP response: 302
 
-    If there is no archive of the page for any date, the response to a request with a truncated date will be the same as one for a specific date: an error page and an HTTP 404 response.
+* If there is no archive of the page for any date, the response to a request with a truncated date will be the same as that for a specific date: an error page and an HTTP 404 response.
 
+### Fuzzy Date Requests for Specific Access URLs
 
-### Fuzzy Date Requests
-
-    Requests for date ranges for specific access URLs.
-
-
-    Requesting a specific access URL with an asterisk as the sole character in the date part of the OpenWayback URL will return a page showing the capture dates for the requested URL (different configurations of OpenWayback will return calendar pages for a single year - the year of the latest capture - or for multiple years, or return a table of capture dates):
+Requesting a specific access URL with an asterisk as the sole character in the date part of the OpenWayback URL will return a page showing the capture dates for the requested URL (different configurations of OpenWayback will return calendar pages for a single year - the year of the latest capture - or for multiple years, or return a table of capture dates):
 
     http://webarchive.archivedomain.tld/all/*/subjectdomain.tld
         Capture date page displayed: Returns list of capture dates
