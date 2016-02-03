@@ -2,10 +2,9 @@
 
 The OpenWayback URL for a single archived web page for a specific date and time looks like this:
 
-    ```
     http://webarchive.archivedomain.tld/all/20000101000000/subjectdomain.tld
     http://[wayback server hostname]/[access point]/[yyyymmddhhmmss]/[access_url]
-    ```
+
 * _Access points_ are indicated by strings in the first field of the OpenWayback URL after the hostname; this access point name is configured in the OpenWayback configuration file.
 
 * _Dates_ are represented in the second field of the OpenWayback URL after the hostname as fourteen-character integers in the format yyyymmddhhmmss; on requests, they may be truncated.
