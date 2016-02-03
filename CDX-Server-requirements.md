@@ -41,9 +41,13 @@ This require consulting the digest of the captures for a page. This could be don
 ### 11. User requests/searchers for an exact url with a partial timestamp, expecting to get a summary of captures for the url over time
 
 ### 12. Get a random page within a partial timestamp
-Possibly add a go to "random page" feature.
+Possibly add a go to "random page" feature. This could potentially require a lot of searching through the CDX-files since they are first sorted on url and then on timestamp. If the requirement is loosened to get random page regardless of time, then it is simple.
 
-### 13. Get number of snapshots taken per year in BubbleCalendar
+### 13. Get number of snapshots taken for a date range
+Used by the calendar view.
 
 ### 14. Bulk/batch requests
 The ability to get big portions of the CDX-data to be used by processing tools like Map Reduce. The data needs to be returned in chunks. It is preferable if the chunks could be requested in parallel from different processing nodes.
+
+### 15. Lookup url with specific schema
+Current CDX Server seems to strip away the schema part of the url (i.e. `http://example.com` -> `example.com`) when looking up a url. Is there a need to sometimes be more strict? Let say you got `http://example.com/foo.html` and `ftp://example.com/foo.html` with different content. Is this a real world problem?
