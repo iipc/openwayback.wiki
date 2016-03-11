@@ -6,7 +6,7 @@ TODO: Illustrative diagrams needed.
 TODO: Incorporate architectural bits and pieces (including diagrams) from [old Sourceforge documentation](http://archive-access.sourceforge.net/projects/wayback/administrator_manual.html).
 
 ## FileLocationDB
-The Location Database provides a mapping between ARC/WARC file names and the absolution location of those ARC/WARC files. Absolute location, in this case, can refer to either HTTP URLs or absolute paths to files on the local file system. 
+The Location Database provides a mapping between ARC/WARC file names and the absolute location of those ARC/WARC files. Absolute location, in this case, can refer to either HTTP URLs or absolute paths to files on the local file system. 
 
 Whenever locations are added for a new filename that was not previously present in the location database, a record (in this case a line) is added to a log file. This log file can then be used to determine which files have been seen by the location database. The ResourceFileLocationDatabase interface includes methods to retrieve the current length of this log file, and to return an iterator with all records between two points in the log. This interface allows an observer to poll the location database to create events when new files are added to the underlying database.
 
