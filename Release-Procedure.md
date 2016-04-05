@@ -96,6 +96,11 @@ Check out branch gh-pages and copy the generated site into it.
     $ git checkout gh-pages
     $ cp -r target/staging <VERSION>
 
+Update 'latest' symlink
+
+    $ rm latest
+    $ ln -s <VERSION> latest
+
 Commit and push the new site
 
     $ git add <VERSION>
