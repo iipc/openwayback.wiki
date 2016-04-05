@@ -94,7 +94,7 @@ Check out the newly created release and build the site documentation
 Check out branch gh-pages and copy the generated site into it.
 
     $ git checkout gh-pages
-    $ cp -r target/site <VERSION>
+    $ cp -r target/staging <VERSION>
 
 Commit and push the new site
 
