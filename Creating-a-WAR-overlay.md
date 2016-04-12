@@ -28,7 +28,7 @@ The WAR overlay eases that problem. Instead of having all of OpenWayback to deal
 
 ## How does it work?
 
-Simply create a new [Maven webapp project](https://maven.apache.org/guides/mini/guide-webapp.html) and add a dependency on the OpenWayback WAR like so:
+Simply create a new [Maven webapp project](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) and add a dependency on the OpenWayback WAR like so:
 
 ```xml
 <dependency>
