@@ -10,5 +10,5 @@ This page contains a *partial* list of organizations who utilize OpenWayback in 
 |Bibliotheca Alexandrina| 2.2.0 | Minor UI changes and robots exclusion | Public | http://archive.bibalex.org |
 |York University Digital Library | 2.0.1 | Minor UI changes | Public | http://digital.library.yorku.ca/wayback/ |
 |Bibliothèque nationale de France | 2.0.1 | Several changes (UI, session mgt, minor others) | Onsite | http://www.bnf.fr/fr/collections_et_services/livre_presse_medias/a.archives_internet.html |
-| University of North Texas Libraries | 2.3.0-SNAPSHOT | Minor UI changes | Some Public, Some onsite or with UNT ID | Indirectly via http://digital.library.unt.edu/search/?fq=dc_type%3Awebsite |
+| University of North Texas Libraries | 2.3.1 | Minor UI changes | Some Public, Some onsite or with UNT ID | Indirectly via http://digital.library.unt.edu/search/?fq=dc_type%3Awebsite |
 |National Library of the Czech Republic| 2.3.0 | Minor UI changes. Class banning URLs in CDX - enabling only domains in whitelist | Public (~5k domains) On-site (~1,2m domains) | http://webarchiv.cz |
