@@ -12,7 +12,7 @@ When dealing with large collections, plain CDX files can become difficult to man
 
 * [[Configuring ZipNumCluster]]
 * Using file-system block-level compression, e.g. [Btrfs compression](https://btrfs.wiki.kernel.org/index.php/Compression)
-* Using a database that supports data compression, e.g. HBase (see [warcbase](https://github.com/lintool/warcbase)) or RocksDB (see [tinycdxserver](https://github.com/nla/tinycdxserver), but be aware of [this](https://github.com/nla/tinycdxserver/blob/master/pom.xml#L62-L63)).
+* Using a database that supports data compression, e.g. HBase (see [warcbase](https://github.com/lintool/warcbase)) or RocksDB (see [OutbackCDX](https://github.com/nla/tinycdxserver)).
 
 Using a database rather than CDX files is more complicated to set up, but has the advantage of allowing the index continually updated.
 
