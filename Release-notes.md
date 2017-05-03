@@ -1,5 +1,25 @@
 Full listing of changes and bug fixes are not available prior to release 1.2.0 and between release 1.6.0 and OpeWayback 2.0.0 BETA 1 release.
 
+## OpenWayback 2.3.2 Release
+### Bug fixes
+* Make tooltips scrollable and persistent when mouse hovers over a day in BubbleCalendar. [#328](https://github.com/iipc/openwayback/issues/328)
+* Add scrollbar to year chart in BubbleCalendar. [#214](https://github.com/iipc/openwayback/issues/214)
+* Restore the ability to set the locale for each access-point. [#327](https://github.com/iipc/openwayback/pull/327)
+* Include header/footer markup in BubbleCalendar. [#333](https://github.com/iipc/openwayback/issues/333)
+* Allow any elements to happen inside NOSCRIPT without triggering bodyInsert. [#319](https://github.com/iipc/openwayback/pull/319)
+* Pass `matchType=exact` explicitly for EmbeddedCDXServerIndex. [#318](https://github.com/iipc/openwayback/pull/318/files)
+* Rewrite content in and after scripts of type `text/html`. [#315](https://github.com/iipc/openwayback/pull/315)
+* Move `Referer` header parsing in `ServerRelativeArchivalRedirect` to a method for easier customization. [internetarchive#57](https://github.com/internetarchive/wayback/issues/57), [#312](https://github.com/iipc/openwayback/pull/312)
+* Fix logo link and broken image in BubbleCalendar. [#338](https://github.com/iipc/openwayback/issues/338)
+* Updated webarchive-commons dependency to version 1.1.8
+
+## OpenWayback 2.3.1 Release
+### Bug fixes
+* Rewrite URLs in srcset attribute. [#310](https://github.com/iipc/openwayback/issues/310)
+* Add "noscript" as a valid Head tag for Toolbar insertion. [#306](https://github.com/iipc/openwayback/issues/306)
+* Remove IA-specific extension code in FlatFileResourceFileLocationDB, make it extensible. [#313](https://github.com/iipc/openwayback/pull/313)
+* Updated webarchive-commons dependency to version 1.1.6
+
 ## OpenWayback 2.3.0 Release
 ### Features
 * Use Markdown for documentation. [#265](https://github.com/iipc/openwayback/issues/265)
