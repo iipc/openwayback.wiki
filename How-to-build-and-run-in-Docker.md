@@ -32,7 +32,10 @@ However, it is possible to build and package with custom combinations these depe
 These variations can be helpful for both testing and production needs without making any changes in the [Dockerfile](https://github.com/iipc/openwayback/blob/master/Dockerfile).
 
 ```
-$ docker image build --build-arg=MAVEN_TAG=3.5-jdk-7 --build-arg=TOMCAT_TAG=7-jre7-alpine -t openwayback:custom .
+$ docker image build \
+    --build-arg=MAVEN_TAG=3.5-jdk-7 \
+    --build-arg=TOMCAT_TAG=7-jre7-alpine \
+    -t openwayback:custom .
 ```
 
 Above command would build an image named `openwayback` with tag `custom` where the source code would be built using `Maven 3.5` with `JDK 7` and then the built artifacts will be packaged in a small `Alpine Linux` image with `Tomcat 7` and `JRE 7`.
