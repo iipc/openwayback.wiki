@@ -24,6 +24,18 @@ $ docker image build -t openwayback .
 
 This will download dependencies, compile the code, run tests, package, and place necessary components in appropriate places to build a minimal Docker image with the name `openwayback`.
 This process may take a while (depending on the network bandwidth and processor speed).
+It utilizes Multi-Stage Build feature of Docker to exclude compile-time environment and dependencies from the final image, which makes it both, secure and smaller in size.
+
+By default, the source is built using the latest versions of `Maven` and `JDK` then the image is packaged with the latest versions of `Tomcat` and `JRE`.
+However, it is possible to build and package with custom combinations these dependencies using `MAVEN_TAG` and `TOMCAT_TAG` build arguments.
+These variations can be helpful for both testing and production needs without making any changes in the [Dockerfile](https://github.com/iipc/openwayback/blob/master/Dockerfile).
+
+```
+$ docker image build --build-arg=MAVEN_TAG=3.5-jdk-7 --build-arg=TOMCAT_TAG=7-jre7-alpine -t openwayback:custom .
+```
+
+Above command would build an image named `openwayback` with tag `custom` where the source code would be built using `Maven 3.5` with `JDK 7` and then the built artifacts will be packaged in a small `Alpine Linux` image with `Tomcat 7` and `JRE 7`.
+See available values of [`MAVEN_TAG`](https://hub.docker.com/r/library/maven/tags/) and [`TOMCAT_TAG`](https://hub.docker.com/r/library/tomcat/tags/) build arguments.
 
 ## Running
 
