@@ -8,6 +8,7 @@ If you would like to keep in touch with what's going on, please [join the OpenWa
 ## Documentation
 
 * [[How to install]], including system requirements and basic usage.
+* [[How to build and run in Docker]]
 * [[How to configure]]
     * [[Advanced configuration]]
 * [[How to create a WAR overlay|Creating a WAR overlay]]
