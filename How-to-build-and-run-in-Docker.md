@@ -1,5 +1,6 @@
 This document describes the process of building the OpenWayback from source and running, all in the Docker environment.
 This can be very handy for development and testing in different environments.
+The OpenWayback source code includes a [Dockerfile](https://github.com/iipc/openwayback/blob/master/Dockerfile).
 Generated Docker image is kept minimal which makes it suitable for running in production as well.
 
 ## Requirements
