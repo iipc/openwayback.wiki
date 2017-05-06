@@ -44,3 +44,19 @@ $ docker container run -it --rm -v /tmp/owb:/data -p 8080:8080 openwayback
 ```
 
 Once the `WARC` files are indexed, they should be ready for lookup at http://localhost:8080/.
+
+## Utilities
+
+The Docker image contains various executable utilities with their necessary dependencies that can be used in one-off mode.
+The following command illustrates one possible usage of the `cdx-indexer` to index `WARC` files into `CDX` files on the host machine with appropriate volume mounting while utilizing a one-off container.
+
+```
+$ docker container run -it --rm -v /tmp/owb:/data openwayback cdx-indexer /data/files1/sample1.warc > /tmp/owb/index1.cdx
+```
+
+Alternatively, access the `bash` prompt of the container to run utility scripts inside or perform debugging.
+
+```
+$ docker container run -it --rm -v /tmp/owb:/data openwayback bash
+[CONTAINER ID]# cdx-indexer /data/files1/sample1.warc > /data/index1.cdx
+```
