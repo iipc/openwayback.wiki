@@ -58,6 +58,30 @@ $ docker container run -it --rm -v /tmp/owb:/data -p 8080:8080 openwayback
 
 Once the `WARC` files are indexed, they should be ready for lookup at http://localhost:8080/.
 
+The OpenWayback allows certain configuration overrides using environment variables that can be customized when running a container, but these customization are very limited.
+
+```
+WAYBACK_HOME=/usr/local/tomcat/webapps/ROOT/WEB-INF
+WAYBACK_BASEDIR=/data
+WAYBACK_URL_SCHEME=http
+WAYBACK_URL_HOST=localhost
+WAYBACK_URL_PORT=8080
+WAYBACK_URL_PREFIX=http://localhost:8080
+```
+
+However, by strategically mounting certain volumes, it is possible to run the OpenWayback server with custom configuration files.
+
+```
+$ docker container run -it --rm -p 8080:8080 \
+    -v /tmp/owb:/data \
+    -v /path/to/custom/wayback.xml:/usr/local/tomcat/webapps/ROOT/WEB-INF/wayback.xml \
+    -v /path/to/custom/CDXCollection.xml:/usr/local/tomcat/webapps/ROOT/WEB-INF/CDXCollection.xml \
+    openwayback
+```
+
+This way of mounting configuration files can be handy for testing.
+However, for production purposes it is better to create derived image and override configuration files with custom files.
+
 ## Utilities
 
 The Docker image contains various executable utilities with their necessary dependencies that can be used in one-off mode.
