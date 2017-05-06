@@ -41,6 +41,9 @@ $ docker image build \
 Above command would build an image named `openwayback` with tag `custom` where the source code would be built using `Maven 3.5` with `JDK 7` and then the built artifacts will be packaged in a small `Alpine Linux` image with `Tomcat 7` and `JRE 7`.
 See available values of [`MAVEN_TAG`](https://hub.docker.com/r/library/maven/tags/) and [`TOMCAT_TAG`](https://hub.docker.com/r/library/tomcat/tags/) build arguments.
 
+Another build argument `SKIP_TEST` is made available which is set to `false` by default.
+To skip tests, use `--build-arg=SKIP_TEST=true` argument in the Docker build command.
+
 ## Running
 
 The default configuration of the OpenWayback uses the automatic `BDB Indexer` and expects `WARC` files at `${WAYBACK_BASEDIR}/files1/` or `${WAYBACK_BASEDIR}/files2/`.
