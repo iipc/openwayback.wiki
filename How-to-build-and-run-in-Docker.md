@@ -104,4 +104,5 @@ $ docker container run -it --rm -v /tmp/owb:/data openwayback bash
 [CONTAINER ID]# cdx-indexer /data/files1/sample1.warc > /data/index1.cdx
 ```
 
-**IMPORTANT** If you are using the bash `sort` command to sort CDX files, you **must** set the environment variable `LC_ALL=C`. This tells sort *how* to sort and ensures that it matches how OpenWayback expects CDX indexes to be sorted.
+**IMPORTANT** If you are using the bash `sort` command to sort CDX files, you **must** set the environment variable `LC_ALL=C`.
+This tells sort *how* to sort and ensures that it matches how OpenWayback expects CDX indexes to be sorted.
