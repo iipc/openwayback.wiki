@@ -87,6 +87,7 @@ $ docker container run -it --rm -p 8080:8080 \
 
 This way of mounting configuration files can be handy for testing.
 However, for production purposes it is better to create derived image and override configuration files with custom files.
+For more details on custom configuration, read the [[basic configuration documentation|How to configure]].
 
 ## Utilities
 
@@ -106,3 +107,5 @@ $ docker container run -it --rm -v /tmp/owb:/data openwayback bash
 
 **IMPORTANT** If you are using the bash `sort` command to sort CDX files, you **must** set the environment variable `LC_ALL=C`.
 This tells sort *how* to sort and ensures that it matches how OpenWayback expects CDX indexes to be sorted.
+
+For more details, read the description of all [[packaged utility scripts|Packaged utilities]].
