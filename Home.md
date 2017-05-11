@@ -16,6 +16,7 @@ If you would like to keep in touch with what's going on, please [join the OpenWa
 * [[Architecture overview]]
 * [Release history](http://iipc.github.io/openwayback/latest/index.html) and [release notes](http://iipc.github.io/openwayback/latest/release_notes.html)
 * [[OpenWayback Replay API]]
+* [[Packaged utilities]]
 
 ## Developer Documentation
 
