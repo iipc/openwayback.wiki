@@ -79,3 +79,5 @@ Please follow these steps:
 6. Restart Tomcat.
 
 OpenWayback can also be deployed in a non-ROOT context. Please see [[Deploying OpenWayback in non-ROOT|Deploying OpenWayback in non ROOT Context]]  for details.
+
+Alternatively, you can [[build and run using Docker|How to build and run in Docker]] which will take care of all the requirements and dependencies.
