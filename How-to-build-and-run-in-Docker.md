@@ -41,12 +41,6 @@ $ docker image build \
 Above command would build an image named `openwayback` with tag `custom` where the source code would be built using `Maven 3.5` with `JDK 7` and then the built artifacts will be packaged in a small `Alpine Linux` image with `Tomcat 7` and `JRE 7`.
 See available values of [`MAVEN_TAG`](https://hub.docker.com/r/library/maven/tags/) and [`TOMCAT_TAG`](https://hub.docker.com/r/library/tomcat/tags/) build arguments.
 
-Another build argument `MAVEN_OPTS` is made available which is set to `MAVEN_OPTS=-Dmaven.repo.local=/mvnrepo/.m2/` by default.
-The values supplied to this argument are copied to the corresponding `MAVEN_OPTS` environment variable.
-This build argument can be used to customize the behavior of Maven (e.g., skipping tests).
-
-**Note:** Someone decided to make the default local repository folder of the official Docker image of Maven a volume ([see details](https://github.com/carlossg/docker-maven/issues/11)). This forced us to customize the path of the local repo `maven.repo.local` or else build artifacts will not be cached, hence, image builds will be wasteful.
-
 ## Running
 
 The default configuration of the OpenWayback uses the automatic `BDB Indexer` and expects `WARC` files at `${WAYBACK_BASEDIR}/files1/` or `${WAYBACK_BASEDIR}/files2/`.
