@@ -8,7 +8,7 @@ This page contains a *partial* list of organizations who utilize OpenWayback in 
 |Stanford Web Archive Portal | 2.0.1 | UI Customization | Public | https://swap.stanford.edu/ |
 |The Library of Congress | 2.1.0 | Minor UI changes | Public (most), some restricted to onsite | Collections accessed via http://www.loc.gov/websites/collections/ |
 |Bibliotheca Alexandrina| 2.2.0 | Minor UI changes and robots exclusion | Public | http://archive.bibalex.org |
-|York University Digital Library | 2.0.1 | Minor UI changes | Public | http://digital.library.yorku.ca/wayback/ |
+|York University Digital Library | [2.3.2+](https://github.com/iipc/openwayback/tree/c49f8e7200870c3af40561f3ca340c67c98db02f) | Minor UI changes | Public | http://digital.library.yorku.ca/wayback/ |
 |Bibliothèque nationale de France | 2.0.1 | Several changes (UI, session mgt, minor others) | Onsite | http://www.bnf.fr/fr/collections_et_services/livre_presse_medias/a.archives_internet.html |
 | University of North Texas Libraries | 2.4.0-SNAPSHOT | Minor UI changes | Some Public, Some onsite or with UNT ID | Indirectly via http://digital.library.unt.edu/search/?fq=dc_type%3Awebsite |
 |National Library of the Czech Republic| 2.3.0 | Minor UI changes. Class banning URLs in CDX - enabling only domains in whitelist | Public (~5k domains) On-site (~1,2m domains) | http://webarchiv.cz |
