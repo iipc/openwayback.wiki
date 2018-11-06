@@ -59,7 +59,7 @@ By default the container would run the Tomcat server.
 $ docker container run -it --rm -v /tmp/owb:/data -p 8080:8080 openwayback
 ```
 
-Once the `WARC` files are indexed, they should be ready for lookup at http://localhost:8080/.
+Once the `WARC` files are indexed, they should be ready for lookup at http://localhost:8080/wayback/.
 
 The OpenWayback allows certain configuration overrides using environment variables that can be customized when running a container, but these customization are very limited.
 
