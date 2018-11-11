@@ -45,10 +45,17 @@ See available values of [`MAVEN_TAG`](https://hub.docker.com/r/library/maven/tag
 
 The default configuration of the OpenWayback uses the automatic `BDB Indexer` and expects `WARC` files at `${WAYBACK_BASEDIR}/files1/` or `${WAYBACK_BASEDIR}/files2/`.
 By default the `WAYBACK_BASEDIR` is set to `/data` volume in the Docker image.
-Create necessary directory structure on the host machine for testing and populate it with some test files.
+Create necessary directory structure on the host machine for testing and populate it with some test WARC files.
 
 ```
 $ mkdir -p /tmp/owb/files1
+$ wget -P /tmp/owb/files1/ https://github.com/iipc/openwayback-sample-overlay/raw/master/sample/warcs/example.com.warc.gz
+```
+
+In the above example, we have created a folder for testing at `/tmp/owb/files1` and downloaded a sample WARC file named `example.com.warc.gz` in that folder using `wget`.
+Alternatively, if you have any WARC files available locally, copy them in that folder.
+
+```
 $ cp /path/to/sample/*.warc /tmp/owb/files1/
 ```
 
@@ -60,6 +67,7 @@ $ docker container run -it --rm -v /tmp/owb:/data -p 8080:8080 openwayback
 ```
 
 Once the `WARC` files are indexed, they should be ready for lookup at http://localhost:8080/wayback/.
+If you have used the sample `example.com.warc.gz` file above then you can search for the `http://example.com/` URL using the search form and expect to find a capture of it, if everything went well.
 
 The OpenWayback allows certain configuration overrides using environment variables that can be customized when running a container, but these customization are very limited.
 
