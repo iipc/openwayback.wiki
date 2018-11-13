@@ -78,7 +78,7 @@ While DockerHub-hosted official `iipc/openwayback[:<TAG>]` images are quicker an
 One can locally build a custom image with customized environment while still utilizing the `Dockerfile` provided in the OpenWayback repo.
 Local image building is also desired for development and testing with changes in the code that are not push to the upstream repo yet.
 
-Firs, acquire the source code.
+First, acquire the source code.
 
 ```
 $ git clone https://github.com/iipc/openwayback.git
