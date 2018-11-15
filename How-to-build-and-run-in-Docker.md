@@ -14,7 +14,7 @@ The `latest` tag points to the latest stable release while the `master` tag poin
 These two tags are overwritten when another corresponding build is completed successfully.
 On the contrary, versioned tags such as `openwayback-2.4.0`, once released, are supposed to be permanent.
 
-*Note: Current `latest` tag was built against the code at the `master` branch on Nov 12, 2018 to seed the default image tag, but it will be replaced the next time a release is made.*
+*Note: Current `latest` tag was built against the code at the `master` branch on Nov 12, 2018 to seed the default image tag, but it will be replaced the next time a release is made.* **[DELETE this note after `openwayback-2.4.0` release]**
 
 ## Running OpenWayback Server Containers
 
