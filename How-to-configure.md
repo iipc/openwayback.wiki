@@ -52,7 +52,7 @@ To get started with OpenWayback you only need to edit a few of the properties sp
 * **Directories** These are settings that direct the BDB indexing.
  * **wayback.basedir.default** should point at a directory where OpenWayback can store its internal state and keep temporary files.
 
- * **wayback.archivedir** points at two directories where OpenWayback can find ARC and/or WARC files. OpenWayback will search these two directories recursively. By default they are relative to the `basedir` but you may specify any fully qualified path. Do note, it may take OpenWayback a very long time to process a large collection of ARC/WARC files. For larger collections, you should read on about how to use CDX indexes. If you need to specify more than two directories, you will need to edit the `BDBCollection.xml` configuration file. 
+ * **wayback.archivedir** points at two directories where OpenWayback can find ARC and/or WARC files. By default they are relative to the `basedir` but you may specify any fully qualified path. Do note, it may take OpenWayback a very long time to process a large collection of ARC/WARC files. For larger collections, you should read on about how to use CDX indexes. If you need to specify more than two directories, you will need to edit the `BDBCollection.xml` configuration file. Also, by updating `<property name="recurse" value="false" />` configuration in the `BDBCollection.xml` file to `true` OpenWayback can be enabled to search these directories recursively for WARC files.
 
 * **Web access** These are more general settings telling OpenWayback how the webserver hosting it is configured.
 
