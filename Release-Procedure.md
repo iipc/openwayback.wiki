@@ -117,7 +117,7 @@ The site pages should show up in `http://iipc.github.io/openwayback/<VERSION>`
 
 | Name         | Organization           | Address               | Code Signing Key Fingerprint | Key Id |
 |--------------|------------------------|-----------------------|---|:-:|
-| Nick Ruest   | York University        | ruestn at gmail dot com    | 159493E15691C84D615B7D1B417FAF1A0E1080CD | D4F78790 |
+| Nick Ruest   | York University        | ruebot at keybase dot io    | 159493E15691C84D615B7D1B417FAF1A0E1080CD | D4F78790 |
 
 
 [1]: http://central.sonatype.org/pages/ossrh-guide.html
