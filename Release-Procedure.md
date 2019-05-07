@@ -61,11 +61,11 @@ You need to [generate SSH-keys](https://help.github.com/articles/generating-ssh-
 
 Now you are ready to do the actual release. You run this:
 
-    $ mvn release:prepare
+    $ mvn release:prepare -DpushChanges=false
 
 This asks for the release version and the new version, does a 'dry run' of the release process, tags the repository, and pushes the tag (I think!). Then, you do this:
 
-    $ mvn release:perform
+    $ mvn release:perform 
 
 This checks out the tagged version and runs the release process on it. This means building, running tests, generating the javadoc, tagging the build artefacts, and uploading the artefacts to the Sonatype release server. For OpenWayback, the build process also uploads the Maven site documentation to GitHub Pages, just as for a SNAPSHOT build.
 
