@@ -118,6 +118,8 @@ The last thing that needs to be done is to create a link in the Releases section
 
 The site pages should show up in `http://iipc.github.io/openwayback/<VERSION>`
 
+## Step 6: GitHub Release
+
 If you want to turn the GitHub tag into a release, you can edit the tagged version (perhaps add the release notes and add assets as at https://github.com/iipc/openwayback/releases/tag/openwayback-2.4.0) in the GitHub interface.
 
 ## Contributor Keys
