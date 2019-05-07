@@ -63,11 +63,16 @@ Now you are ready to do the actual release. You run this:
 
     $ mvn release:prepare -DpushChanges=false
 
-This asks for the release version and the new version, does a 'dry run' of the release process, tags the repository, and pushes the tag (I think!). Then, you do this:
+This asks for the release version and the new version (as well as the GPG Passphrase for your PGP signature mentioned above), does a 'dry run' of the release process, updates the pom.xml files with the new version (SNAPSHOT), and tags the repository. `-DpushChanges=false` prevents automatically pushing the tag and pom.xml changes to Github. Then, you do this:
 
     $ mvn release:perform 
 
 This checks out the tagged version and runs the release process on it. This means building, running tests, generating the javadoc, tagging the build artefacts, and uploading the artefacts to the Sonatype release server. For OpenWayback, the build process also uploads the Maven site documentation to GitHub Pages, just as for a SNAPSHOT build.
+
+If things are good, you can push the pom.xml changes and tag generated in the `mvn release:prepare` step with:
+
+    $ git push origin HEAD:master
+    $ git push origin --tags
 
 ### When the build goes wrong
 
