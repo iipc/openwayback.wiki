@@ -113,6 +113,15 @@ The last thing that needs to be done is to create a link in the Releases section
 
 The site pages should show up in `http://iipc.github.io/openwayback/<VERSION>`
 
+## Contributor Keys
+
+| Name         | Organization           | Address               | Code Signing Key Fingerprint | Key Id |
+|--------------|------------------------|-----------------------|---|:-:|
+| Nick Ruest   | York University        | ruestn at gmail dot com    | 159493E15691C84D615B7D1B417FAF1A0E1080CD | D4F78790 |
+
+
 [1]: http://central.sonatype.org/pages/ossrh-guide.html
 [2]: https://issues.sonatype.org/browse/OSSRH-5333
 [3]: http://central.sonatype.org/pages/working-with-pgp-signatures.html
+
+
