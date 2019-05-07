@@ -8,7 +8,7 @@ Like SNAPSHOT releases, publication of releases requires SonaType credentials wi
 
 However, full releases must be performed manually, and so we must ensure that various users have the rights to do this. We can add comments on the [original ticket for that namespace][2] in order to request the appropriate permissions. 
 
-In order to sign the build artefacts, the individual performing the release must also create an appropriate PGP signature. Again, [Sonatype provide detailed information on how to set this up][3].
+In order to sign the build artefacts, the individual performing the release must also create an appropriate PGP signature. Again, [Sonatype provides detailed information on how to set this up][3].
 
 ## Step 2: Documentation
 
@@ -16,7 +16,7 @@ For each project, the documentation should be up to date. In particular, the log
 
 For [webarchive-commons](https://github.com/iipc/webarchive-commons) this is in the [CHANGES.md](https://github.com/iipc/webarchive-commons/blob/master/CHANGES.md) file.
 
-For OpenWayback, the full details are in [release_notes.md](https://github.com/iipc/openwayback/blob/master/src/site/markdown/release_notes.md). Furthermore, each release should be briefly summarised in [index.md](https://github.com/iipc/openwayback/blob/master/src/site/markdown/index.md)
+For OpenWayback, the full details are in [release_notes.md](https://github.com/iipc/openwayback/blob/master/src/site/markdown/release_notes.md). Furthermore, each release should be briefly summarised in [index.md](https://github.com/iipc/openwayback/blob/master/src/site/markdown/index.md).
 
 
 ## Step 3: Maven Release Process
@@ -63,13 +63,13 @@ Now you are ready to do the actual release. You run this:
 
     $ mvn release:prepare -DpushChanges=false
 
-This asks for the release version and the new version (as well as the GPG Passphrase for your PGP signature mentioned above), does a 'dry run' of the release process, updates the pom.xml files with the new version (SNAPSHOT), and tags the repository. `-DpushChanges=false` prevents automatically pushing the tag and pom.xml changes to Github. Then, you do this:
+This asks for the release version and the new version (as well as the GPG Passphrase for your PGP signature mentioned above), does a 'dry run' of the release process, updates the pom.xml files with the new version (x.x.x-SNAPSHOT), and tags the repository. `-DpushChanges=false` prevents automatically pushing the tag and pom.xml changes to GitHub. Then, you do this:
 
     $ mvn release:perform 
 
 This checks out the tagged version and runs the release process on it. This means building, running tests, generating the javadoc, tagging the build artefacts, and uploading the artefacts to the Sonatype release server. For OpenWayback, the build process also uploads the Maven site documentation to GitHub Pages, just as for a SNAPSHOT build.
 
-If things are good, you can push the pom.xml changes and tag generated in the `mvn release:prepare` step with:
+If things are good, you can push the pom.xml changes and tag generated in the `mvn release:prepare` step to GitHub  with:
 
     $ git push origin HEAD:master
     $ git push origin --tags
@@ -118,12 +118,14 @@ The last thing that needs to be done is to create a link in the Releases section
 
 The site pages should show up in `http://iipc.github.io/openwayback/<VERSION>`
 
+If you want to turn the GitHub tag into a release, you can edit the tagged version (perhaps add the release notes and add assets as at https://github.com/iipc/openwayback/releases/tag/openwayback-2.4.0) in the GitHub interface.
+
 ## Contributor Keys
 
 | Name         | Organization           | Address               | Code Signing Key Fingerprint | Key Id |
 |--------------|------------------------|-----------------------|---|:-:|
 | Nick Ruest   | York University        | ruebot at keybase dot io    | 159493E15691C84D615B7D1B417FAF1A0E1080CD | D4F78790 |
-
+| Lauren Ko    | Univ. of North Texas   | lauren dot ko at unt dot edu| 511E7364E21CE9C9790550369DAA450076190F5D |          |
 
 [1]: http://central.sonatype.org/pages/ossrh-guide.html
 [2]: https://issues.sonatype.org/browse/OSSRH-5333
