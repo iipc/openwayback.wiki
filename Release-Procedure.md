@@ -126,7 +126,7 @@ If you want to turn the GitHub tag into a release, you can edit the tagged versi
 
 | Name         | Organization           | Address               | Code Signing Key Fingerprint | Key Id |
 |--------------|------------------------|-----------------------|---|:-:|
-| Nick Ruest   | York University        | ruebot at keybase dot io    | 159493E15691C84D615B7D1B417FAF1A0E1080CD | D4F78790 |
+| Nick Ruest   | York University        | ruebot at keybase dot io    | 159493E15691C84D615B7D1B417FAF1A0E1080CD | 0E1080CD |
 | Lauren Ko    | Univ. of North Texas   | lauren dot ko at unt dot edu| 511E7364E21CE9C9790550369DAA450076190F5D |          |
 
 [1]: http://central.sonatype.org/pages/ossrh-guide.html
