@@ -38,7 +38,7 @@ Then run a Docker container with appropriately mounted volumes and port mapping.
 By default the container would run the Tomcat server.
 
 ```
-$ docker container pull iipc/openwayback
+$ docker pull iipc/openwayback
 $ docker container run -it --rm -v /tmp/owb:/data -p 8080:8080 iipc/openwayback
 ```
 
