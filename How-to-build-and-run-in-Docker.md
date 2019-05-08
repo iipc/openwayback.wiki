@@ -12,9 +12,7 @@ Generated Docker image is kept minimal which makes it suitable for running in pr
 OpenWayback provides up-to-date [official Docker images in DockerHub](https://hub.docker.com/r/iipc/openwayback/tags/) that are automatically built from the [source at GitHub](https://github.com/iipc/openwayback).
 The `latest` tag points to the latest stable release while the `master` tag points to an image built from the bleeding edge code at the `master` branch of the repo.
 These two tags are overwritten when another corresponding build is completed successfully.
-On the contrary, versioned tags such as `openwayback-2.4.0`, once released, are supposed to be permanent.
-
-*Note: Current `latest` tag was built against the code at the `master` branch on Nov 12, 2018 to seed the default image tag, but it will be replaced the next time a release is made.* **[DELETE this note after `openwayback-2.4.0` release]**
+On the contrary, versioned tags such as `openwayback-2.4.0` are supposed to be permanent.
 
 ## Running OpenWayback Server Containers
 
