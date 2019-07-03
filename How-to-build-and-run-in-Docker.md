@@ -63,7 +63,7 @@ $ docker container run -it --rm -p 8080:8080 \
     -v /tmp/owb:/data \
     -v /path/to/custom/wayback.xml:/usr/local/tomcat/webapps/ROOT/WEB-INF/wayback.xml \
     -v /path/to/custom/CDXCollection.xml:/usr/local/tomcat/webapps/ROOT/WEB-INF/CDXCollection.xml \
-    openwayback
+    iipc/openwayback
 ```
 
 This way of mounting configuration files can be handy for testing.
