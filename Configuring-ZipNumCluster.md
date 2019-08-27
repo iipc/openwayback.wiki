@@ -1,7 +1,7 @@
 OpenWayback [[Advanced configuration]]
 ## Configuring ZipNumCluster
 
-For information on ZipNum format http://aaron.blog.archive.org/2013/05/28/zipnum-and-cdx-cluster-merging/
+For information on ZipNum format https://web.archive.org/web/20160804001009/http://aaron.blog.archive.org/2013/05/28/zipnum-and-cdx-cluster-merging/
 
 Enable and edit CDXCollection.xml as follows:
 ```xml
