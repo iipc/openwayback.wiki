@@ -21,7 +21,7 @@ If you would like to keep in touch with what's going on, please [join the OpenWa
 ## Developer Documentation
 
 * [[Technical overview]]
-* [[How to report bugs and request new features/enhancements|Features Enhancements & Bug Reports]]
+* [[How to report bugs and request new features/enhancements|Features Enhancements and Bug Reports]]
 * [[How to contribute]]
 * [[Build management]]
 * [[Development Roadmap]]
